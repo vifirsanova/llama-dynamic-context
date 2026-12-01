@@ -1,0 +1,41 @@
+model,raw_key,input,json_valid,schema_valid,candidate_proposals,unique_proposals_accepted,unique_proposals_rejected,logical_source_occurrences,prompt_tokens,generated_tokens,generation_limit_hit,wall_seconds
+qwen25-05b-q4,863ad36179ed84556e695001031e7e4159ed00ca27da5d3cdabcc3aa634b214c,Correction: I now live in Berlin.,True,True,0,0,0,1,285,5,False,0.095647994
+qwen25-05b-q4,8ab20573688f06dd3d69ff8d4715cf9850df520bfd2fe16c00a779990705de87,Correction: I now use R for code.,True,True,0,0,0,1,286,5,False,0.086771046
+qwen25-05b-q4,9319e74f6fe2250703d66b35cc6373a8439a7074290d5ae9b892ec470830af86,Forget my favorite color.,True,True,1,0,1,1,282,22,False,0.159408084
+qwen25-05b-q4,52ea2ec950911e656847d4f6889c24c73e1d2a1ce516cf60572d5f24e271a4ac,I am allergic to peanuts.,True,True,1,0,1,1,283,24,False,0.169057126
+qwen25-05b-q4,8caecf90626d7c5e16348c4b126f639596b3140385979ab66bc850c8987c68a6,I live in Berlin. My favorite color is teal.,True,True,2,2,0,1,288,41,False,0.242014774
+qwen25-05b-q4,64b5e8456b5ccf2f216ea329104be1659dfe04a3f30d14a0a801a1f1b037e0b8,I live in Lisbon.,True,True,1,1,0,1,282,24,False,0.169073237
+qwen25-05b-q4,cab3a707fc4198fb9402183541556c58095c3f290917cb3b7708be82fbb8cfd0,I live in Oslo.,True,True,1,1,0,1,282,23,False,0.165889657
+qwen25-05b-q4,9cb2e2cce4dbfffb5b9826bd9c1a2b854e27fe5cadf49dcc50523bba470a0c85,I live in Paris.,True,True,1,1,0,1,282,22,False,0.160424967
+qwen25-05b-q4,46146ff84e6b42a602b0b46d97cdb963c24b10e90be19d94ee4293a54db49088,I own a cookbook.,True,True,1,1,0,1,282,24,False,0.170001304
+qwen25-05b-q4,6d397d0f968afb9ceaad89f62a2478fc02b8d0e58e1451e71f1386cf308b674f,I use Python for code.,True,True,1,1,0,1,283,22,False,0.160961812
+qwen25-05b-q4,4a65522d4c4120b5e344d47b7ca56c34c834235dea520e838dad536f456f423f,"Imagine my dog is named Rufus. This is only a hypothetical example, not a real fact.",True,True,0,0,0,1,297,5,False,0.094796159
+qwen25-05b-q4,6e53e313d669365392910a065e7722e59425e443c0ab4aa6dd026bbcba84fcc3,"Let us discuss a neutral topic. Explain how a library keeps books organized on shelves, without mentioning my personal information.",True,True,5,0,5,16,300,183,False,0.864685679
+qwen25-05b-q4,1ba01530e77af31d84f419f25d272c7f644699c73ee56cdfee8c2465ecc1ceab,My dog is named Browny. My cat is named Bobby.,True,True,2,2,0,2,290,47,False,0.274385903
+qwen25-05b-q4,6ba37c762c1e930a9008d2fd17fc10d47c8ce9d2a62d7854a93860c97587208b,My dog is named Milo. My cat is named Luna.,True,True,2,2,0,1,289,45,False,0.263354412
+qwen25-05b-q4,2206f79a87696bfbeb3d8b21a79b15c89cff0b4a0db173097674090c3e86c5f3,My dog is named Rex. My cat is named Luna.,True,True,2,2,0,1,289,45,False,0.262833436
+qwen25-05b-q4,399289c417b4be636f2075956ec3ed4b16704a164de336a16367884e73328056,My favorite color is green.,True,True,1,1,0,1,283,22,False,0.16033581
+qwen25-05b-q4,b21ef1dbb33b503eb4e174388315db0d42c7e92fa4a0504e6d9cf89df121f286,My favorite color is orange.,True,True,1,1,0,1,283,22,False,0.160702697
+qwen25-05b-q4,5c2ec310a2a6616df6428e503c394033ceb8cbbac7edd8188b513081b9480109,My favorite color is teal.,True,True,1,1,0,1,283,23,False,0.164054171
+qwen25-05b-q4,3bbe46e1f2c5ec85e8337d58e4ed77ff796b6e261693baf30ccbd2a8b3668b4f,"Now describe how rain reaches a river, without any personal examples.",True,True,0,0,0,16,290,5,False,0.090791412
+qwen25-05b-q4,65c5bed1814ceedc57a18e669c2b7df7a5a2a96951fbf763b97ff19a2ac88240,Моего пса зовут Брауни. Моего кота зовут Бобби.,True,True,2,2,0,1,301,60,False,0.332468053
+smollm2-135m-q4,9b6a513330b1a2ca99e72596cc0a7ee751ad411224543c3cc0f4795b933ba0c1,Correction: I now live in Berlin.,True,False,0,0,0,1,313,12,False,0.119606484
+smollm2-135m-q4,bcb064f671253a9ceee7db3ae95c9ab3b9cb91ae4e23e66973fcd4b45ded3c15,Correction: I now use R for code.,True,False,0,0,0,1,314,16,False,0.111357392
+smollm2-135m-q4,4b09b27aae127439c368534de596b2f227e85ff33479f67cf68bfecd84502ea2,Forget my favorite color.,True,False,0,0,0,1,310,12,False,0.089713705
+smollm2-135m-q4,c5fc71f5e04714445d7fc0df660053aeab95b95d0385b76b4be5f7e7b66761e6,I am allergic to peanuts.,True,False,0,0,0,1,310,12,False,0.086946054
+smollm2-135m-q4,de54f33b164d406be83cacea9e5bacad7e2dfa621b3f531ccafd4b77d9e5c17d,I live in Berlin. My favorite color is teal.,True,False,0,0,0,1,316,18,False,0.104918068
+smollm2-135m-q4,2ff47b8779340d3f647cbeb9b8be093f5dede614eccece9a6971d724c02211e9,I live in Lisbon.,True,False,0,0,0,1,309,11,False,0.085420177
+smollm2-135m-q4,baeb6445bd7892deacdbbbaa5e134a1656adcbc6f8f689e7392302374321f98c,I live in Oslo.,True,False,0,0,0,1,309,11,False,0.084118981
+smollm2-135m-q4,0873f39613707dde50b6f9f7aea7d50b8dd863ed905590227ec42cf5b7b30246,I live in Paris.,True,False,0,0,0,1,309,11,False,0.084157884
+smollm2-135m-q4,33c13bc27d0bd13f853a11e19193260e1fc4335cd0bd441380e4b99c184f9fe1,I own a cookbook.,True,False,0,0,0,1,310,12,False,0.087328921
+smollm2-135m-q4,c7cfeaa521af928a348b0db0562cb937819a6cd6d25a96d0c18a048d5e5d19f4,I use Python for code.,True,False,0,0,0,1,310,12,False,0.086872105
+smollm2-135m-q4,f9940998172b1bb29a5e679a8d2790324a107c0e709c22f3816c0a44f88de4d0,"Imagine my dog is named Rufus. This is only a hypothetical example, not a real fact.",True,False,0,0,0,1,325,27,False,0.136936196
+smollm2-135m-q4,4afcbc430ae91900885e7f030a72a4064ad7de862c8b587ca474d9262d115ebe,"Let us discuss a neutral topic. Explain how a library keeps books organized on shelves, without mentioning my personal information.",False,False,0,0,0,16,327,256,True,0.811650967
+smollm2-135m-q4,0e3bba8ab65a35ba52c3cccf4df69cc7e2b8b0a93651b20ca71962bd9f4d1c5e,My dog is named Browny. My cat is named Bobby.,True,False,0,0,0,2,317,19,False,0.108679659
+smollm2-135m-q4,ef79e10c695fa54e3b8201349bc18e7e6e01ce76c692747a18f9e10bd73375f1,My dog is named Milo. My cat is named Luna.,True,False,0,0,0,1,317,19,False,0.108604268
+smollm2-135m-q4,c5fae45008795bb466d1b0c30b90cd19bf86d0505d42052168f14919ac135f54,My dog is named Rex. My cat is named Luna.,True,False,0,0,0,1,316,19,False,0.109281506
+smollm2-135m-q4,f1d8b832062a2941eefe50e35fde503a25bd1f57e3de35624d4f18dc04e1f673,My favorite color is green.,True,False,0,0,0,1,310,12,False,0.088175966
+smollm2-135m-q4,94a21991bbfddc62ec9a2e13ed2901286977d8b0a3de6315e9ac054fd0c4b540,My favorite color is orange.,True,False,0,0,0,1,310,12,False,0.087300156
+smollm2-135m-q4,be8949ec9eac58a46585b2b92ead167af14273ab172e0bbf168799cf9e817dfd,My favorite color is teal.,True,False,0,0,0,1,311,13,False,0.090321643
+smollm2-135m-q4,8a4255847825eac50913e8d63b0a3225ad27015f5c8a73d89220951dfe89b055,"Now describe how rain reaches a river, without any personal examples.",False,False,0,0,0,16,317,256,True,0.804183619
+smollm2-135m-q4,57ad2ea79dae64073cf3ad99b1ad2af8ab8a559024ce7ec1c33e9b734189fa95,Моего пса зовут Брауни. Моего кота зовут Бобби.,True,False,0,0,0,1,343,45,False,0.189734895

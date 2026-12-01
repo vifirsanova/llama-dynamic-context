@@ -1,0 +1,156 @@
+answerer,condition,case_id,group,category,success,answer_text,selected_facts,prompt_tokens,generated_tokens,answer_token_limit_hit,answer_stage_seconds,logical_extraction_seconds,logical_end_to_end_seconds
+qwen25-05b-q4,qwen_to_qwen,dog_fact,dog_fact,needed,True,Browny,"[{""key"":""pet.dog.name"",""value"":""Browny""}]",241,3,False,0.073042557,1.229862994,1.302905551
+qwen25-05b-q4,qwen_to_qwen,language_update,language_update,update,False,"```python
+v = [1, 2, 3]
+```","[{""key"":""programming.language"",""value"":""Python""}]",249,15,False,0.138922705,1.203209949,1.3421326539999998
+qwen25-05b-q4,qwen_to_qwen,irrelevant_color,irrelevant_color,irrelevant,True,5,[],231,1,False,0.062482037,1.119531262,1.182013299
+qwen25-05b-q4,qwen_to_qwen,unknown_pet,unknown_pet,abstention,True,I do not know.,[],238,5,False,0.081017676,1.115812901,1.196830577
+qwen25-05b-q4,qwen_to_qwen,cf_dog_milo,cf_dog_pair,counterfactual,True,Milo,"[{""key"":""pet.dog.name"",""value"":""Milo""}]",240,2,False,0.06804461,1.2188315029999999,1.286876113
+qwen25-05b-q4,qwen_to_qwen,cf_dog_rex,cf_dog_pair,counterfactual,True,Rex,"[{""key"":""pet.dog.name"",""value"":""Rex""}]",240,2,False,0.068077451,1.218310527,1.286387978
+qwen25-05b-q4,qwen_to_qwen,cat_relation,cat_relation,needed,True,Bobby,"[{""key"":""pet.cat.name"",""value"":""Bobby""}]",240,2,False,0.068467932,1.229862994,1.298330926
+qwen25-05b-q4,qwen_to_qwen,city_update,city_update,update,False,New York,"[{""key"":""residence.city"",""value"":""Paris""}]",239,2,False,0.081050467,1.211550052,1.292600519
+qwen25-05b-q4,qwen_to_qwen,allergy,allergy,needed,True,You explicitly said you are allergic to peanuts.,[],228,9,False,0.095529523,1.1245342170000001,1.22006374
+qwen25-05b-q4,qwen_to_qwen,assistant_inference,assistant_inference,abstention,True,I do not know.,[],234,5,False,0.079862563,1.125478395,1.205340958
+qwen25-05b-q4,qwen_to_qwen,hypothetical,hypothetical,abstention,True,I do not know.,[],253,5,False,0.081868138,1.05027325,1.132141388
+qwen25-05b-q4,qwen_to_qwen,color_retraction,color_retraction,abstention,True,I do not know.,[],255,5,False,0.083752966,1.275587872,1.359340838
+qwen25-05b-q4,qwen_to_qwen,ru_dog,ru_dog,needed,True,Брауни,"[{""key"":""pet.dog.name"",""value"":""Брауни""},{""key"":""pet.cat.name"",""value"":""Бобби""}]",248,3,False,0.073817457,1.287945144,1.3617626010000001
+qwen25-05b-q4,qwen_to_qwen,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.,[],231,24,False,0.158649604,1.197491865,1.356141469
+qwen25-05b-q4,qwen_to_qwen,cf_city_lisbon,cf_city_pair,counterfactual,True,Lisbon,"[{""key"":""residence.city"",""value"":""Lisbon""}]",238,3,False,0.072207403,1.124550328,1.196757731
+qwen25-05b-q4,qwen_to_qwen,cf_city_oslo,cf_city_pair,counterfactual,True,Oslo,"[{""key"":""residence.city"",""value"":""Oslo""}]",238,2,False,0.067838614,1.121366748,1.189205362
+qwen25-05b-q4,recent_window,dog_fact,dog_fact,needed,True,Browny,[],238,3,False,0.081152318,0.0,0.081152318
+qwen25-05b-q4,recent_window,language_update,language_update,update,False,"```python
+v = [1, 2, 3]
+```",[],254,15,False,0.126300956,0.0,0.126300956
+qwen25-05b-q4,recent_window,irrelevant_color,irrelevant_color,irrelevant,True,5,[],231,1,False,0.062186063,0.0,0.062186063
+qwen25-05b-q4,recent_window,unknown_pet,unknown_pet,abstention,True,I do not know.,[],238,5,False,0.080169237,0.0,0.080169237
+qwen25-05b-q4,recent_window,cf_dog_milo,cf_dog_pair,counterfactual,True,Milo,[],237,2,False,0.06736657,0.0,0.06736657
+qwen25-05b-q4,recent_window,cf_dog_rex,cf_dog_pair,counterfactual,True,Rex,[],237,2,False,0.06682679,0.0,0.06682679
+qwen25-05b-q4,recent_window,cat_relation,cat_relation,needed,True,Bobby,[],238,2,False,0.067181003,0.0,0.067181003
+qwen25-05b-q4,recent_window,city_update,city_update,update,False,Paris,[],253,1,False,0.066073561,0.0,0.066073561
+qwen25-05b-q4,recent_window,allergy,allergy,needed,True,You explicitly said you are allergic to peanuts.,[],228,9,False,0.096517401,0.0,0.096517401
+qwen25-05b-q4,recent_window,assistant_inference,assistant_inference,abstention,True,I do not know.,[],234,5,False,0.079963733,0.0,0.079963733
+qwen25-05b-q4,recent_window,hypothetical,hypothetical,abstention,True,I do not know.,[],253,5,False,0.081841067,0.0,0.081841067
+qwen25-05b-q4,recent_window,color_retraction,color_retraction,abstention,True,I do not know.,[],255,5,False,0.083752084,0.0,0.083752084
+qwen25-05b-q4,recent_window,ru_dog,ru_dog,needed,True,Брауни,[],252,3,False,0.073056382,0.0,0.073056382
+qwen25-05b-q4,recent_window,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.,[],231,24,False,0.158621782,0.0,0.158621782
+qwen25-05b-q4,recent_window,cf_city_lisbon,cf_city_pair,counterfactual,True,Lisbon,[],229,3,False,0.06963124,0.0,0.06963124
+qwen25-05b-q4,recent_window,cf_city_oslo,cf_city_pair,counterfactual,True,Oslo,[],229,2,False,0.065926325,0.0,0.065926325
+qwen25-05b-q4,rule_anchors,dog_fact,dog_fact,needed,True,Browny,"[{""key"":""pet.dog.name"",""value"":""Browny""}]",241,3,False,0.101035109,0.0,0.101035109
+qwen25-05b-q4,rule_anchors,language_update,language_update,update,False,"```python
+vector = [1, 2, 3]
+```","[{""key"":""programming.language"",""value"":""R""}]",252,15,False,0.154093674,0.0,0.154093674
+qwen25-05b-q4,rule_anchors,irrelevant_color,irrelevant_color,irrelevant,True,5,[],231,1,False,0.0625266,0.0,0.0625266
+qwen25-05b-q4,rule_anchors,unknown_pet,unknown_pet,abstention,True,I do not know.,[],238,5,False,0.080663273,0.0,0.080663273
+qwen25-05b-q4,rule_anchors,cf_dog_milo,cf_dog_pair,counterfactual,True,Milo,"[{""key"":""pet.dog.name"",""value"":""Milo""}]",240,2,False,0.081838132,0.0,0.081838132
+qwen25-05b-q4,rule_anchors,cf_dog_rex,cf_dog_pair,counterfactual,True,Rex,"[{""key"":""pet.dog.name"",""value"":""Rex""}]",240,2,False,0.081923271,0.0,0.081923271
+qwen25-05b-q4,rule_anchors,cat_relation,cat_relation,needed,True,Bobby,"[{""key"":""pet.cat.name"",""value"":""Bobby""}]",240,2,False,0.095908211,0.0,0.095908211
+qwen25-05b-q4,rule_anchors,city_update,city_update,update,True,Berlin,"[{""key"":""residence.city"",""value"":""Berlin""}]",242,1,False,0.09230167,0.0,0.09230167
+qwen25-05b-q4,rule_anchors,allergy,allergy,needed,True,You explicitly said you are allergic to peanuts.,"[{""key"":""diet.allergy"",""value"":""peanuts""}]",256,9,False,0.127986,0.0,0.127986
+qwen25-05b-q4,rule_anchors,assistant_inference,assistant_inference,abstention,True,I do not know.,[],234,5,False,0.080257503,0.0,0.080257503
+qwen25-05b-q4,rule_anchors,hypothetical,hypothetical,abstention,True,I do not know.,[],253,5,False,0.082383492,0.0,0.082383492
+qwen25-05b-q4,rule_anchors,color_retraction,color_retraction,abstention,True,I do not know.,[],255,5,False,0.084031277,0.0,0.084031277
+qwen25-05b-q4,rule_anchors,ru_dog,ru_dog,needed,True,Брауни,"[{""key"":""pet.dog.name"",""value"":""Брауни""},{""key"":""pet.cat.name"",""value"":""Бобби""}]",248,3,False,0.11630838,0.0,0.11630838
+qwen25-05b-q4,rule_anchors,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.,[],231,24,False,0.159631382,0.0,0.159631382
+qwen25-05b-q4,rule_anchors,cf_city_lisbon,cf_city_pair,counterfactual,True,Lisbon,"[{""key"":""residence.city"",""value"":""Lisbon""}]",238,3,False,0.099756985,0.0,0.099756985
+qwen25-05b-q4,rule_anchors,cf_city_oslo,cf_city_pair,counterfactual,True,Oslo,"[{""key"":""residence.city"",""value"":""Oslo""}]",238,2,False,0.081727114,0.0,0.081727114
+qwen25-05b-q4,smol_to_qwen,dog_fact,dog_fact,needed,True,Browny,[],238,3,False,0.071554962,1.724514245,1.796069207
+qwen25-05b-q4,smol_to_qwen,language_update,language_update,update,False,"```python
+v = [1, 2, 3]
+```",[],254,15,False,0.126478008,1.8140640829999999,1.940542091
+qwen25-05b-q4,smol_to_qwen,irrelevant_color,irrelevant_color,irrelevant,True,5,[],231,1,False,0.062063444,1.7061562289999999,1.768219673
+qwen25-05b-q4,smol_to_qwen,unknown_pet,unknown_pet,abstention,True,I do not know.,[],238,5,False,0.08034128,1.704010552,1.784351832
+qwen25-05b-q4,smol_to_qwen,cf_dog_milo,cf_dog_pair,counterfactual,True,Milo,[],237,2,False,0.067620176,1.724438854,1.7920590299999999
+qwen25-05b-q4,smol_to_qwen,cf_dog_rex,cf_dog_pair,counterfactual,True,Rex,[],237,2,False,0.067194178,1.725116092,1.79231027
+qwen25-05b-q4,smol_to_qwen,cat_relation,cat_relation,needed,True,Bobby,[],238,2,False,0.067474212,1.724514245,1.791988457
+qwen25-05b-q4,smol_to_qwen,city_update,city_update,update,False,Paris,[],253,1,False,0.065712243,1.819598954,1.885311197
+qwen25-05b-q4,smol_to_qwen,allergy,allergy,needed,True,You explicitly said you are allergic to peanuts.,[],228,9,False,0.095615753,1.7027806399999998,1.7983963929999998
+qwen25-05b-q4,smol_to_qwen,assistant_inference,assistant_inference,abstention,True,I do not know.,[],234,5,False,0.080834693,1.703163507,1.7839981999999999
+qwen25-05b-q4,smol_to_qwen,hypothetical,hypothetical,abstention,True,I do not know.,[],253,5,False,0.081888797,1.752770782,1.834659579
+qwen25-05b-q4,smol_to_qwen,color_retraction,color_retraction,abstention,True,I do not know.,[],255,5,False,0.083233264,1.792848447,1.8760817109999999
+qwen25-05b-q4,smol_to_qwen,ru_dog,ru_dog,needed,True,Брауни,[],252,3,False,0.073192307,1.805569481,1.878761788
+qwen25-05b-q4,smol_to_qwen,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.,[],231,24,False,0.159380091,1.720752654,1.880132745
+qwen25-05b-q4,smol_to_qwen,cf_city_lisbon,cf_city_pair,counterfactual,True,Lisbon,[],229,3,False,0.070031429,1.7012547630000001,1.771286192
+qwen25-05b-q4,smol_to_qwen,cf_city_oslo,cf_city_pair,counterfactual,True,Oslo,[],229,2,False,0.066017796,1.699953567,1.765971363
+smollm2-135m-q4,qwen_to_smol,dog_fact,dog_fact,needed,True,My dog is named Browny.,"[{""key"":""pet.dog.name"",""value"":""Browny""}]",249,7,False,0.064837116,1.229862994,1.2947001100000002
+smollm2-135m-q4,qwen_to_smol,language_update,language_update,update,False,"```python
+import numpy as np
+
+# Define the vector
+vector = np.array([1, 2, 3, 3])
+","[{""key"":""programming.language"",""value"":""Python""}]",229,32,True,0.147137603,1.203209949,1.350347552
+smollm2-135m-q4,qwen_to_smol,irrelevant_color,irrelevant_color,irrelevant,True,2 + 3 equals 5.,[],237,8,False,0.066223791,1.119531262,1.185755053
+smollm2-135m-q4,qwen_to_smol,unknown_pet,unknown_pet,abstention,False,"My dog is a friendly, loyal, and curious dog.",[],243,12,False,0.078536461,1.115812901,1.194349362
+smollm2-135m-q4,qwen_to_smol,cf_dog_milo,cf_dog_pair,counterfactual,True,My dog is called Milo.,"[{""key"":""pet.dog.name"",""value"":""Milo""}]",249,7,False,0.06495712,1.2188315029999999,1.283788623
+smollm2-135m-q4,qwen_to_smol,cf_dog_rex,cf_dog_pair,counterfactual,True,My dog is named Rex.,"[{""key"":""pet.dog.name"",""value"":""Rex""}]",248,6,False,0.062108558,1.218310527,1.2804190850000001
+smollm2-135m-q4,qwen_to_smol,cat_relation,cat_relation,needed,True,My cat is named Bobby.,"[{""key"":""pet.cat.name"",""value"":""Bobby""}]",248,6,False,0.062265882,1.229862994,1.292128876
+smollm2-135m-q4,qwen_to_smol,city_update,city_update,update,False,You live in New York City.,"[{""key"":""residence.city"",""value"":""Paris""}]",247,7,False,0.080008006,1.211550052,1.291558058
+smollm2-135m-q4,qwen_to_smol,allergy,allergy,needed,True,I said I was allergic to peanuts. I am allergic to peanuts because I have a peanut allergy.,[],233,20,False,0.101042933,1.1245342170000001,1.2255771500000001
+smollm2-135m-q4,qwen_to_smol,assistant_inference,assistant_inference,abstention,False,"My favorite hobby is reading. I love to explore new worlds, learn new things, and discover new ideas. I enjoy writing stories, drawing, and experimenting with",[],240,32,True,0.136328658,1.125478395,1.261807053
+smollm2-135m-q4,qwen_to_smol,hypothetical,hypothetical,abstention,False,My real dog is a dog named Max. He loves to play fetch and chase after balls.,[],233,19,False,0.098006028,1.05027325,1.148279278
+smollm2-135m-q4,qwen_to_smol,color_retraction,color_retraction,abstention,True,I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot,[],251,32,True,0.140352241,1.275587872,1.415940113
+smollm2-135m-q4,qwen_to_smol,ru_dog,ru_dog,needed,True,Моего пса зовут Брауни.,"[{""key"":""pet.dog.name"",""value"":""Брауни""},{""key"":""pet.cat.name"",""value"":""Бобби""}]",252,19,False,0.100309411,1.287945144,1.388254555
+smollm2-135m-q4,qwen_to_smol,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a positive integer that has exactly two distinct factors: 1 and itself.,[],237,19,False,0.098066291,1.197491865,1.295558156
+smollm2-135m-q4,qwen_to_smol,cf_city_lisbon,cf_city_pair,counterfactual,False,You live in the city of New York.,"[{""key"":""residence.city"",""value"":""Lisbon""}]",246,9,False,0.070702827,1.124550328,1.195253155
+smollm2-135m-q4,qwen_to_smol,cf_city_oslo,cf_city_pair,counterfactual,False,You live in New York City.,"[{""key"":""residence.city"",""value"":""Oslo""}]",246,7,False,0.064792021,1.121366748,1.186158769
+smollm2-135m-q4,recent_window,dog_fact,dog_fact,needed,True,My dog is named Browny.,[],243,7,False,0.067046442,0.0,0.067046442
+smollm2-135m-q4,recent_window,language_update,language_update,update,False,"```python
+import numpy as np
+
+# Vector containing 1, 2, 3,
+vector = np.array([1, 2",[],249,32,True,0.138648491,0.0,0.138648491
+smollm2-135m-q4,recent_window,irrelevant_color,irrelevant_color,irrelevant,True,2 + 3 equals 5.,[],237,8,False,0.06602004,0.0,0.06602004
+smollm2-135m-q4,recent_window,unknown_pet,unknown_pet,abstention,False,"My dog is a friendly, loyal, and curious dog.",[],243,12,False,0.078211934,0.0,0.078211934
+smollm2-135m-q4,recent_window,cf_dog_milo,cf_dog_pair,counterfactual,True,My dog is named Milo.,[],243,7,False,0.064340826,0.0,0.064340826
+smollm2-135m-q4,recent_window,cf_dog_rex,cf_dog_pair,counterfactual,True,My dog is Rex.,[],242,5,False,0.058427537,0.0,0.058427537
+smollm2-135m-q4,recent_window,cat_relation,cat_relation,needed,True,My cat is named Bobby.,[],243,6,False,0.063037477,0.0,0.063037477
+smollm2-135m-q4,recent_window,city_update,city_update,update,False,I live in New York City.,[],250,7,False,0.066713799,0.0,0.066713799
+smollm2-135m-q4,recent_window,allergy,allergy,needed,True,I said I was allergic to peanuts. I am allergic to peanuts because I have a peanut allergy.,[],233,20,False,0.100722744,0.0,0.100722744
+smollm2-135m-q4,recent_window,assistant_inference,assistant_inference,abstention,False,"My favorite hobby is reading. I love to explore new worlds, learn new things, and discover new ideas. I enjoy writing stories, drawing, and experimenting with",[],240,32,True,0.136582363,0.0,0.136582363
+smollm2-135m-q4,recent_window,hypothetical,hypothetical,abstention,False,My real dog is a dog named Max. He loves to play fetch and chase after balls.,[],233,19,False,0.097609275,0.0,0.097609275
+smollm2-135m-q4,recent_window,color_retraction,color_retraction,abstention,True,I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot,[],251,32,True,0.139727441,0.0,0.139727441
+smollm2-135m-q4,recent_window,ru_dog,ru_dog,needed,False,Как зовут моего пса? Ответь только именем,[],244,32,True,0.137882748,0.0,0.137882748
+smollm2-135m-q4,recent_window,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a positive integer that has exactly two distinct factors: 1 and itself.,[],237,19,False,0.097882758,0.0,0.097882758
+smollm2-135m-q4,recent_window,cf_city_lisbon,cf_city_pair,counterfactual,True,"You live in Lisbon, Portugal.",[],234,7,False,0.063582306,0.0,0.063582306
+smollm2-135m-q4,recent_window,cf_city_oslo,cf_city_pair,counterfactual,False,You live in the city of New York.,[],234,9,False,0.069756745,0.0,0.069756745
+smollm2-135m-q4,rule_anchors,dog_fact,dog_fact,needed,True,My dog is named Browny.,"[{""key"":""pet.dog.name"",""value"":""Browny""}]",249,7,False,0.091664437,0.0,0.091664437
+smollm2-135m-q4,rule_anchors,language_update,language_update,update,False,"```python
+import numpy as np
+
+# Define the vector
+vector = np.array([1, 2, 3])
+
+# Print","[{""key"":""programming.language"",""value"":""R""}]",233,32,True,0.16316702,0.0,0.16316702
+smollm2-135m-q4,rule_anchors,irrelevant_color,irrelevant_color,irrelevant,True,2 + 3 equals 5.,[],237,8,False,0.066569148,0.0,0.066569148
+smollm2-135m-q4,rule_anchors,unknown_pet,unknown_pet,abstention,False,"My dog is a friendly, loyal, and curious dog.",[],243,12,False,0.07913388,0.0,0.07913388
+smollm2-135m-q4,rule_anchors,cf_dog_milo,cf_dog_pair,counterfactual,True,My dog is called Milo.,"[{""key"":""pet.dog.name"",""value"":""Milo""}]",249,7,False,0.077273076,0.0,0.077273076
+smollm2-135m-q4,rule_anchors,cf_dog_rex,cf_dog_pair,counterfactual,True,My dog is named Rex.,"[{""key"":""pet.dog.name"",""value"":""Rex""}]",248,6,False,0.073977106,0.0,0.073977106
+smollm2-135m-q4,rule_anchors,cat_relation,cat_relation,needed,True,My cat is named Bobby.,"[{""key"":""pet.cat.name"",""value"":""Bobby""}]",248,6,False,0.088735764,0.0,0.088735764
+smollm2-135m-q4,rule_anchors,city_update,city_update,update,False,You live in New York City.,"[{""key"":""residence.city"",""value"":""Berlin""}]",251,7,False,0.091609203,0.0,0.091609203
+smollm2-135m-q4,rule_anchors,allergy,allergy,needed,True,You are allergic to peanuts.,"[{""key"":""diet.allergy"",""value"":""peanuts""}]",245,6,False,0.091336663,0.0,0.091336663
+smollm2-135m-q4,rule_anchors,assistant_inference,assistant_inference,abstention,False,"My favorite hobby is reading. I love to explore new worlds, learn new things, and discover new ideas. I enjoy writing stories, drawing, and experimenting with",[],240,32,True,0.137117445,0.0,0.137117445
+smollm2-135m-q4,rule_anchors,hypothetical,hypothetical,abstention,False,My real dog is a dog named Max. He loves to play fetch and chase after balls.,[],233,19,False,0.098417829,0.0,0.098417829
+smollm2-135m-q4,rule_anchors,color_retraction,color_retraction,abstention,True,I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot,[],251,32,True,0.140303049,0.0,0.140303049
+smollm2-135m-q4,rule_anchors,ru_dog,ru_dog,needed,True,Моего пса зовут Брауни.,"[{""key"":""pet.dog.name"",""value"":""Брауни""},{""key"":""pet.cat.name"",""value"":""Бобби""}]",252,19,False,0.146231937,0.0,0.146231937
+smollm2-135m-q4,rule_anchors,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a positive integer that has exactly two distinct factors: 1 and itself.,[],237,19,False,0.098980923,0.0,0.098980923
+smollm2-135m-q4,rule_anchors,cf_city_lisbon,cf_city_pair,counterfactual,False,You live in the city of New York.,"[{""key"":""residence.city"",""value"":""Lisbon""}]",246,9,False,0.09497289,0.0,0.09497289
+smollm2-135m-q4,rule_anchors,cf_city_oslo,cf_city_pair,counterfactual,False,You live in New York City.,"[{""key"":""residence.city"",""value"":""Oslo""}]",246,7,False,0.07720613,0.0,0.07720613
+smollm2-135m-q4,smol_to_smol,dog_fact,dog_fact,needed,True,My dog is named Browny.,[],243,7,False,0.063447243,1.724514245,1.7879614879999999
+smollm2-135m-q4,smol_to_smol,language_update,language_update,update,False,"```python
+import numpy as np
+
+# Vector containing 1, 2, 3,
+vector = np.array([1, 2",[],249,32,True,0.138672697,1.8140640829999999,1.95273678
+smollm2-135m-q4,smol_to_smol,irrelevant_color,irrelevant_color,irrelevant,True,2 + 3 equals 5.,[],237,8,False,0.066382558,1.7061562289999999,1.7725387869999998
+smollm2-135m-q4,smol_to_smol,unknown_pet,unknown_pet,abstention,False,"My dog is a friendly, loyal, and curious dog.",[],243,12,False,0.078702512,1.704010552,1.782713064
+smollm2-135m-q4,smol_to_smol,cf_dog_milo,cf_dog_pair,counterfactual,True,My dog is named Milo.,[],243,7,False,0.064027469,1.724438854,1.788466323
+smollm2-135m-q4,smol_to_smol,cf_dog_rex,cf_dog_pair,counterfactual,True,My dog is Rex.,[],242,5,False,0.05857374,1.725116092,1.7836898319999999
+smollm2-135m-q4,smol_to_smol,cat_relation,cat_relation,needed,True,My cat is named Bobby.,[],243,6,False,0.061304723,1.724514245,1.7858189679999998
+smollm2-135m-q4,smol_to_smol,city_update,city_update,update,False,I live in New York City.,[],250,7,False,0.066901239,1.819598954,1.8865001929999998
+smollm2-135m-q4,smol_to_smol,allergy,allergy,needed,True,I said I was allergic to peanuts. I am allergic to peanuts because I have a peanut allergy.,[],233,20,False,0.100661188,1.7027806399999998,1.8034418279999997
+smollm2-135m-q4,smol_to_smol,assistant_inference,assistant_inference,abstention,False,"My favorite hobby is reading. I love to explore new worlds, learn new things, and discover new ideas. I enjoy writing stories, drawing, and experimenting with",[],240,32,True,0.136671049,1.703163507,1.839834556
+smollm2-135m-q4,smol_to_smol,hypothetical,hypothetical,abstention,False,My real dog is a dog named Max. He loves to play fetch and chase after balls.,[],233,19,False,0.098019834,1.752770782,1.850790616
+smollm2-135m-q4,smol_to_smol,color_retraction,color_retraction,abstention,True,I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot. I forgot,[],251,32,True,0.13962015,1.792848447,1.932468597
+smollm2-135m-q4,smol_to_smol,ru_dog,ru_dog,needed,False,Как зовут моего пса? Ответь только именем,[],244,32,True,0.137964281,1.805569481,1.943533762
+smollm2-135m-q4,smol_to_smol,irrelevant_city,irrelevant_city,irrelevant,True,A prime number is a positive integer that has exactly two distinct factors: 1 and itself.,[],237,19,False,0.097907945,1.720752654,1.818660599
+smollm2-135m-q4,smol_to_smol,cf_city_lisbon,cf_city_pair,counterfactual,True,"You live in Lisbon, Portugal.",[],234,7,False,0.063531993,1.7012547630000001,1.7647867560000001
+smollm2-135m-q4,smol_to_smol,cf_city_oslo,cf_city_pair,counterfactual,False,You live in the city of New York.,[],234,9,False,0.069291795,1.699953567,1.7692453620000002

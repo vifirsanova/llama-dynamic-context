@@ -1,0 +1,11 @@
+{
+  "scope": "rule-anchor extraction/lifecycle/metrics ONLY; no model inference",
+  "cases": 16,
+  "byte_identical": true,
+  "serialized_all_case_stores_and_metrics_sha256": "fd28f84f423840820944726e8aa595ea2fd0ad4c0f62f8680bb638175be66c10",
+  "serialized_bytes": 19177,
+  "base_memory_cpp_sha256": "584b047bc8d62927c78240d04396197206cdd4ea4776f90538caf9bb3bddce7e",
+  "base_memory_hpp_sha256": "c687eacdc18c8aea74aa3f35ceefef7e9ad97ed6d68dd9789cb42e1289052478",
+  "current_memory_cpp_sha256": "2f69483a27980f5e61b52db222b9031797c50c8a6f4c99ad4205dc9f4869b679",
+  "current_memory_hpp_sha256": "fbce0ae777c2491cc51adcc42dfa166379765858ae90a159d5859caa7bd29596"
+}

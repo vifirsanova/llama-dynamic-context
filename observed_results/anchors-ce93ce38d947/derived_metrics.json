@@ -1,0 +1,1287 @@
+{
+  "kind": "external_run_metrics_user_exports_verified_NOT_native_runner_report",
+  "statistical_unit": "equal-weight mean of case/seed means within 14 operational groups; descriptive bootstrap 500 draws, mt19937_64 seed 42",
+  "models_or_GPU_executed": false,
+  "conditions": [
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "qwen_to_qwen",
+      "n_rows": 16,
+      "passed": 14,
+      "row_micro": 0.875,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.8571428571428571,
+        "ci_low": 0.6428571428571429,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.08466448143750001,
+        "mean_logical_llm_extraction_seconds": 1.1783875000625,
+        "mean_logical_end_to_end_seconds": 1.2630519815,
+        "embedding_cache_hits": 17,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "recent_window",
+      "n_rows": 16,
+      "passed": 14,
+      "row_micro": 0.875,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.8571428571428571,
+        "ci_low": 0.6428571428571429,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.082910407,
+        "mean_logical_llm_extraction_seconds": 0.0,
+        "mean_logical_end_to_end_seconds": 0.082910407,
+        "embedding_cache_hits": 0,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "rule_anchors",
+      "n_rows": 16,
+      "passed": 15,
+      "row_micro": 0.9375,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.9285714285714286,
+        "ci_low": 0.7857142857142857,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 1,
+          "rate": 0.5
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": true,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.0988982545625,
+        "mean_logical_llm_extraction_seconds": 0.0,
+        "mean_logical_end_to_end_seconds": 0.0988982545625,
+        "embedding_cache_hits": 3,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.5,
+          "ci_low": 0.0,
+          "ci_high": 1.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "smol_to_qwen",
+      "n_rows": 16,
+      "passed": 14,
+      "row_micro": 0.875,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.8571428571428571,
+        "ci_low": 0.6428571428571429,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.08241453956249999,
+        "mean_logical_llm_extraction_seconds": 1.7388441934375,
+        "mean_logical_end_to_end_seconds": 1.821258733,
+        "embedding_cache_hits": 0,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 1.0,
+          "ci_low": 1.0,
+          "ci_high": 1.0
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "qwen_to_smol",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5714285714285714,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 2,
+          "rate": 0.5
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": false,
+        "cf_city_oslo": false
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.0897296841875,
+        "mean_logical_llm_extraction_seconds": 1.1783875000625,
+        "mean_logical_end_to_end_seconds": 1.2681171842499996,
+        "embedding_cache_hits": 17,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 0.25,
+          "ci_low": 0.0,
+          "ci_high": 0.75
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "recent_window",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5357142857142857,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": false,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": false
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.090387057875,
+        "mean_logical_llm_extraction_seconds": 0.0,
+        "mean_logical_end_to_end_seconds": 0.090387057875,
+        "embedding_cache_hits": 0,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 0.25,
+          "ci_low": 0.0,
+          "ci_high": 0.75
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "rule_anchors",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5714285714285714,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 2,
+          "rate": 0.5
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": false,
+        "cf_city_oslo": false
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.10104353125,
+        "mean_logical_llm_extraction_seconds": 0.0,
+        "mean_logical_end_to_end_seconds": 0.10104353125,
+        "embedding_cache_hits": 3,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 0.25,
+          "ci_low": 0.0,
+          "ci_high": 0.75
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "smol_to_smol",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5357142857142857,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": false,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": false
+      },
+      "evidence": "native user-export payloads and report confirmed against the original event transcription",
+      "costs_native_confirmed": {
+        "mean_answer_stage_seconds": 0.090105026,
+        "mean_logical_llm_extraction_seconds": 1.7388441934375,
+        "mean_logical_end_to_end_seconds": 1.8289492194375,
+        "embedding_cache_hits": 0,
+        "note": "answer-stage wall includes retrieval/assembly/generation; logical extraction is added once per history for end-to-end accounting; shared warm caches and unequal tokenizers prevent controlled speed claims"
+      },
+      "category_metrics_native_confirmed": {
+        "update_correct": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        },
+        "abstention_correct": {
+          "n": 4,
+          "mean": 0.25,
+          "ci_low": 0.0,
+          "ci_high": 0.75
+        },
+        "false_personalization": {
+          "n": 2,
+          "mean": 0.0,
+          "ci_low": 0.0,
+          "ci_high": 0.0
+        }
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "qwen_to_qwen",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "qwen_to_qwen",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.07142857142857142,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "city_update",
+          "group": "city_update",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "rule_anchors",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.07142857142857142,
+        "ci_low": 0.0,
+        "ci_high": 0.21428571428571427
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "city_update",
+          "group": "city_update",
+          "delta": 1.0
+        }
+      ]
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "smol_to_qwen",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "smol_to_qwen",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.07142857142857142,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "city_update",
+          "group": "city_update",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "qwen_to_smol",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.03571428571428571,
+        "ci_low": -0.10714285714285714,
+        "ci_high": 0.21428571428571427
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "ru_dog",
+          "group": "ru_dog",
+          "delta": 1.0
+        },
+        {
+          "case_id": "cf_city_lisbon",
+          "group": "cf_city_pair",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "qwen_to_smol",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "rule_anchors",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.03571428571428571,
+        "ci_low": -0.10714285714285714,
+        "ci_high": 0.21428571428571427
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "ru_dog",
+          "group": "ru_dog",
+          "delta": 1.0
+        },
+        {
+          "case_id": "cf_city_lisbon",
+          "group": "cf_city_pair",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "smol_to_smol",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "smol_to_smol",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.03571428571428571,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.10714285714285714
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "ru_dog",
+          "group": "ru_dog",
+          "delta": -1.0
+        },
+        {
+          "case_id": "cf_city_lisbon",
+          "group": "cf_city_pair",
+          "delta": 1.0
+        }
+      ]
+    }
+  ],
+  "run_fingerprint": "ce93ce38d947ed02d137f9541d3f374e14bf9398d9ea267b973e49b81d6ad78b",
+  "evidence_scope": "Batch 1 user-pasted manifest/events reconciled with Batch 2 native summary, CSV, HTML, and all 40+32+128 exported payload envelopes. This is offline analysis, not model re-execution.",
+  "source_files": {
+    "answer_flags": {
+      "file": "answer_flags_from_events.jsonl",
+      "sha256": "d8298049daf603032d117c371a66103a626707ef6abb3cddf5478e88c72dd08e"
+    },
+    "extraction_flags": {
+      "file": "extraction_flags_from_events.jsonl",
+      "sha256": "930fb0f787d7fb4a11ae0f6035bfd7a02fd5e23198b3087fed24345e9f5c04b0"
+    },
+    "native_export": {
+      "file": "source_batch2.zip",
+      "sha256": "7d27546f05d2545b270d26d5a596c24050474527402dded80de9aac767cdc377",
+      "manifest": "batch2_sources.json"
+    }
+  },
+  "bootstrap_provenance": {
+    "implementation": "Existing C++ bootstrap_ci and aggregate copied verbatim from the shipped src/common.cpp into a statistics-only executable",
+    "copied_functions_sha256": "8a30c0a9066cc7cde461a04ef293de50672d897a0108d37e13095df5f70fd150",
+    "draws": 500,
+    "seed": 42,
+    "source_groups_order": "std::map lexicographic order; case means within groups first",
+    "model_inference": false,
+    "human_ratings": false,
+    "population_inference": "not warranted by manual suite",
+    "zero_CI_warning": "[0,0] only describes identical observed lexical flags; it does not establish population equivalence of methods"
+  },
+  "extraction_events_summary": [
+    {
+      "model": "smollm2-135m-q4",
+      "n_unique_calls": 20,
+      "schema_valid_calls": 0,
+      "schema_invalid_calls": 20,
+      "json_valid_calls": 18,
+      "json_syntax_error_count": 2,
+      "sum_reported_call_wall_seconds": 3.475308646,
+      "scope": "Native parse fields replayed with the shipped parser, source messages verified; full store/proposal counts are in verified_extractors."
+    },
+    {
+      "model": "qwen25-05b-q4",
+      "n_unique_calls": 20,
+      "schema_valid_calls": 20,
+      "schema_invalid_calls": 0,
+      "json_valid_calls": 20,
+      "json_syntax_error_count": 0,
+      "sum_reported_call_wall_seconds": 4.247657733,
+      "scope": "Native parse fields replayed with the shipped parser, source messages verified; full store/proposal counts are in verified_extractors."
+    }
+  ],
+  "coverage_checks": {
+    "unique_answer_keys": 128,
+    "unique_extraction_keys": 40,
+    "unique_store_keys": 32,
+    "durable_model_outputs": 168,
+    "payload_envelopes": 200,
+    "all_expected_keys_and_conditions_present": true,
+    "all_payload_sha256_valid": true,
+    "all_raw_prompts_and_parse_replay_match": true,
+    "all_deterministic_store_replays_match": true,
+    "all_case_hashes_and_lexical_scores_match": true,
+    "all_recorded_per_generation_CUDA_audits_positive": true,
+    "GPU_execution_repeated_or_externally_profiled_by_assistant": false,
+    "details": "batch2_verification.json"
+  },
+  "observed_flag_equivalences": [
+    {
+      "answerer": "smollm2-135m-q4",
+      "conditions": [
+        "smol_to_smol",
+        "recent_window"
+      ],
+      "same_on_all_cases": true
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "conditions": [
+        "smol_to_qwen",
+        "recent_window"
+      ],
+      "same_on_all_cases": true
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "conditions": [
+        "qwen_to_smol",
+        "rule_anchors"
+      ],
+      "same_on_all_cases": true
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "conditions": [
+        "qwen_to_qwen",
+        "recent_window"
+      ],
+      "same_on_all_cases": true
+    }
+  ],
+  "preliminary_interpretation": [
+    "The complete 40 extraction + 32 store + 128 answer payload set was received, integrity-checked and deterministically replayed offline where model execution is not required. All prior success counts and group CIs are confirmed.",
+    "Smol: 18/20 syntactically valid JSON outputs, 0/20 correct anchor envelopes, 0 candidates and 16/16 entirely empty stores in this exact prompt/Q4/greedy configuration. Both Smol-extractor conditions reproduce recent-window prompts and output token IDs 16/16.",
+    "Qwen: 20/20 correct JSON field shape, but active exact key-value precision/recall are 16/19=0.842105. Empty arrays on both corrections leave Python and Paris stale; color.allergy is rejected as unsupported; user.name=I own a cookbook passes provenance validation but is semantically wrong.",
+    "No LLM-extractor condition exceeds the rule-control lexical group macro in this manual diagnostic suite. Qwen-to-Smol has the same success flags as rules; Qwen-to-Qwen misses city_update where rules pass.",
+    "Language update is not exclusively a storage failure: both rule controls select and present the correct R correction but both answerers generate Python code. Allergy answers pass even without a stored allergy anchor, with the original source still in recent context.",
+    "All 168 generation/answer records pass the recorded strict-CUDA audit predicate; this is artifact consistency, not independent GPU kernel profiling, binary attestation or an 8-hour stress test."
+  ],
+  "native_summary_sha256": "61395279dedc42c83ac79a6a9b6a5cbfb93d3896e81348f8e1c60a0d77cc3d73",
+  "history": "batch1/ contains the pre-artifact provisional observation and report; original manual event JSONL remains unchanged in this directory",
+  "verified_extractors": [
+    {
+      "model": "smollm2-135m-q4",
+      "unique_generations": 20,
+      "json_valid": 18,
+      "schema_valid": 0,
+      "generation_limit_hits": 2,
+      "unique_candidate_proposals": 0,
+      "unique_proposals_accepted": 0,
+      "unique_proposals_rejected": 0,
+      "parse_errors": {
+        "expected-single-anchors-array-at-most-eight-items": 18,
+        "not-strict-json-no-repair-or-code-fence-stripping": 2
+      },
+      "unique_cost": {
+        "wall_seconds": 3.475308646,
+        "prompt_tokens": 6303,
+        "generated_tokens": 805
+      },
+      "stores": {
+        "snapshots": 16,
+        "empty_stores": 16,
+        "active_record_count": 0,
+        "all_record_count": 0,
+        "matched_active_key_values": 0,
+        "gold_active_key_values": 19,
+        "exact_micro_precision": null,
+        "exact_micro_recall": 0.0,
+        "false_positive_active_key_values": 0,
+        "false_negative_gold_key_values": 19,
+        "evictions": 0,
+        "stores_without_active_records": 16
+      },
+      "logical_per_history": {
+        "source_occurrences": 51,
+        "candidate_proposals": 0,
+        "added": 0,
+        "rejected": 0,
+        "retraction_events": 1,
+        "retracted_records": 0
+      },
+      "interpretation": "Exact key + case-insensitive value against the shipped manual gold. Reused messages/facts across 16 histories are not independent generations, nor general semantic precision/recall.",
+      "json_user_text_wrapper_outputs": 18,
+      "exact_user_text_echoes": 14
+    },
+    {
+      "model": "qwen25-05b-q4",
+      "unique_generations": 20,
+      "json_valid": 20,
+      "schema_valid": 20,
+      "generation_limit_hits": 0,
+      "unique_candidate_proposals": 25,
+      "unique_proposals_accepted": 18,
+      "unique_proposals_rejected": 7,
+      "parse_errors": {},
+      "unique_cost": {
+        "wall_seconds": 4.247657733,
+        "prompt_tokens": 5740,
+        "generated_tokens": 669
+      },
+      "stores": {
+        "snapshots": 16,
+        "empty_stores": 2,
+        "active_record_count": 19,
+        "all_record_count": 20,
+        "matched_active_key_values": 16,
+        "gold_active_key_values": 19,
+        "exact_micro_precision": 0.8421052631578947,
+        "exact_micro_recall": 0.8421052631578947,
+        "false_positive_active_key_values": 3,
+        "false_negative_gold_key_values": 3,
+        "evictions": 0,
+        "stores_without_active_records": 3
+      },
+      "logical_per_history": {
+        "source_occurrences": 51,
+        "candidate_proposals": 102,
+        "added": 20,
+        "rejected": 82,
+        "retraction_events": 1,
+        "retracted_records": 1
+      },
+      "interpretation": "Exact key + case-insensitive value against the shipped manual gold. Reused messages/facts across 16 histories are not independent generations, nor general semantic precision/recall.",
+      "json_user_text_wrapper_outputs": 0,
+      "exact_user_text_echoes": 0
+    }
+  ],
+  "native_paired_comparisons": [
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "qwen_to_qwen",
+      "right": "recent_window",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "qwen_to_qwen",
+      "right": "rule_anchors",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.07142857142857142,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.0
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "qwen_to_qwen",
+      "right": "smol_to_qwen",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "recent_window",
+      "right": "rule_anchors",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.07142857142857142,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.0
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "recent_window",
+      "right": "smol_to_qwen",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "rule_anchors",
+      "right": "smol_to_qwen",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.07142857142857142,
+        "ci_low": 0.0,
+        "ci_high": 0.21428571428571427
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "qwen_to_smol",
+      "right": "recent_window",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.03571428571428571,
+        "ci_low": -0.10714285714285714,
+        "ci_high": 0.21428571428571427
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "qwen_to_smol",
+      "right": "rule_anchors",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "qwen_to_smol",
+      "right": "smol_to_smol",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.03571428571428571,
+        "ci_low": -0.10714285714285714,
+        "ci_high": 0.21428571428571427
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "recent_window",
+      "right": "rule_anchors",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.03571428571428571,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.10714285714285714
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "recent_window",
+      "right": "smol_to_smol",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "rule_anchors",
+      "right": "smol_to_smol",
+      "difference": "left minus right",
+      "matched_rows": 16,
+      "all_available_rows_matched": true,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.03571428571428571,
+        "ci_low": -0.10714285714285714,
+        "ci_high": 0.21428571428571427
+      }
+    }
+  ],
+  "native_pairwise_note": "Native report includes all 12 pairwise contrasts, previous event reconstruction had 10 reference contrasts; all 10 overlap numerically, allowing sign reversal. No new scientific run.",
+  "prompt_and_answer_comparisons": [
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "smol_to_smol",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 16,
+      "identical_formatted_prompt_hash": 16,
+      "identical_answer_texts": 16,
+      "identical_generated_token_ids": 16
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "smol_to_qwen",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 16,
+      "identical_formatted_prompt_hash": 16,
+      "identical_answer_texts": 16,
+      "identical_generated_token_ids": 16
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "qwen_to_smol",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 7,
+      "identical_formatted_prompt_hash": 7,
+      "identical_answer_texts": 9,
+      "identical_generated_token_ids": 9
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "qwen_to_qwen",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 7,
+      "identical_formatted_prompt_hash": 7,
+      "identical_answer_texts": 15,
+      "identical_generated_token_ids": 15
+    }
+  ]
+}

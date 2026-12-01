@@ -1,0 +1,83 @@
+{
+  "kind": "Browser UI with intercepted SYNTHETIC HTTP fixtures only; no C++ server execution, no GPU/model inference",
+  "pass": true,
+  "checks": [
+    {
+      "name": "eight_explicit_conditions_four_pairs_four_shared_controls",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "no_training_and_no_fallback_scope_visible",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "default_greedy_run_is_not_labeled_independent_repetitions",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "resume_off_for_fresh_output",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "extract_button_posts_native_stage_and_csrf",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "all_start_buttons_disabled_while_worker_runs",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "stop_updates_paused_state",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "answer_button_uses_resume_and_correct_phase",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "whole_matrix_button_uses_all_stage",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "native_error_is_visible_not_silently_retried",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "worker_log_is_plain_text",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "report_link_is_same_origin",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "desktop_no_page_overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "mobile_no_page_overflow",
+      "pass": true,
+      "detail": {}
+    },
+    {
+      "name": "no_browser_javascript_errors",
+      "pass": true,
+      "detail": {
+        "errors": []
+      }
+    }
+  ]
+}

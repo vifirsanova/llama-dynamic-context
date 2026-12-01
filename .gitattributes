@@ -1,0 +1,24 @@
+# Preserve delivered scientific/source and evidence bytes across Git checkouts.
+# Existing llama.cpp fork source outside these new paths keeps its old behavior.
+/.gitattributes -text
+/.gitignore -text
+/README.md -text
+/run.sh -text
+/REPO_UPDATE_MANIFEST.json -text
+/REPO_UPDATE_SHA256SUMS.txt -text
+/contextlab_cpp/** -text
+/observed_results/** -text
+/tools/** -text
+/docs/REPO_UPDATE_RU.md -text
+/docs/repo_update_checks.json -text
+/docs/archive/** -text
+
+# Frozen evidence/licenses intentionally retain CRLF, EOF blank lines and spaces.
+# Whitespace checks stay enabled for current runtime and utility source code.
+/observed_results/** -whitespace
+/docs/archive/** -whitespace
+/contextlab_cpp/docs/archive/** -whitespace
+/contextlab_cpp/third_party/HTTPLIB_LICENSE -whitespace
+/contextlab_cpp/third_party/JSON_LICENSE -whitespace
+/contextlab_cpp/validation/anchors-v1/unit_cuda_build.txt -whitespace
+/contextlab_cpp/validation/anchors-v1/unit_reference.txt -whitespace

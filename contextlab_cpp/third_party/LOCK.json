@@ -1,0 +1,18 @@
+{
+  "third_party/json.hpp": {
+    "url": "https://raw.githubusercontent.com/nlohmann/json/v3.11.3/single_include/nlohmann/json.hpp",
+    "sha256": "9bea4c8066ef4a1c206b2be5a36302f8926f7fdc6087af5d20b417d0cf103ea6"
+  },
+  "third_party/httplib.h": {
+    "url": "https://raw.githubusercontent.com/yhirose/cpp-httplib/v0.20.1/httplib.h",
+    "sha256": "7d3f813d05dad23b9c66eb6d9c1ff3d66f6acfaf6e5900ce960f7990e78079ea"
+  },
+  "third_party/JSON_LICENSE": {
+    "url": "https://raw.githubusercontent.com/nlohmann/json/v3.11.3/LICENSE.MIT",
+    "sha256": "86b998c792894ccb911a1cb7994f7a9652894e7a094c0b5e45be2f553f45cf14"
+  },
+  "third_party/HTTPLIB_LICENSE": {
+    "url": "https://raw.githubusercontent.com/yhirose/cpp-httplib/v0.20.1/LICENSE",
+    "sha256": "4b45cbe16d7b71b89ae6127e26e0d90a029198ca5e958ad8e3d0b8bbed364d8b"
+  }
+}

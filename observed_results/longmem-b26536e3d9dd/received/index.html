@@ -1,0 +1,52 @@
+<!doctype html><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>LongMemEval report</title><style>body{font:16px system-ui;background:#0c1222;color:#e2e8f0;padding:24px}pre{white-space:pre-wrap;max-width:1100px;margin:auto}</style><pre># LongMemEval: предварительные локальные результаты
+
+Статус: **paused**. Полный набор: **нет**.
+
+Fingerprint: `b26536e3d9ddf22d56a7f32fcf041223e46fcbc7a988a539de3823d25e6c1d5f`
+
+Qwen2.5-0.5B-Instruct Q4 → тот же Qwen; одна резидентная модель, без обучения. Новая general-evidence схема, не прежняя 8-key серия.
+
+## Покрытие
+
+- Raw generations: 39804; format errors: 17921; limit hits: 6783.
+- Stores: 138 / 1000. Ответы: 276 / 2000.
+- Полные четырёхклеточные пары: 69; из них oracle-short помещается в baseline ceiling: 69.
+- Подтверждены записанные positive CUDA audits: 39804 raw + 276 answers. Это не независимое профилирование.
+
+## Основной held-out test: парные случаи с помещающимся oracle-short
+
+| История | Метод | Cases / groups | Token F1 macro | EM macro | Mean prompt tokens | Answer stage, s | Logical E2E, s |
+|---|---|---:|---:|---:|---:|---:|---:|
+|oracle_short|baseline|63 / 63|0.0075|0.0000|3668.3|1.0608|1.0608|
+|oracle_short|anchors|63 / 63|0.0075|0.0000|4173.6|1.3342|12.0610|
+|long|baseline|63 / 63|0.0081|0.0000|15962.0|7.9750|7.9750|
+|long|anchors|63 / 63|0.0065|0.0000|13028.2|7.4854|400.8673|
+
+## Заранее заданные F1-контрасты
+
+| Контраст | Cases | Δ [95% CI] | Holm p |
+|---|---:|---:|---:|
+|short|63|0.0000 [0.0000; 0.0000]|1.0000|
+|long|63|-0.0015 [-0.0041; 0.0000]|1.0000|
+|length_interaction|63|-0.0015 [-0.0041; 0.0000]|1.0000|
+
+Interaction = (anchors − baseline)long − (anchors − baseline)oracle-short. Пустые/частичные данные не подтверждают гипотезу. Даже положительный F1-контраст не равен официальной semantic QA accuracy. Размер выборки не гарантирует значимость.
+
+## Ограничения
+
+- Preliminary local diagnostics, not official LongMemEval GPT-4o-judged accuracy or human usefulness.
+- Oracle-short uses gold evidence-session IDs to construct the variant, never to select memory or to prompt the extractor. Not a natural short-chat sample.
+- Long baseline is a rolling transcript window with the same prompt ceiling, not an unsupported full 115k-token Qwen prefill. Actual retained tokens are reported.
+- General keys are LLM-proposed; exact copied spans establish provenance, not entailment. Only exact normalized role/slot versioning; historical versions retained. Only a conservative explicit English forget-command + exact copied value rule; no general free-form retraction or secure unlearning.
+- Primary test contrasts require all four outputs and oracle-short fitting the baseline ceiling. Coverage/overflow exclusions are outcome-independent and reported.
+- Groups connect shared evidence-session IDs; shared filler and public benchmark construction still limit population inference.
+- 2000-draw percentile group bootstrap and 10000-draw paired sign flips; Holm for three planned F1 contrasts. Descriptive, not a guarantee of statistical significance or causal generality.
+- Shared warm caches and unequal actual prompt lengths prevent controlled speed/VRAM advantage claims. Logical extraction cost is not additional actual generations.
+- Recorded CUDA placement audits are not independent GPU/hardware/binary certification. No neural training, external API judge or proprietary-agent comparison.
+
+## Артефакты
+
+`manifest.json`, `suite.json`, `cases/`, `chunks/`, `raw/`, `stores/`, `answers/`, `preflight/`, `events.jsonl`, `reports/summary.json`, `reports/answers.csv`. Автоматический `RESULTS_FOR_ASSISTANT.md` содержит читаемый итог и lossless compressed payloads. Embedding vectors/веса/исходный downloaded corpus не вкладываются; версии и SHA фиксируются, выбранные frozen histories включены.
+
+Sources: Di Wu et al., *LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory*, ICLR 2025, https://arxiv.org/abs/2410.10813 ; https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned .
+</pre>

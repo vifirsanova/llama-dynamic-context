@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "recipe": "native-bt-head-score-function-v1",
+  "profile": "smoke",
+  "notes": "Strict CUDA tensor execution (LLM, dense attention hook, Q/K gate forward/backward, BT head, optimizer and vector scoring); fail-closed graph audit. CPU handles strings, metadata, IO and reports. Native adaptation, NOT exact Transformers LoRA/ST or external method reproduction.",
+  "models": [
+    {
+      "id": "smollm2-135m-q4",
+      "path": "${CTX_MODEL_DIR}/SmolLM2-135M-Instruct-Q4_K_M.gguf",
+      "url": "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/SmolLM2-135M-Instruct-Q4_K_M.gguf",
+      "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+      "bytes": 105454432,
+      "license": "apache-2.0"
+    }
+  ],
+  "runtime": {
+    "context": 768,
+    "batch": 32,
+    "threads": 2,
+    "gpu_layers": -1,
+    "device": "cuda_strict"
+  },
+  "resources": {
+    "max_rss_mb": 0,
+    "min_available_mb": 192,
+    "max_gpu_temp_c": 82,
+    "resume_gpu_temp_c": 72,
+    "cooldown_timeout_seconds": 900,
+    "max_cpu_temp_c": 95,
+    "resume_cpu_temp_c": 85,
+    "max_gpu_used_mb": 7168,
+    "min_gpu_free_mb": 512,
+    "require_gpu_monitor": true
+  },
+  "max_hours": 0.65,
+  "data": {
+    "hh_files": [
+      {
+        "split": "train",
+        "path": "${CTX_DATA_DIR}/hh-helpful-train.jsonl.gz",
+        "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf/resolve/09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa/helpful-base/train.jsonl.gz",
+        "sha256": "518a5bf288456fc9f3b7c980c54116fba0c52f274d3f4d344675d83e4058f6f4"
+      },
+      {
+        "split": "test",
+        "path": "${CTX_DATA_DIR}/hh-helpful-test.jsonl.gz",
+        "url": "https://huggingface.co/datasets/Anthropic/hh-rlhf/resolve/09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa/helpful-base/test.jsonl.gz",
+        "sha256": "8be3fc1a13b27901631696f2be6f184c799f1baeaf145f53ac5db24960adc37b"
+      }
+    ],
+    "reward_train_pairs": 8,
+    "reward_validation_pairs": 4,
+    "gate_train_prompts": 2,
+    "eval_pairs": 2,
+    "prompt_tokens": 192,
+    "answer_tokens": 48,
+    "reference_tokens": 512
+  },
+  "reward": {
+    "epochs": 2,
+    "learning_rate": 0.01,
+    "weight_decay": 0.0001,
+    "checkpoint_every": 4
+  },
+  "training": {
+    "estimator": "bernoulli-score-function",
+    "pooling": "mean",
+    "hidden": 64,
+    "block": 16,
+    "every_n": 2,
+    "alphas": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "rollouts": 2,
+    "max_steps": 2,
+    "max_new_tokens": 4,
+    "learning_rate": 0.0003,
+    "weight_decay": 0,
+    "tau_start": 1.0,
+    "tau_end": 0.2,
+    "lambda_gate": 1.0,
+    "lambda_kl": 0.0,
+    "temperature": 0.8,
+    "top_k": 32,
+    "mask_ablations": true,
+    "max_low_gradient_steps": 12
+  },
+  "evaluation": {
+    "cases": "data/memory_cases.jsonl",
+    "case_limit": 6,
+    "hh_limit": 1,
+    "seeds": [
+      17
+    ],
+    "prompt_budget": 256,
+    "full_history_budget": 704,
+    "max_new_tokens": 12,
+    "temperature": 0.0,
+    "top_k": 32,
+    "embedding_max_tokens": 96,
+    "retrieval_candidates": 16,
+    "anchor_capacity": 128
+  },
+  "modes": [
+    {
+      "id": "full_history",
+      "family": "full"
+    },
+    {
+      "id": "recent_window",
+      "family": "recent"
+    },
+    {
+      "id": "random_kv_015",
+      "family": "random_kv",
+      "trim_fraction": 0.15,
+      "min_keep": 50,
+      "compact": true
+    },
+    {
+      "id": "raw_attention_kv",
+      "family": "raw_attention_kv",
+      "threshold": 0.05,
+      "min_keep": 50,
+      "compact": true
+    },
+    {
+      "id": "probability_kv",
+      "family": "probability_kv",
+      "threshold": 0.005,
+      "min_keep": 50,
+      "compact": true
+    },
+    {
+      "id": "sinks_recent_kv",
+      "family": "sinks_recent_kv",
+      "sinks": 4,
+      "recent": 96,
+      "min_keep": 50,
+      "compact": true
+    },
+    {
+      "id": "random_gate_a050",
+      "family": "random_gate",
+      "alpha": 0.5,
+      "block": 16,
+      "every_n": 2,
+      "mask_kind": "multiply"
+    },
+    {
+      "id": "semantic_anchors",
+      "family": "anchors"
+    },
+    {
+      "id": "oracle_anchors",
+      "family": "oracle_anchors"
+    }
+  ]
+}

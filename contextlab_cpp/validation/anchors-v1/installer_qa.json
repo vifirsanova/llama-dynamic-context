@@ -1,0 +1,39 @@
+{
+  "scope": "Filesystem-only installer and refusal checks; NO model inference",
+  "checks": [
+    {
+      "name": "clean_clone_install",
+      "pass": true,
+      "stdout": "Verifying original package source hashes (no edits to base)...\nVerifying complete extension payload...\n\nCreated clean anchors source tree: /home/user/.cache/contextlab/anchors-dev/install-clone\nOld source tree unchanged: /home/user/.cache/contextlab/anchors-dev/install-base\nNo model inference was executed by this installer. Next:\n  cd /home/user/.cache/contextlab/anchors-dev/install-clone\n  ./run.sh anchors-smoke\n  ./run.sh anchors\n  # optional UI: ./run.sh anchors-ui --port 8081\nRead START_ANCHORS_RU.md before running. No GPU quality results are bundled.\n",
+      "stderr": ""
+    },
+    {
+      "name": "old_source_and_results_unchanged",
+      "pass": true
+    },
+    {
+      "name": "old_scientific_outputs_not_copied",
+      "pass": true
+    },
+    {
+      "name": "existing_destination_refused",
+      "pass": true
+    },
+    {
+      "name": "nested_destination_refused_without_touching_base",
+      "pass": true
+    },
+    {
+      "name": "modified_base_refused_no_new_tree",
+      "pass": true
+    },
+    {
+      "name": "new_owned_tree_manifest_matches",
+      "pass": true
+    },
+    {
+      "name": "protected_project_not_referenced_by_installer",
+      "pass": true
+    }
+  ]
+}

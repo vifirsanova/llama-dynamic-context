@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "recipe": "longmemeval-general-evidence-v1",
+  "status": "CPU_REFERENCE_AND_METADATA_PASS__TARGET_CUDA_NOT_RUN",
+  "new_scientific_neural_results": false,
+  "actual_new_CUDA_build": false,
+  "actual_new_CUDA_model_forward": false,
+  "actual_new_target_GPU_resume": false,
+  "official_LongMemEval_judge": false,
+  "human_ratings_collected": false,
+  "source_only_clean_launcher": {
+    "pass": true,
+    "source_files_byte_equal": 94,
+    "command": "CTX_CPU_REFERENCE=1 CTX_OFFLINE=1 ./run.sh longmem-test",
+    "scope": "Real fresh-source reference/metadata build through run.sh. No scientific inference.",
+    "CTest_passed": 3,
+    "CTest_total": 3,
+    "legacy_checks": 111,
+    "anchors_checks": 75,
+    "new_checks": 210,
+    "binary_sha256": "7d587734a060c0abf2ecf7985cb94875a6f9f69c5363e288b7d8c2f54563c284",
+    "flags": "Release -O2 -DNDEBUG; GNU14.2.0"
+  },
+  "live_UI_HTTP_checks": {
+    "passed": 15,
+    "total": 15,
+    "record": "ui_http.json",
+    "javascript_syntax_node_v20_20_2_pass": true,
+    "browser_visual_acceptance": false
+  },
+  "real_pinned_data_prepare_export": {
+    "pass": true,
+    "record": "prepare_export_checks.json",
+    "model_forward": false
+  },
+  "full_Qwen_vocabulary_only_workload": {
+    "pass": true,
+    "reproduced_twice_same_counts": true,
+    "cases": 500,
+    "groups": 495,
+    "dev": 50,
+    "test": 450,
+    "unique_extraction_generations": 226707,
+    "unique_extraction_prompt_tokens": 103318095,
+    "potential_primary_test_QA": 436,
+    "potential_primary_test_groups": 432,
+    "record": "workload.json.gz",
+    "neural_inference": false
+  },
+  "preservation": {
+    "protected_files_unchanged": 216,
+    "original_Transformers_v1_1_files_unchanged": 210,
+    "old_anchors_owned_files": 78,
+    "unchanged_old_owned_files": 74,
+    "modified_integration_and_doc_files": [
+      "CMakeLists.txt",
+      "README.md",
+      "run.sh",
+      "src/main.cpp"
+    ],
+    "old_anchors_logic_changed": false
+  },
+  "new_GPU_acceptance_required": [
+    "Fresh strict-CUDA build on RTX4070",
+    "Actual full-offload/scheduler forward, embedding and generation",
+    "Target checkpoint/resume/idempotence",
+    "Long-prompt VRAM/thermal behaviour",
+    "Benchmark answers and local diagnostic metrics"
+  ],
+  "limitations": [
+    "Positive audit objects in unit fixtures are explicitly synthetic, never GPU evidence.",
+    "No NVIDIA device in development sandbox.",
+    "8h is a per-invocation compute budget, not a completion guarantee.",
+    "Oracle-short and bounded long baseline are not a pure natural-length/full-context comparison.",
+    "Historical manifests are historical; LONGMEM_SOURCE_MANIFEST.json describes this delivery."
+  ]
+}

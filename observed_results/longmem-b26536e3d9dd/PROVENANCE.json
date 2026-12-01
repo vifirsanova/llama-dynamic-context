@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "run_fingerprint": "b26536e3d9ddf22d56a7f32fcf041223e46fcbc7a988a539de3823d25e6c1d5f",
+  "run_status": "paused",
+  "received_files": {
+    "answers.csv": {
+      "bytes": 45696,
+      "sha256": "f671ab921b4dddc2f72f901eff652ebf07fa24fdf36821961ba1046d6f34fdf7"
+    },
+    "summary-2.json": {
+      "bytes": 31831,
+      "sha256": "4218c933d13b268e4b94eee3621f171ec148eba7fe67f70bcceb396a0b35d35e"
+    },
+    "index.html": {
+      "bytes": 4592,
+      "sha256": "00d8b5216c32ded2f73f7076ac1864ea7e3a684294c3f68d0c8d48e890ff835a"
+    }
+  },
+  "public_S": {
+    "repository": "https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned",
+    "revision": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+    "file": "longmemeval_s_cleaned.json",
+    "bytes": 277383467,
+    "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+    "verification": "Full file downloaded and size/SHA checked during the original deep offline review, not redownloaded by the packaged C++ checker. Full corpus is not redistributed."
+  },
+  "public_oracle": {
+    "file": "longmemeval_oracle.json",
+    "bytes": 15388478,
+    "sha256": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c",
+    "comparison": "All 69 questions, golds, types, answer-session IDs and evidence-session messages match pinned S; question_date differs in all 69. Oracle is not used as a replacement for actual run prompts."
+  },
+  "derived_files": {
+    "deep_analysis.json": {
+      "bytes": 159459,
+      "sha256": "b72f31b09949710f1f90ed164be406099ad0186db1d56c0ae242cb2595ab497d"
+    },
+    "case_reviews.json": {
+      "bytes": 17555,
+      "sha256": "96925096715fa9eb325dde84a1b7f2752ac0bb8f7a1e817a922241f1131d3534"
+    },
+    "source_witnesses.json": {
+      "bytes": 2634,
+      "sha256": "9d791170563c38d81adfedbb317612f962128738cbd092579425343dfa6459d8"
+    },
+    "repo_offline_check.json": {
+      "bytes": 3865,
+      "sha256": "f4c79ac6ddf327c882c831a62eb58a3c5cc23af7d159a41a9953f43cc0cf86fd"
+    }
+  },
+  "diagnostic_report": {
+    "bytes": 32598,
+    "sha256": "403ddd818d6b16b8651e6942c3a787df7718a40b1467d09d1735b434abc8e8c4"
+  },
+  "verification_scope": {
+    "answers_reviewed": 276,
+    "complete_qa": 69,
+    "test_qa": 63,
+    "answerable_test_qa": 60,
+    "all_EM_F1_recomputed_match": true,
+    "full_answer_reviews": 14,
+    "exact_archival_user_echoes": 4,
+    "actual_packed_prompts_received": false,
+    "full_raw_stores_binary_received": false,
+    "independent_GPU_certification": false,
+    "new_neural_inference": false,
+    "training": false,
+    "API_judge": false,
+    "experiment_resume": false
+  },
+  "limits": [
+    "Source hits are received source-turn identities, not independently audited prompt packing or answer-span correctness.",
+    "Cached public-data excerpts are distinct from external-run prompts.",
+    "Local lexical metrics are not official semantic accuracy.",
+    "Reported bootstrap/Monte Carlo intervals and p-values are preserved, not recomputed by the small packaged checker."
+  ]
+}

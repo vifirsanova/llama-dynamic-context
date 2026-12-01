@@ -1,0 +1,187 @@
+{
+  "scope": "Vocabulary-only; no neural forward/training. Same exact counts reproduced twice with the pinned GGUF and corpus.",
+  "workload_sha256": "13d7639ea483e1ff7968b1d5d93c1960fbf8573fce4a83ce28ab11cc7c49d03b",
+  "workload_gzip_sha256": "4aeb8e03a94ff7674a87034321e57c8fa2b4178418b4b0b304f8d71e6a265b88",
+  "measurement_code_sha256": {
+    "src/longmem.cpp": "f9548c74599618053e185f932ac9a989343ba8f96b5aeb5b53e9f47c63f3e0f3",
+    "src/longmem_core.cpp": "87341be9d3643acc986c077324aeb030566fe468d6331001377b29a7ac0bf13b",
+    "src/longmem_data.cpp": "871550b519f8fe2b1709acd985551547f099646dd5a42277c13b20686e52c5ed",
+    "src/longmem_size.cpp": "f42e17a39285ed371a27677b98ad9fc7567f4354696a173c282a5583f3cd48b5",
+    "configs/longmem.json": "15cf5a68dd8f203801682f1513c48e99e2c00cebd206dc45e6b5a9e99a53c060"
+  },
+  "corpus_bytes": 277383467,
+  "corpus_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "Qwen_GGUF_bytes": 491400032,
+  "Qwen_GGUF_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "duplicate_session_occurrences": [
+    {
+      "id": "58bf7951",
+      "session": "07b7a667_1",
+      "indices": [
+        17,
+        47
+      ],
+      "dates": [
+        "2023/05/23 (Tue) 23:54",
+        "2023/05/29 (Mon) 13:56"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "1e043500",
+      "session": "d5d1f9c4",
+      "indices": [
+        11,
+        26
+      ],
+      "dates": [
+        "2023/05/21 (Sun) 11:42",
+        "2023/05/24 (Wed) 06:24"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "001be529",
+      "session": "sharegpt_SYbLHTK_0",
+      "indices": [
+        25,
+        49
+      ],
+      "dates": [
+        "2023/05/25 (Thu) 12:40",
+        "2023/05/30 (Tue) 04:52"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "d23cf73b",
+      "session": "334ab2f1",
+      "indices": [
+        31,
+        34
+      ],
+      "dates": [
+        "2023/05/26 (Fri) 12:34",
+        "2023/05/27 (Sat) 12:59"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "caf03d32",
+      "session": "sharegpt_YCfhENU_0",
+      "indices": [
+        9,
+        12
+      ],
+      "dates": [
+        "2023/05/23 (Tue) 05:09",
+        "2023/05/24 (Wed) 05:53"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "91b15a6e",
+      "session": "sharegpt_fgnzLtE_0",
+      "indices": [
+        3,
+        5
+      ],
+      "dates": [
+        "2023/05/21 (Sun) 08:40",
+        "2023/05/22 (Mon) 00:50"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "078150f1",
+      "session": "sharegpt_z7Ogy29_0",
+      "indices": [
+        11,
+        32
+      ],
+      "dates": [
+        "2023/05/22 (Mon) 17:27",
+        "2023/05/28 (Sun) 07:12"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "gpt4_4929293b",
+      "session": "sharegpt_81riySf_0",
+      "indices": [
+        8,
+        27
+      ],
+      "dates": [
+        "2023/04/12 (Wed) 05:52",
+        "2023/04/30 (Sun) 18:46"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "gpt4_76048e76",
+      "session": "8fcaf3a9_2",
+      "indices": [
+        9,
+        19
+      ],
+      "dates": [
+        "2023/03/10 (Fri) 13:21",
+        "2023/03/10 (Fri) 17:38"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "gpt4_c27434e8_abs",
+      "session": "8c64ce26_3",
+      "indices": [
+        1,
+        27
+      ],
+      "dates": [
+        "2023/05/23 (Tue) 05:34",
+        "2023/05/23 (Tue) 09:46"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "18bc8abd",
+      "session": "sharegpt_vyHqfrX_0",
+      "indices": [
+        13,
+        41
+      ],
+      "dates": [
+        "2023/04/10 (Mon) 11:41",
+        "2023/06/26 (Mon) 16:08"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "c7dc5443",
+      "session": "6b8e8bb3_1",
+      "indices": [
+        6,
+        44
+      ],
+      "dates": [
+        "2023/06/10 (Sat) 02:11",
+        "2023/07/10 (Mon) 19:09"
+      ],
+      "contents_identical": true
+    },
+    {
+      "id": "1d4da289",
+      "session": "sharegpt_qktLFWS_21",
+      "indices": [
+        0,
+        45
+      ],
+      "dates": [
+        "2023/05/20 (Sat) 00:48",
+        "2023/05/29 (Mon) 02:12"
+      ],
+      "contents_identical": true
+    }
+  ]
+}

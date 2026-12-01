@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "kind": "external_user_run_observation_NOT_native_runner_output",
+  "recipe": "anchors-llm-extraction-only-v1",
+  "fingerprint": "ce93ce38d947ed02d137f9541d3f374e14bf9398d9ea267b973e49b81d6ad78b",
+  "evidence_status": "BATCH_2: complete core payload set received and offline-verified; native summary/CSV/HTML reconcile with the first event transcription. No assistant model execution.",
+  "provenance": {
+    "origin": "user message in this conversation",
+    "handling": "Batch 1 selected fields manually transcribed from a user paste. Batch 2 preserves all 8 attachment byte streams in source_batch2.zip and checks all 200 native payload checksums plus deterministic parser/store/scorer replay.",
+    "new_model_execution_by_assistant": false,
+    "new_model_training_by_assistant": false,
+    "group_mapping": "All 128 native answer case_sha256 values match shipped Case::save() data including history/query/gold; all 32 history hashes and deterministic snapshots match, all 40 raw prompt/parse pairs match. Original frozen suite file itself not supplied.",
+    "case_suite_sha256_local": "219d10f7eb1830fc1d7718b573e031ffa5c85cd275c2cad75066df83446c57cc",
+    "native_report_integrity_checks_rerun": false,
+    "original_user_GPU_files_available": true,
+    "original_files_scope": "Native summary/CSV/HTML and concatenated native JSON envelopes in TXT; original runner directory/manifest/suite/preflight files not received. All attachment bytes preserved exactly in ZIP.",
+    "offline_equivalent_metadata_checks": "200/200 SHA256; 40/40 parser+source prompt replay; 32/32 complete store replay; 128/128 score replay; see batch2_verification.json. No Runtime/GPU calls."
+  },
+  "execution_as_reported": {
+    "policy": "cuda_strict",
+    "build": "cuda-13.5.37-arch89-GNU16.2.1-edaea49bbfa63c5e",
+    "cuda_compiled": true,
+    "cpu_tensor_fallback_allowed": false,
+    "gpu": {
+      "logical_device": 0,
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "uuid": "GPU-4e547c3a-4909-018a-a8f9-55ff6d7ddeea",
+      "compute_capability": "8.9",
+      "driver_api_version": 13050,
+      "runtime_version": 13050,
+      "compiled_cudart_version": 13050,
+      "total_vram_bytes": 8238792704
+    }
+  },
+  "run_as_reported": {
+    "created_utc": "2026-11-30T21:17:04Z",
+    "started_utc": "2026-11-30T21:17:04Z",
+    "finished_utc": "2026-11-30T21:17:29Z",
+    "completion_event_utc": "2026-11-30T21:17:30Z",
+    "status": "complete",
+    "stage": "all",
+    "resume": false,
+    "reason": "requested stage finished",
+    "wall_seconds": 25.248565976,
+    "new_durable_model_outputs": 168
+  },
+  "coverage": {
+    "condition_count": 8,
+    "case_count": 16,
+    "operational_groups": 14,
+    "seeds": [
+      17
+    ],
+    "unique_user_messages": 20,
+    "user_turn_occurrences": 51,
+    "extraction_events_observed": 40,
+    "answer_events_observed": 128,
+    "expected_unique_extractor_generations": 40,
+    "expected_store_snapshots": 32,
+    "expected_answer_rows": 128,
+    "per_generation_CUDA_audit_artifacts_received": true,
+    "store_payloads_independently_observed": 32,
+    "payload_envelopes_received": 200,
+    "all_planned_payloads_received": true
+  },
+  "protocol_as_reported": {
+    "training": false,
+    "hh_data": false,
+    "gate_masking_or_kv_eviction": false,
+    "LLM_scope": "single-user-message extraction only",
+    "management": "deterministic update/retraction/retrieval/assembly",
+    "runtime": {
+      "context": 1280,
+      "batch": 32,
+      "threads": 2,
+      "gpu_layers": -1,
+      "device": "cuda_strict"
+    },
+    "extraction": {
+      "schema": "copied-key-value-quote-v1",
+      "max_prompt_tokens": 960,
+      "max_new_tokens": 256,
+      "temperature": 0.0,
+      "top_k": 32
+    },
+    "evaluation": {
+      "prompt_budget": 256,
+      "max_new_tokens": 32,
+      "temperature": 0.0,
+      "top_k": 32,
+      "embedding_max_tokens": 96,
+      "retrieval_candidates": 16,
+      "anchor_capacity": 128
+    }
+  },
+  "model_assets_as_reported": [
+    {
+      "id": "smollm2-135m-q4",
+      "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+      "asset_verified_event": true
+    },
+    {
+      "id": "qwen25-05b-q4",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "asset_verified_event": true
+    }
+  ],
+  "model_loads_as_reported": [
+    {
+      "phase": "extract",
+      "model": "smollm2-135m-q4",
+      "seconds": 0.055607608
+    },
+    {
+      "phase": "extract",
+      "model": "qwen25-05b-q4",
+      "seconds": 0.138176387
+    },
+    {
+      "phase": "answer",
+      "model": "smollm2-135m-q4",
+      "seconds": 0.049305941
+    },
+    {
+      "phase": "answer",
+      "model": "qwen25-05b-q4",
+      "seconds": 0.138253872
+    }
+  ],
+  "resources_as_reported": {
+    "finish": {
+      "rss_mb": 812.8046875,
+      "peak_rss_mb": 1280.359375,
+      "available_mb": 9645.9296875,
+      "gpu_used_mb": 491.25,
+      "gpu_total_mb": 8188.0,
+      "gpu_temp_c": 64.0,
+      "cpu_temp_c": 89.0
+    },
+    "completion_event_gpu_temp_c": 62.0,
+    "peak_process_rss_mb": 1280.359375,
+    "sampled_device_vram_peak_mb": 1005.25,
+    "thermal_cooldown_seconds": 0.0,
+    "interpretation": "device-wide sampled VRAM, not exact process-only peak; endpoint temperatures are not maxima; short invocation is not an 8-hour thermal test"
+  },
+  "pending": [],
+  "files": {
+    "answer_flags": "answer_flags_from_events.jsonl",
+    "extraction_flags": "extraction_flags_from_events.jsonl",
+    "derived_metrics": "derived_metrics.json",
+    "human_summary": "RESULTS_RU.md",
+    "native_source_archive": "source_batch2.zip",
+    "native_source_checksums": "batch2_sources.json",
+    "offline_verification": "batch2_verification.json",
+    "case_diagnostics": "case_diagnostics.csv",
+    "store_diagnostics": "store_diagnostics.csv",
+    "extraction_diagnostics": "extraction_diagnostics.csv",
+    "historical_batch1": "batch1/"
+  },
+  "not_received_or_not_independently_verified": [
+    "Original runner directory with manifest.json, frozen suite envelope and preflight artifacts (core output hashes and shipped cases do match).",
+    "Independent GPU profiling/hardware attestation, installed GGUF or binary bytes; models were not rerun.",
+    "Controlled repeats, human ratings, longer thermal acceptance and CPU-night result remain outside this update."
+  ],
+  "batch2_verification_summary": {
+    "previous_answer_event_flags_confirmed": 128,
+    "previous_extraction_event_flags_times_confirmed": 40,
+    "native_condition_metrics_and_prior_group_bootstrap_confirmed": 8,
+    "previous_paired_comparisons_confirmed_allowing_reversed_orientation": 10,
+    "native_paired_comparisons_received": 12,
+    "native_csv_rows_match_to_rounding": 8,
+    "native_html_answer_payloads_match": 128,
+    "changes_to_prior_lexical_success_counts": 0
+  }
+}

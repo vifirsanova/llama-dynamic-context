@@ -1,0 +1,28 @@
+{
+  "scope": "Real pinned S preparation for smoke-dev selection; native C++ CPU I/O/tokenization/control only, no neural forward. Synthetic report/score/audit fixtures tested separately.",
+  "selected_cases": 4,
+  "expected_answer_rows": 16,
+  "actual_model_outputs": 0,
+  "prepare_then_resume_pass": true,
+  "restored_native_file_sha256": {
+    "events.jsonl": "6ff2e343352e05692fc7cf4adc559c4b42178fc7214827c53fc01df64911b3e3",
+    "suite.json": "f0cd123ac511771f1c869fbb854ba6873ca2efd4c08aa7d5f54f13c2fc9e5ca8",
+    "manifest.json": "8531931b6a9c06fa89461b4ec110c1a8d106bbfd6a10511540549e5638cbd29e",
+    "reports/answers.csv": "c325200b30bd595f306e407a6a365a88f419087fd389d1396eccf0453efb9e86",
+    "reports/RESULTS_RU.md": "31a1173bc65f02f005a097b109a6e5ee790dcb43382d9434efc3c4adf55a736b",
+    "reports/summary.json": "0bba96d662d3db4cc89239326649bfe7ec42c0005dbb7833e9eb9b3383b2f9f1",
+    "reports/embedding_cache_inventory.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "cases/b11ea88cb6d31b978ef3.json": "3e452760d0d44ad3f4f877812e4427078ca9b0eb7982d78119ab95575eabcb39",
+    "cases/54749c4281e811f29355.json": "4ad4ff0491b8af20eaeac772106c68dcf2d56868ebb46b2de40bda1920e3fb2c",
+    "cases/52880b6beee3e617acde.json": "be136de49b44165a4cb8f1b7f012db8d13a6ef33bc8a19fb75731806a29b1b50",
+    "cases/926891d5b85d9432a2c9.json": "c51a028263128ecf9d23af27542eb52d02eae125bded1f4623a070bb4c75ecf4"
+  },
+  "lossless_roundtrip_all_checked_files": true,
+  "restored_files_checked": 11,
+  "bundle_bytes": 1792237,
+  "bundle_sha256": "515f2490fbd0545c2f72d6fb3409b6137a56eb1d99d59a0a96757505a8d9af2a",
+  "report_regeneration_pass": true,
+  "strict_inference_refusal_before_output_creation": true,
+  "strict_refusal": "ContextLab error: STRICT CUDA: this is a CPU-reference build. Rebuild with CTXLAB_CUDA=ON using ./run.sh; CPU fallback is forbidden.",
+  "note": "Metadata/export acceptance is not target CUDA acceptance, not a scientific quality result."
+}

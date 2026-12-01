@@ -1,0 +1,395 @@
+{
+  "schema": 1,
+  "date": "2026-10-29",
+  "packaging_content": {
+    "checks_passed": 20,
+    "checks_total": 20,
+    "all_passed": true,
+    "checks": [
+      {
+        "name": "All 105 original source-release payloads preserved byte-for-byte",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "LongMemEval source_identity inputs unchanged",
+        "pass": true,
+        "details": 44
+      },
+      {
+        "name": "All runtime configs, native launcher and dependency locks unchanged",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Current CSV/summary/HTML remain byte-exact",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "All 21 previous anchors evidence/audit files remain byte-exact",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Deep diagnostic and curated witnesses/reviews unchanged",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "All JSON files parse",
+        "pass": true,
+        "details": 39
+      },
+      {
+        "name": "All links in new current-facing guides resolve locally",
+        "pass": true,
+        "details": []
+      },
+      {
+        "name": "No build/model/corpus/checkpoint/presentation files in overlay",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "No credential/key files or credential token patterns",
+        "pass": true,
+        "details": []
+      },
+      {
+        "name": "New offline C++ checker compiles without warnings",
+        "pass": true,
+        "details": {
+          "returncode": 0,
+          "stderr": ""
+        }
+      },
+      {
+        "name": "New C++ checker passes 22/22 on received data",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "C++ check is reproducible",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "C++ checker rejects five independent data/gold/review tamper fixtures",
+        "pass": true,
+        "details": [
+          {
+            "test": "score",
+            "rejected": true
+          },
+          {
+            "test": "source_hit",
+            "rejected": true
+          },
+          {
+            "test": "answer_review",
+            "rejected": true
+          },
+          {
+            "test": "echo",
+            "rejected": true
+          },
+          {
+            "test": "position",
+            "rejected": true
+          }
+        ]
+      },
+      {
+        "name": "All shell launchers pass bash -n",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Root help works outside the repo without GPU/network/build",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Native production launcher still rejects CPU fallback",
+        "pass": true,
+        "details": {
+          "returncode": 1,
+          "stderr": "CTX_CUDA=0 is forbidden. For reference unit tests ONLY use CTX_CPU_REFERENCE=1 ./run.sh test."
+        }
+      },
+      {
+        "name": "Root router preserves default delegation and spaced arguments",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Executable script modes retained",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "587 original research payloads remain byte-identical; 152 approved CPU files archived",
+        "pass": true,
+        "details": []
+      }
+    ],
+    "new_neural_inference": false,
+    "training": false,
+    "experiment_resume": false,
+    "new_GPU_acceptance": false,
+    "code_execution_scope": "Packaging, hashing, shell/static checks, C++ offline CSV/gold verification and controlled tamper fixtures only."
+  },
+  "clean_base_application": {
+    "checks_passed": 14,
+    "checks_total": 14,
+    "all_passed": true,
+    "base_commit": "43f1bda72c60349a3458fa0af1bac05762cec7b3",
+    "package_file_count": 152,
+    "modified_existing_files": [
+      ".gitignore",
+      "README.md"
+    ],
+    "added_files": 150,
+    "deleted_files": 0,
+    "checks": [
+      {
+        "name": "Real base checkout is pinned master 43f1bda",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Checkout is clean before applying the ZIP",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Actual unzip applies archive at repo root",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Every extracted file equals its delivered ZIP member",
+        "pass": true,
+        "details": []
+      },
+      {
+        "name": "unzip preserves executable bits",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Explicit git add accepts all package paths",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "Only old README and .gitignore modified; no old source edits or deletions",
+        "pass": true,
+        "details": [
+          [
+            "M",
+            ".gitignore"
+          ],
+          [
+            "M",
+            "README.md"
+          ]
+        ]
+      },
+      {
+        "name": "All delivered paths appear in the proposed commit",
+        "pass": true,
+        "details": {
+          "staged_files": 152,
+          "ZIP_files": 152,
+          "omitted": []
+        }
+      },
+      {
+        "name": "Every staged Git blob preserves the exact delivery bytes",
+        "pass": true,
+        "details": []
+      },
+      {
+        "name": "git diff --cached --check is clean",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "SHA verification and C++ observed-data audit pass from actual checkout",
+        "pass": true,
+        "details": {
+          "returncode": 0,
+          "sha_and_cpp_checks_passed": true
+        }
+      },
+      {
+        "name": "Repo launcher help works from actual checkout",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "SHA verification rejects a tampered delivery",
+        "pass": true,
+        "details": null
+      },
+      {
+        "name": "No unstaged modifications remain after restoring tamper fixture",
+        "pass": true,
+        "details": null
+      }
+    ],
+    "commit_created": false,
+    "remote_push_performed": false,
+    "new_neural_inference_or_training": false,
+    "scope": "Applied ZIP to a real shallow clone; staged for inspection in a disposable local checkout only."
+  },
+  "offline_Cpp_data_checks": {
+    "all_passed": true,
+    "bootstrap_or_MC_rerun": false,
+    "checks": [
+      {
+        "details": null,
+        "name": "Paused partial run and expected completion counts",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "276 unique rows form 69 exact four-cell QA",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "63 test plus 6 dev; all single-session-user",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "64 answerable plus 5 abstention; test has 60 plus 3",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "69 curated question/gold records cover the CSV",
+        "pass": true
+      },
+      {
+        "details": [],
+        "name": "All 276 EM/F1 recompute from actual text and included curated golds",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "No empty answers; all EM remain zero",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "All 69 oracle-short baseline inputs fit in full",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Cached per-question prompt counts agree with the received CSV",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Cached evidence positions are arithmetically consistent",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "60-case long coverage is 8 to 23, with 17 gains and 2 losses",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Paired long prompt means match at full precision",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "59/60 prompts are shorter and all 17 gains are shorter",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Gains recover 17/52 baseline-missed cases",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Cached new source distances are 79 to 447, median 290",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Two cached lost-source distances are 47 and 51",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Short coverage is saturated and prompt overhead is 13.79 percent",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "All 24 received aggregate row/group counts and lexical scores match",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Test point contrasts recompute; no bootstrap or p-values rerun",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "All 14 non-default rows are individually reviewed in full",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Four complete archival user echoes match included witnesses",
+        "pass": true
+      },
+      {
+        "details": null,
+        "name": "Recorded pinned-S identities agree across cached evidence",
+        "pass": true
+      }
+    ],
+    "checks_passed": 22,
+    "checks_total": 22,
+    "metrics": {
+      "answer_rows": 276,
+      "answerable_test_qa": 60,
+      "both": 6,
+      "complete_qa": 69,
+      "coverage_gain_percentage_points": 25.0,
+      "exact_archival_echoes": 4,
+      "gains": 17,
+      "long_mean_prompt_anchors": 13027.666666666666,
+      "long_mean_prompt_baseline": 15956.483333333334,
+      "long_prompt_reduction_percent": 18.35502601345953,
+      "losses": 2,
+      "neither": 35,
+      "non_default_reviews": 14,
+      "short_mean_prompt_anchors": 4145.4,
+      "short_mean_prompt_baseline": 3643.1666666666665,
+      "short_prompt_increase_percent": 13.785626057916645,
+      "source_hit_anchors": 23,
+      "source_hit_baseline": 8,
+      "test_qa": 63
+    },
+    "network": false,
+    "neural_inference": false,
+    "scope": "Included curated golds and source witnesses only; no independent full-S download/hash, raw/store/packing audit, runtime certification or official semantic judge.",
+    "tool": "C++17 offline received-CSV / curated-gold verifier",
+    "training": false
+  },
+  "independent_neural_or_GPU_test_performed": false,
+  "presentation_included": false,
+  "legacy_runtime_outputs_included": false
+}

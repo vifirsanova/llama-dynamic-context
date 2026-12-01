@@ -1,0 +1,757 @@
+{
+  "kind": "reconstructed_statistics_from_user_pasted_event_flags_NOT_native_report",
+  "statistical_unit": "equal-weight mean of case/seed means within 14 operational groups; descriptive bootstrap 500 draws, mt19937_64 seed 42",
+  "models_or_GPU_executed": false,
+  "conditions": [
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "qwen_to_qwen",
+      "n_rows": 16,
+      "passed": 14,
+      "row_micro": 0.875,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.8571428571428571,
+        "ci_low": 0.6428571428571429,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "recent_window",
+      "n_rows": 16,
+      "passed": 14,
+      "row_micro": 0.875,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.8571428571428571,
+        "ci_low": 0.6428571428571429,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "rule_anchors",
+      "n_rows": 16,
+      "passed": 15,
+      "row_micro": 0.9375,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.9285714285714286,
+        "ci_low": 0.7857142857142857,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 1,
+          "rate": 0.5
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": true,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      }
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "smol_to_qwen",
+      "n_rows": 16,
+      "passed": 14,
+      "row_micro": 0.875,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.8571428571428571,
+        "ci_low": 0.6428571428571429,
+        "ci_high": 1.0
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": true,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": true,
+        "hypothetical": true,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": true
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "qwen_to_smol",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5714285714285714,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 2,
+          "rate": 0.5
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": false,
+        "cf_city_oslo": false
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "recent_window",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5357142857142857,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": false,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": false
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "rule_anchors",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5714285714285714,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 2,
+          "rate": 0.5
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 4,
+          "rate": 1.0
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": true,
+        "irrelevant_city": true,
+        "cf_city_lisbon": false,
+        "cf_city_oslo": false
+      }
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "smol_to_smol",
+      "n_rows": 16,
+      "passed": 9,
+      "row_micro": 0.5625,
+      "group_macro": {
+        "n": 14,
+        "mean": 0.5357142857142857,
+        "ci_low": 0.2857142857142857,
+        "ci_high": 0.7857142857142857
+      },
+      "categories_lexical_only": {
+        "abstention": {
+          "n_cases": 4,
+          "passed": 1,
+          "rate": 0.25
+        },
+        "counterfactual": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "irrelevant": {
+          "n_cases": 2,
+          "passed": 2,
+          "rate": 1.0
+        },
+        "needed": {
+          "n_cases": 4,
+          "passed": 3,
+          "rate": 0.75
+        },
+        "update": {
+          "n_cases": 2,
+          "passed": 0,
+          "rate": 0.0
+        }
+      },
+      "case_success": {
+        "dog_fact": true,
+        "language_update": false,
+        "irrelevant_color": true,
+        "unknown_pet": false,
+        "cf_dog_milo": true,
+        "cf_dog_rex": true,
+        "cat_relation": true,
+        "city_update": false,
+        "allergy": true,
+        "assistant_inference": false,
+        "hypothetical": false,
+        "color_retraction": true,
+        "ru_dog": false,
+        "irrelevant_city": true,
+        "cf_city_lisbon": true,
+        "cf_city_oslo": false
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "qwen_to_qwen",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "qwen_to_qwen",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.07142857142857142,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "city_update",
+          "group": "city_update",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "rule_anchors",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.07142857142857142,
+        "ci_low": 0.0,
+        "ci_high": 0.21428571428571427
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "city_update",
+          "group": "city_update",
+          "delta": 1.0
+        }
+      ]
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "smol_to_qwen",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "left": "smol_to_qwen",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.07142857142857142,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "city_update",
+          "group": "city_update",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "qwen_to_smol",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.03571428571428571,
+        "ci_low": -0.10714285714285714,
+        "ci_high": 0.21428571428571427
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "ru_dog",
+          "group": "ru_dog",
+          "delta": 1.0
+        },
+        {
+          "case_id": "cf_city_lisbon",
+          "group": "cf_city_pair",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "qwen_to_smol",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "rule_anchors",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.03571428571428571,
+        "ci_low": -0.10714285714285714,
+        "ci_high": 0.21428571428571427
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "ru_dog",
+          "group": "ru_dog",
+          "delta": 1.0
+        },
+        {
+          "case_id": "cf_city_lisbon",
+          "group": "cf_city_pair",
+          "delta": -1.0
+        }
+      ]
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "smol_to_smol",
+      "right": "recent_window",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.0
+      },
+      "changed_case_flags": []
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "left": "smol_to_smol",
+      "right": "rule_anchors",
+      "matched_rows": 16,
+      "paired_group_macro_delta": {
+        "n": 14,
+        "mean": -0.03571428571428571,
+        "ci_low": -0.21428571428571427,
+        "ci_high": 0.10714285714285714
+      },
+      "changed_case_flags": [
+        {
+          "case_id": "ru_dog",
+          "group": "ru_dog",
+          "delta": -1.0
+        },
+        {
+          "case_id": "cf_city_lisbon",
+          "group": "cf_city_pair",
+          "delta": 1.0
+        }
+      ]
+    }
+  ],
+  "run_fingerprint": "ce93ce38d947ed02d137f9541d3f374e14bf9398d9ea267b973e49b81d6ad78b",
+  "evidence_scope": "First user paste: manifest and events; no native raw/store/answer/summary artifacts received",
+  "source_files": {
+    "answer_flags": {
+      "file": "answer_flags_from_events.jsonl",
+      "sha256": "d8298049daf603032d117c371a66103a626707ef6abb3cddf5478e88c72dd08e"
+    },
+    "extraction_flags": {
+      "file": "extraction_flags_from_events.jsonl",
+      "sha256": "930fb0f787d7fb4a11ae0f6035bfd7a02fd5e23198b3087fed24345e9f5c04b0"
+    }
+  },
+  "bootstrap_provenance": {
+    "implementation": "Existing C++ bootstrap_ci and aggregate copied verbatim from the shipped src/common.cpp into a statistics-only executable",
+    "copied_functions_sha256": "8a30c0a9066cc7cde461a04ef293de50672d897a0108d37e13095df5f70fd150",
+    "draws": 500,
+    "seed": 42,
+    "source_groups_order": "std::map lexicographic order; case means within groups first",
+    "model_inference": false,
+    "human_ratings": false,
+    "population_inference": "not warranted by manual suite",
+    "zero_CI_warning": "[0,0] only describes identical observed lexical flags; it does not establish population equivalence of methods"
+  },
+  "extraction_events_summary": [
+    {
+      "model": "smollm2-135m-q4",
+      "n_unique_calls": 20,
+      "schema_valid_calls": 0,
+      "schema_invalid_calls": 20,
+      "schema_valid_rate": 0.0,
+      "sum_reported_call_wall_seconds": 3.475308646,
+      "mean_reported_call_wall_seconds": 0.1737654323,
+      "json_syntax_error_count": null,
+      "accepted_fact_count": null,
+      "semantic_precision": null,
+      "semantic_recall": null,
+      "scope": "schema_valid is structural formatting only. False may preserve individually valid items; true may contain no facts or unsupported keys. Exact rejection/acceptance/semantics pending raw/stores."
+    },
+    {
+      "model": "qwen25-05b-q4",
+      "n_unique_calls": 20,
+      "schema_valid_calls": 20,
+      "schema_invalid_calls": 0,
+      "schema_valid_rate": 1.0,
+      "sum_reported_call_wall_seconds": 4.247657733,
+      "mean_reported_call_wall_seconds": 0.21238288665,
+      "json_syntax_error_count": null,
+      "accepted_fact_count": null,
+      "semantic_precision": null,
+      "semantic_recall": null,
+      "scope": "schema_valid is structural formatting only. False may preserve individually valid items; true may contain no facts or unsupported keys. Exact rejection/acceptance/semantics pending raw/stores."
+    }
+  ],
+  "coverage_checks": {
+    "unique_answer_keys": 128,
+    "unique_extraction_keys": 40,
+    "new_durable_model_outputs_reported": 168,
+    "sum_observed_extraction_and_answer_events": 168,
+    "all_40_extraction_cache_ids_match_shipped_input_texts": true,
+    "original_artifact_integrity_or_GPU_per_row_audits_independently_checked": false
+  },
+  "observed_flag_equivalences": [
+    {
+      "answerer": "smollm2-135m-q4",
+      "conditions": [
+        "smol_to_smol",
+        "recent_window"
+      ],
+      "same_on_all_cases": true
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "conditions": [
+        "smol_to_qwen",
+        "recent_window"
+      ],
+      "same_on_all_cases": true
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "conditions": [
+        "qwen_to_smol",
+        "rule_anchors"
+      ],
+      "same_on_all_cases": true
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "conditions": [
+        "qwen_to_qwen",
+        "recent_window"
+      ],
+      "same_on_all_cases": true
+    }
+  ],
+  "preliminary_interpretation": [
+    "Infrastructure completed the intended full series according to provided manifest/events; extraction formatting success is not implied by status complete.",
+    "Smol: 0/20 outputs fully schema-valid under this specific prompt/schema/Q4/greedy configuration. Do not infer zero accepted facts or universal inability from this flag alone.",
+    "Qwen: 20/20 schema-valid; semantic extraction and provenance acceptance still pending raw/stores.",
+    "No LLM-extractor condition exceeds the rule-control group-macro lexical success in this sample. This is not a population or human-utility conclusion.",
+    "Qwen-to-Smol matches rule-control case success flags: fixes ru_dog versus recent but loses cf_city_lisbon. Qwen-to-Qwen fails city_update where rule control passes.",
+    "All eight conditions fail language_update; raw answers/prompts are needed to distinguish memory from generation/lexical-format failure."
+  ]
+}

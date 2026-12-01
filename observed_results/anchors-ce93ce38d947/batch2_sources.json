@@ -1,0 +1,52 @@
+{
+  "kind": "lossless_preservation_of_user_upload_bytes",
+  "archive": "source_batch2.zip",
+  "archive_sha256": "7d27546f05d2545b270d26d5a596c24050474527402dded80de9aac767cdc377",
+  "source_files": [
+    {
+      "name": "c-2.txt",
+      "bytes": 76894,
+      "sha256": "ce88133f58cd6e8e45af5f9bccbd5bb63dc580465e9dc0a24115542f9e77e54e"
+    },
+    {
+      "name": "c-3.txt",
+      "bytes": 94767,
+      "sha256": "698b0469df7769ef38b519ba6497fb57ab93f027eb186bf3db0f601ffba1ff46"
+    },
+    {
+      "name": "c-4.txt",
+      "bytes": 45834,
+      "sha256": "8ac3e7a1b00692dfd4177eca1b2af9e5454708cb3ebfcc689e9b7860ce580ae1"
+    },
+    {
+      "name": "c.txt",
+      "bytes": 777609,
+      "sha256": "094f2b2cac831ffd6f820f330e7a11d4fa5b1b07d041a3ebda98c0a66d99f989"
+    },
+    {
+      "name": "combined.txt",
+      "bytes": 94262,
+      "sha256": "7000fc4c78235e1902f0eb9174927664c4cbffd1dcfdbcffe08c92521e19f3e8"
+    },
+    {
+      "name": "conditions.csv",
+      "bytes": 861,
+      "sha256": "b16044738d989e5b456755788f4ad3ca7dbaea52bab750da453847616b60afcd"
+    },
+    {
+      "name": "index.html",
+      "bytes": 970687,
+      "sha256": "90def81d3f1c86ee972fd4c1342c1a2ec1091dc18a47c4e88e524ae1cc143904"
+    },
+    {
+      "name": "summary.json",
+      "bytes": 24255,
+      "sha256": "61395279dedc42c83ac79a6a9b6a5cbfb93d3896e81348f8e1c60a0d77cc3d73"
+    }
+  ],
+  "small_native_uploads_retained": [
+    "../../uploads/summary.json",
+    "../../uploads/conditions.csv"
+  ],
+  "note": "TXT files concatenate the native JSON envelopes without fabricating a runner directory. Original attachment bytes are unchanged inside the archive. Full HTML is archived too; no scripts executed. Raw copies remain in excluded cache during this live session; use this ZIP on later sessions."
+}

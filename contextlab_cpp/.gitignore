@@ -1,0 +1,7 @@
+.cache/
+.work-build/
+results/
+*.part
+*.tmp.*
+compile_commands.json
+# validation/ contains the intentionally delivered measured acceptance results.

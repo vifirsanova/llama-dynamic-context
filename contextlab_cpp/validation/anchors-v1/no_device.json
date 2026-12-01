@@ -1,0 +1,66 @@
+{
+  "scope": "fail-closed refusals, NOT GPU execution",
+  "checks": [
+    {
+      "name": "all",
+      "pass": true,
+      "exit": 1,
+      "output_directory_created": false,
+      "stderr": "ContextLab error: STRICT CUDA: enumerate GPU: CUDA driver version is insufficient for CUDA runtime version; CPU fallback forbidden"
+    },
+    {
+      "name": "extract",
+      "pass": true,
+      "exit": 1,
+      "output_directory_created": false,
+      "stderr": "ContextLab error: STRICT CUDA: enumerate GPU: CUDA driver version is insufficient for CUDA runtime version; CPU fallback forbidden"
+    },
+    {
+      "name": "answer",
+      "pass": true,
+      "exit": 1,
+      "output_directory_created": false,
+      "stderr": "ContextLab error: STRICT CUDA: enumerate GPU: CUDA driver version is insufficient for CUDA runtime version; CPU fallback forbidden"
+    },
+    {
+      "name": "web",
+      "pass": true,
+      "exit": 1,
+      "output_directory_created": false,
+      "stderr": "ContextLab error: STRICT CUDA: enumerate GPU: CUDA driver version is insufficient for CUDA runtime version; CPU fallback forbidden"
+    },
+    {
+      "name": "partial_offload",
+      "pass": true,
+      "exit": 1,
+      "output_directory_created": false,
+      "stderr": "ContextLab error: Runtime limits must be bounded integers; full GPU offload is required"
+    },
+    {
+      "name": "bad_stage",
+      "pass": true,
+      "exit": 1,
+      "output_directory_created": false,
+      "stderr": "ContextLab error: Anchors stage must be all, extract or answer"
+    },
+    {
+      "name": "bad_stop",
+      "pass": true,
+      "exit": 1,
+      "output_directory_created": false,
+      "stderr": "ContextLab error: stop-after-items must be a positive integer"
+    },
+    {
+      "name": "training_config_on_anchors",
+      "pass": true,
+      "exit": 1,
+      "stderr": "ContextLab error: Not an anchors-only extraction config"
+    },
+    {
+      "name": "anchors_config_on_training",
+      "pass": true,
+      "exit": 1,
+      "stderr": "ContextLab error: Unsupported config schema or training recipe; exact Transformers ST/LoRA is not implemented in this GGUF backend"
+    }
+  ]
+}

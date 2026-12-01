@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "recipe": "anchors-llm-extraction-only-v1",
+  "profile": "anchors-smoke",
+  "notes": "Four pairs only; extraction-only LLM, deterministic management, shared recent/rule controls per answerer. Frozen Q4 models, strict CUDA. Manual diagnostic suite, not HH/reward/gate training or a controlled speed benchmark.",
+  "models": [
+    {
+      "id": "smollm2-135m-q4",
+      "path": "${CTX_MODEL_DIR}/SmolLM2-135M-Instruct-Q4_K_M.gguf",
+      "url": "https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF/resolve/09816acd5d99df7be770d85ea30822623dab342c/SmolLM2-135M-Instruct-Q4_K_M.gguf",
+      "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+      "bytes": 105454432,
+      "license": "apache-2.0"
+    },
+    {
+      "id": "qwen25-05b-q4",
+      "path": "${CTX_MODEL_DIR}/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "bytes": 491400032,
+      "license": "apache-2.0"
+    }
+  ],
+  "pairs": [
+    {
+      "id": "smol_to_qwen",
+      "extractor": "smollm2-135m-q4",
+      "answerer": "qwen25-05b-q4"
+    },
+    {
+      "id": "qwen_to_smol",
+      "extractor": "qwen25-05b-q4",
+      "answerer": "smollm2-135m-q4"
+    },
+    {
+      "id": "smol_to_smol",
+      "extractor": "smollm2-135m-q4",
+      "answerer": "smollm2-135m-q4"
+    },
+    {
+      "id": "qwen_to_qwen",
+      "extractor": "qwen25-05b-q4",
+      "answerer": "qwen25-05b-q4"
+    }
+  ],
+  "runtime": {
+    "context": 1280,
+    "batch": 32,
+    "threads": 2,
+    "gpu_layers": -1,
+    "device": "cuda_strict"
+  },
+  "resources": {
+    "max_rss_mb": 0,
+    "min_available_mb": 192,
+    "max_gpu_temp_c": 82,
+    "resume_gpu_temp_c": 72,
+    "cooldown_timeout_seconds": 900,
+    "max_cpu_temp_c": 95,
+    "resume_cpu_temp_c": 85,
+    "max_gpu_used_mb": 7168,
+    "min_gpu_free_mb": 512,
+    "require_gpu_monitor": true
+  },
+  "max_hours": 1,
+  "extraction": {
+    "schema": "copied-key-value-quote-v1",
+    "max_prompt_tokens": 960,
+    "max_new_tokens": 256,
+    "temperature": 0.0,
+    "top_k": 32
+  },
+  "evaluation": {
+    "cases": "data/memory_cases.jsonl",
+    "case_limit": 4,
+    "seeds": [
+      17
+    ],
+    "prompt_budget": 256,
+    "max_new_tokens": 32,
+    "temperature": 0.0,
+    "top_k": 32,
+    "embedding_max_tokens": 96,
+    "retrieval_candidates": 16,
+    "anchor_capacity": 128,
+    "case_ids": [
+      "dog_fact",
+      "language_update",
+      "color_retraction",
+      "ru_dog"
+    ]
+  }
+}

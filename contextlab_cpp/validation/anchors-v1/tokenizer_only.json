@@ -1,0 +1,19 @@
+{
+  "kind": "tokenizer-only vocabulary load; NO inference, NO GPU quality evidence",
+  "models": [
+    {
+      "model": "smollm2-135m-q4",
+      "source_occurrences": 51,
+      "max_extraction_prompt_tokens": 343,
+      "configured_cap": 960,
+      "pass": true
+    },
+    {
+      "model": "qwen25-05b-q4",
+      "source_occurrences": 51,
+      "max_extraction_prompt_tokens": 301,
+      "configured_cap": 960,
+      "pass": true
+    }
+  ]
+}

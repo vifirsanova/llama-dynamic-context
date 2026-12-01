@@ -1,0 +1,8 @@
+[
+  {"role":"user","content":"My dog is named Browny. My cat is named Bobby."},
+  {"role":"assistant","content":"I will keep the two names separate."},
+  {"role":"user","content":"Correction: my dog is named Rex."},
+  {"role":"assistant","content":"Understood."},
+  {"role":"user","content":"Describe how libraries organize books, without personal examples."},
+  {"role":"assistant","content":"Libraries group books by subject and assign shelf identifiers. A catalog records each title and location. This helps readers find and return books."}
+]

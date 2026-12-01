@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "kind": "external_user_run_observation_NOT_native_runner_output",
+  "recipe": "anchors-llm-extraction-only-v1",
+  "fingerprint": "ce93ce38d947ed02d137f9541d3f374e14bf9398d9ea267b973e49b81d6ad78b",
+  "evidence_status": "BATCH_1: pasted manifest and events only; native summary/raw/stores/answer artifacts pending",
+  "provenance": {
+    "origin": "user message in this conversation",
+    "handling": "selected fields and event flags manually transcribed from Markdown-escaped pasted JSON; not original byte-exact files",
+    "new_model_execution_by_assistant": false,
+    "new_model_training_by_assistant": false,
+    "group_mapping": "shipped data/memory_cases.jsonl; all 40 extraction cache IDs match the 20 shipped user messages and seed/model IDs",
+    "case_suite_sha256_local": "219d10f7eb1830fc1d7718b573e031ffa5c85cd275c2cad75066df83446c57cc",
+    "native_report_integrity_checks_rerun": false,
+    "original_user_GPU_files_available": false
+  },
+  "execution_as_reported": {
+    "policy": "cuda_strict",
+    "build": "cuda-13.5.37-arch89-GNU16.2.1-edaea49bbfa63c5e",
+    "cuda_compiled": true,
+    "cpu_tensor_fallback_allowed": false,
+    "gpu": {
+      "logical_device": 0,
+      "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "uuid": "GPU-4e547c3a-4909-018a-a8f9-55ff6d7ddeea",
+      "compute_capability": "8.9",
+      "driver_api_version": 13050,
+      "runtime_version": 13050,
+      "compiled_cudart_version": 13050,
+      "total_vram_bytes": 8238792704
+    }
+  },
+  "run_as_reported": {
+    "created_utc": "2026-11-30T21:17:04Z",
+    "started_utc": "2026-11-30T21:17:04Z",
+    "finished_utc": "2026-11-30T21:17:29Z",
+    "completion_event_utc": "2026-11-30T21:17:30Z",
+    "status": "complete",
+    "stage": "all",
+    "resume": false,
+    "reason": "requested stage finished",
+    "wall_seconds": 25.248565976,
+    "new_durable_model_outputs": 168
+  },
+  "coverage": {
+    "condition_count": 8,
+    "case_count": 16,
+    "operational_groups": 14,
+    "seeds": [
+      17
+    ],
+    "unique_user_messages": 20,
+    "user_turn_occurrences": 51,
+    "extraction_events_observed": 40,
+    "answer_events_observed": 128,
+    "expected_unique_extractor_generations": 40,
+    "expected_store_snapshots": 32,
+    "expected_answer_rows": 128,
+    "store_files_count_independently_observed": null,
+    "per_generation_CUDA_audit_artifacts_received": false
+  },
+  "protocol_as_reported": {
+    "training": false,
+    "hh_data": false,
+    "gate_masking_or_kv_eviction": false,
+    "LLM_scope": "single-user-message extraction only",
+    "management": "deterministic update/retraction/retrieval/assembly",
+    "runtime": {
+      "context": 1280,
+      "batch": 32,
+      "threads": 2,
+      "gpu_layers": -1,
+      "device": "cuda_strict"
+    },
+    "extraction": {
+      "schema": "copied-key-value-quote-v1",
+      "max_prompt_tokens": 960,
+      "max_new_tokens": 256,
+      "temperature": 0.0,
+      "top_k": 32
+    },
+    "evaluation": {
+      "prompt_budget": 256,
+      "max_new_tokens": 32,
+      "temperature": 0.0,
+      "top_k": 32,
+      "embedding_max_tokens": 96,
+      "retrieval_candidates": 16,
+      "anchor_capacity": 128
+    }
+  },
+  "model_assets_as_reported": [
+    {
+      "id": "smollm2-135m-q4",
+      "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+      "asset_verified_event": true
+    },
+    {
+      "id": "qwen25-05b-q4",
+      "sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "asset_verified_event": true
+    }
+  ],
+  "model_loads_as_reported": [
+    {
+      "phase": "extract",
+      "model": "smollm2-135m-q4",
+      "seconds": 0.055607608
+    },
+    {
+      "phase": "extract",
+      "model": "qwen25-05b-q4",
+      "seconds": 0.138176387
+    },
+    {
+      "phase": "answer",
+      "model": "smollm2-135m-q4",
+      "seconds": 0.049305941
+    },
+    {
+      "phase": "answer",
+      "model": "qwen25-05b-q4",
+      "seconds": 0.138253872
+    }
+  ],
+  "resources_as_reported": {
+    "finish": {
+      "rss_mb": 812.8046875,
+      "peak_rss_mb": 1280.359375,
+      "available_mb": 9645.9296875,
+      "gpu_used_mb": 491.25,
+      "gpu_total_mb": 8188.0,
+      "gpu_temp_c": 64.0,
+      "cpu_temp_c": 89.0
+    },
+    "completion_event_gpu_temp_c": 62.0,
+    "peak_process_rss_mb": 1280.359375,
+    "sampled_device_vram_peak_mb": 1005.25,
+    "thermal_cooldown_seconds": 0.0,
+    "interpretation": "device-wide sampled VRAM, not exact process-only peak; endpoint temperatures are not maxima; short invocation is not an 8-hour thermal test"
+  },
+  "pending": [
+    "native reports/summary.json for count/quality cross-check",
+    "raw extractor outputs and parse.errors/json_valid/candidates",
+    "validated stores and rejected-proposal/retraction events",
+    "answer prompts/selected anchors/generation texts and per-row CUDA audits",
+    "per-row answer/extraction logical costs, generated token counts and cache hits"
+  ],
+  "files": {
+    "answer_flags": "answer_flags_from_events.jsonl",
+    "extraction_flags": "extraction_flags_from_events.jsonl",
+    "derived_metrics": "derived_metrics.json",
+    "human_summary": "RESULTS_RU.md"
+  }
+}

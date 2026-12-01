@@ -1,0 +1,3 @@
+# Development evidence — NOT neural benchmark results
+
+`summary.json`: reference/metadata checks PASS; no new target CUDA build/forward. `clean_launcher.txt.gz`: real fresh-source run.sh/CMake/CTest log. `unit_reference.txt.gz`: 210 new assertions, including individual UTF-8 chunks, not independent scientific cases. `ui_http.json`: 15 live HTTP/control checks, not browser screenshots. `prepare_export_checks.json`: real pinned S data, no forward. `workload.json.gz`: all500 per-question Qwen token counts. Standard gzip, e.g. `gzip -dc workload.json.gz`. No weights or source corpus redistributed here.

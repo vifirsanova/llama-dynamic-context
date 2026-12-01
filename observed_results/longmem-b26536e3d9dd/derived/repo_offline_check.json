@@ -1,0 +1,144 @@
+{
+  "all_passed": true,
+  "bootstrap_or_MC_rerun": false,
+  "checks": [
+    {
+      "details": null,
+      "name": "Paused partial run and expected completion counts",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "276 unique rows form 69 exact four-cell QA",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "63 test plus 6 dev; all single-session-user",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "64 answerable plus 5 abstention; test has 60 plus 3",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "69 curated question/gold records cover the CSV",
+      "pass": true
+    },
+    {
+      "details": [],
+      "name": "All 276 EM/F1 recompute from actual text and included curated golds",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "No empty answers; all EM remain zero",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "All 69 oracle-short baseline inputs fit in full",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Cached per-question prompt counts agree with the received CSV",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Cached evidence positions are arithmetically consistent",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "60-case long coverage is 8 to 23, with 17 gains and 2 losses",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Paired long prompt means match at full precision",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "59/60 prompts are shorter and all 17 gains are shorter",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Gains recover 17/52 baseline-missed cases",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Cached new source distances are 79 to 447, median 290",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Two cached lost-source distances are 47 and 51",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Short coverage is saturated and prompt overhead is 13.79 percent",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "All 24 received aggregate row/group counts and lexical scores match",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Test point contrasts recompute; no bootstrap or p-values rerun",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "All 14 non-default rows are individually reviewed in full",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Four complete archival user echoes match included witnesses",
+      "pass": true
+    },
+    {
+      "details": null,
+      "name": "Recorded pinned-S identities agree across cached evidence",
+      "pass": true
+    }
+  ],
+  "checks_passed": 22,
+  "checks_total": 22,
+  "metrics": {
+    "answer_rows": 276,
+    "answerable_test_qa": 60,
+    "both": 6,
+    "complete_qa": 69,
+    "coverage_gain_percentage_points": 25.0,
+    "exact_archival_echoes": 4,
+    "gains": 17,
+    "long_mean_prompt_anchors": 13027.666666666666,
+    "long_mean_prompt_baseline": 15956.483333333334,
+    "long_prompt_reduction_percent": 18.35502601345953,
+    "losses": 2,
+    "neither": 35,
+    "non_default_reviews": 14,
+    "short_mean_prompt_anchors": 4145.4,
+    "short_mean_prompt_baseline": 3643.1666666666665,
+    "short_prompt_increase_percent": 13.785626057916645,
+    "source_hit_anchors": 23,
+    "source_hit_baseline": 8,
+    "test_qa": 63
+  },
+  "network": false,
+  "neural_inference": false,
+  "scope": "Included curated golds and source witnesses only; no independent full-S download/hash, raw/store/packing audit, runtime certification or official semantic judge.",
+  "tool": "C++17 offline received-CSV / curated-gold verifier",
+  "training": false
+}

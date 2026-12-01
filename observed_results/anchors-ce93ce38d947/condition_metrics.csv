@@ -1,0 +1,9 @@
+source,answerer,condition,correct_of_16,row_micro,group_macro,group_ci_low,group_ci_high,mean_answer_stage_seconds,mean_logical_extraction_seconds,mean_logical_end_to_end_seconds
+verified_user_export_plus_event_reconciliation,smollm2-135m-q4,recent_window,9,0.5625,0.5357142857142857,0.2857142857142857,0.7857142857142857,0.090387057875,0.0,0.090387057875
+verified_user_export_plus_event_reconciliation,smollm2-135m-q4,rule_anchors,9,0.5625,0.5714285714285714,0.2857142857142857,0.7857142857142857,0.10104353125,0.0,0.10104353125
+verified_user_export_plus_event_reconciliation,smollm2-135m-q4,smol_to_smol,9,0.5625,0.5357142857142857,0.2857142857142857,0.7857142857142857,0.090105026,1.7388441934375,1.8289492194375
+verified_user_export_plus_event_reconciliation,smollm2-135m-q4,qwen_to_smol,9,0.5625,0.5714285714285714,0.2857142857142857,0.7857142857142857,0.0897296841875,1.1783875000625,1.2681171842499996
+verified_user_export_plus_event_reconciliation,qwen25-05b-q4,recent_window,14,0.875,0.8571428571428571,0.6428571428571429,1.0,0.082910407,0.0,0.082910407
+verified_user_export_plus_event_reconciliation,qwen25-05b-q4,rule_anchors,15,0.9375,0.9285714285714286,0.7857142857142857,1.0,0.0988982545625,0.0,0.0988982545625
+verified_user_export_plus_event_reconciliation,qwen25-05b-q4,smol_to_qwen,14,0.875,0.8571428571428571,0.6428571428571429,1.0,0.08241453956249999,1.7388441934375,1.821258733
+verified_user_export_plus_event_reconciliation,qwen25-05b-q4,qwen_to_qwen,14,0.875,0.8571428571428571,0.6428571428571429,1.0,0.08466448143750001,1.1783875000625,1.2630519815

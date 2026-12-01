@@ -1,0 +1,372 @@
+{
+  "schema": 1,
+  "kind": "offline_verification_of_user_export_NOT_new_GPU_run",
+  "fingerprint": "ce93ce38d947ed02d137f9541d3f374e14bf9398d9ea267b973e49b81d6ad78b",
+  "source_archive": "source_batch2.zip",
+  "source_archive_sha256": "7d27546f05d2545b270d26d5a596c24050474527402dded80de9aac767cdc377",
+  "coverage": {
+    "raw_generations": 40,
+    "store_snapshots": 32,
+    "answer_payloads": 128,
+    "all_200_expected_artifact_keys_present": true,
+    "all_8_planned_condition_objects_exact": true,
+    "original_native_directory_received": false,
+    "original_manifest_suite_preflight_files_received": false
+  },
+  "checks": {
+    "exact_two_field_envelope": {
+      "passed": 200,
+      "checked": 200
+    },
+    "payload_sha256": {
+      "passed": 200,
+      "checked": 200
+    },
+    "fingerprint": {
+      "passed": 200,
+      "checked": 200
+    },
+    "answer_key": {
+      "passed": 128,
+      "checked": 128
+    },
+    "case_hash_vs_shipped_suite": {
+      "passed": 128,
+      "checked": 128
+    },
+    "group_category_language": {
+      "passed": 128,
+      "checked": 128
+    },
+    "score_case_replay": {
+      "passed": 128,
+      "checked": 128
+    },
+    "recorded_positive_cuda_audit": {
+      "passed": 168,
+      "checked": 168
+    },
+    "answer_store_reference": {
+      "passed": 64,
+      "checked": 64
+    },
+    "store_metrics": {
+      "passed": 96,
+      "checked": 96
+    },
+    "logical_extraction_seconds": {
+      "passed": 64,
+      "checked": 64
+    },
+    "selected_anchors_are_active_store_records": {
+      "passed": 128,
+      "checked": 128
+    },
+    "final_query_matches_shipped_case": {
+      "passed": 128,
+      "checked": 128
+    },
+    "answer_prompt_within_budget": {
+      "passed": 128,
+      "checked": 128
+    },
+    "recent_no_stored_anchors": {
+      "passed": 32,
+      "checked": 32
+    },
+    "rule_store_metadata_replay": {
+      "passed": 32,
+      "checked": 32
+    },
+    "no_external_store_reference": {
+      "passed": 32,
+      "checked": 32
+    },
+    "complete_deterministic_snapshot_replay": {
+      "passed": 32,
+      "checked": 32
+    },
+    "store_key": {
+      "passed": 32,
+      "checked": 32
+    },
+    "history_hash": {
+      "passed": 32,
+      "checked": 32
+    },
+    "raw_key": {
+      "passed": 40,
+      "checked": 40
+    },
+    "parse_replay": {
+      "passed": 40,
+      "checked": 40
+    },
+    "exact_single_user_prompt": {
+      "passed": 40,
+      "checked": 40
+    },
+    "raw_model_id_sha256_metadata_matches_shipped_config": {
+      "passed": 40,
+      "checked": 40
+    }
+  },
+  "independent_python_payload_sha256": {
+    "passed": 200,
+    "checked": 200
+  },
+  "reconciliation": {
+    "previous_answer_event_flags_confirmed": 128,
+    "previous_extraction_event_flags_times_confirmed": 40,
+    "native_condition_metrics_and_prior_group_bootstrap_confirmed": 8,
+    "previous_paired_comparisons_confirmed_allowing_reversed_orientation": 10,
+    "native_paired_comparisons_received": 12,
+    "native_csv_rows_match_to_rounding": 8,
+    "native_html_answer_payloads_match": 128,
+    "changes_to_prior_lexical_success_counts": 0
+  },
+  "extractors": [
+    {
+      "model": "smollm2-135m-q4",
+      "unique_generations": 20,
+      "json_valid": 18,
+      "schema_valid": 0,
+      "generation_limit_hits": 2,
+      "unique_candidate_proposals": 0,
+      "unique_proposals_accepted": 0,
+      "unique_proposals_rejected": 0,
+      "parse_errors": {
+        "expected-single-anchors-array-at-most-eight-items": 18,
+        "not-strict-json-no-repair-or-code-fence-stripping": 2
+      },
+      "unique_cost": {
+        "wall_seconds": 3.475308646,
+        "prompt_tokens": 6303,
+        "generated_tokens": 805
+      },
+      "stores": {
+        "snapshots": 16,
+        "empty_stores": 16,
+        "active_record_count": 0,
+        "all_record_count": 0,
+        "matched_active_key_values": 0,
+        "gold_active_key_values": 19,
+        "exact_micro_precision": null,
+        "exact_micro_recall": 0.0,
+        "false_positive_active_key_values": 0,
+        "false_negative_gold_key_values": 19,
+        "evictions": 0,
+        "stores_without_active_records": 16
+      },
+      "logical_per_history": {
+        "source_occurrences": 51,
+        "candidate_proposals": 0,
+        "added": 0,
+        "rejected": 0,
+        "retraction_events": 1,
+        "retracted_records": 0
+      },
+      "interpretation": "Exact key + case-insensitive value against the shipped manual gold. Reused messages/facts across 16 histories are not independent generations, nor general semantic precision/recall.",
+      "json_user_text_wrapper_outputs": 18,
+      "exact_user_text_echoes": 14
+    },
+    {
+      "model": "qwen25-05b-q4",
+      "unique_generations": 20,
+      "json_valid": 20,
+      "schema_valid": 20,
+      "generation_limit_hits": 0,
+      "unique_candidate_proposals": 25,
+      "unique_proposals_accepted": 18,
+      "unique_proposals_rejected": 7,
+      "parse_errors": {},
+      "unique_cost": {
+        "wall_seconds": 4.247657733,
+        "prompt_tokens": 5740,
+        "generated_tokens": 669
+      },
+      "stores": {
+        "snapshots": 16,
+        "empty_stores": 2,
+        "active_record_count": 19,
+        "all_record_count": 20,
+        "matched_active_key_values": 16,
+        "gold_active_key_values": 19,
+        "exact_micro_precision": 0.8421052631578947,
+        "exact_micro_recall": 0.8421052631578947,
+        "false_positive_active_key_values": 3,
+        "false_negative_gold_key_values": 3,
+        "evictions": 0,
+        "stores_without_active_records": 3
+      },
+      "logical_per_history": {
+        "source_occurrences": 51,
+        "candidate_proposals": 102,
+        "added": 20,
+        "rejected": 82,
+        "retraction_events": 1,
+        "retracted_records": 1
+      },
+      "interpretation": "Exact key + case-insensitive value against the shipped manual gold. Reused messages/facts across 16 histories are not independent generations, nor general semantic precision/recall.",
+      "json_user_text_wrapper_outputs": 0,
+      "exact_user_text_echoes": 0
+    }
+  ],
+  "qwen_validation_rejection_reasons": {
+    "unique_proposals": {
+      "quote-or-value-not-exact-source-substring": 6,
+      "unsupported-relation-key": 1
+    },
+    "logical_per_history_occurrences": {
+      "quote-or-value-not-exact-source-substring": 81,
+      "unsupported-relation-key": 1
+    }
+  },
+  "prompt_and_answer_equality_vs_recent": [
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "smol_to_smol",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 16,
+      "identical_formatted_prompt_hash": 16,
+      "identical_answer_texts": 16,
+      "identical_generated_token_ids": 16
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "smol_to_qwen",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 16,
+      "identical_formatted_prompt_hash": 16,
+      "identical_answer_texts": 16,
+      "identical_generated_token_ids": 16
+    },
+    {
+      "answerer": "smollm2-135m-q4",
+      "condition": "qwen_to_smol",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 7,
+      "identical_formatted_prompt_hash": 7,
+      "identical_answer_texts": 9,
+      "identical_generated_token_ids": 9
+    },
+    {
+      "answerer": "qwen25-05b-q4",
+      "condition": "qwen_to_qwen",
+      "reference": "recent_window",
+      "cases": 16,
+      "identical_message_lists": 7,
+      "identical_formatted_prompt_hash": 7,
+      "identical_answer_texts": 15,
+      "identical_generated_token_ids": 15
+    }
+  ],
+  "recorded_cuda_audits": [
+    {
+      "kind": "extractor_generation",
+      "model": "smollm2-135m-q4",
+      "artifacts": 20,
+      "min_recorded_compute_nodes": 14679,
+      "max_recorded_compute_nodes": 186633,
+      "summed_recorded_compute_nodes": 704592,
+      "all_audited_backends": [
+        "CUDA0"
+      ],
+      "rejected_non_cuda_nodes": 0,
+      "cpu_tensor_fallback_allowed": false,
+      "gate_or_reward_training_used": false
+    },
+    {
+      "kind": "extractor_generation",
+      "model": "qwen25-05b-q4",
+      "artifacts": 20,
+      "min_recorded_compute_nodes": 8862,
+      "max_recorded_compute_nodes": 122169,
+      "summed_recorded_compute_nodes": 541848,
+      "all_audited_backends": [
+        "CUDA0"
+      ],
+      "rejected_non_cuda_nodes": 0,
+      "cpu_tensor_fallback_allowed": false,
+      "gate_or_reward_training_used": false
+    },
+    {
+      "kind": "anchor_answer",
+      "model": "smollm2-135m-q4",
+      "artifacts": 64,
+      "min_recorded_compute_nodes": 9087,
+      "max_recorded_compute_nodes": 29358,
+      "summed_recorded_compute_nodes": 1056189,
+      "all_audited_backends": [
+        "CUDA0"
+      ],
+      "rejected_non_cuda_nodes": 0,
+      "cpu_tensor_fallback_allowed": false,
+      "gate_or_reward_training_used": false
+    },
+    {
+      "kind": "anchor_answer",
+      "model": "qwen25-05b-q4",
+      "artifacts": 64,
+      "min_recorded_compute_nodes": 5697,
+      "max_recorded_compute_nodes": 20256,
+      "summed_recorded_compute_nodes": 557673,
+      "all_audited_backends": [
+        "CUDA0"
+      ],
+      "rejected_non_cuda_nodes": 0,
+      "cpu_tensor_fallback_allowed": false,
+      "gate_or_reward_training_used": false
+    }
+  ],
+  "audit_caution": "Checks recorded per-output metadata against the shipped valid_audit predicate. Not a fresh GPU inference, external profiler trace, hardware/driver certification, or proof of an unmodified user binary.",
+  "metadata_checker_provenance": {
+    "kind": "metadata_only_analysis_NOT_GPU_execution",
+    "copied_source_files": [
+      {
+        "path": "src/common.cpp",
+        "sha256": "daeb919a05ce9eeadc47fb594c9ca14dd673460dd8a1158f111e82b31621f5a6"
+      },
+      {
+        "path": "src/memory.cpp",
+        "sha256": "2f69483a27980f5e61b52db222b9031797c50c8a6f4c99ad4205dc9f4869b679"
+      },
+      {
+        "path": "src/data.cpp",
+        "sha256": "1970ccb0ca1310b9f096e085f4d4d5d77063050c962e3f4877cf508808f6e949"
+      },
+      {
+        "path": "src/anchors.cpp",
+        "sha256": "3997f0debe434490299a27ece940964a64b204113b0f95040e3d565db58312b8"
+      },
+      {
+        "path": "include/contextlab/memory.hpp",
+        "sha256": "fbce0ae777c2491cc51adcc42dfa166379765858ae90a159d5859caa7bd29596"
+      },
+      {
+        "path": "include/contextlab/data.hpp",
+        "sha256": "c5df043a9ab648ab0c3d898f781d96bcd2ff94f681172c68206f9189f6ed5387"
+      }
+    ],
+    "generated_checker_sha256": "99c9dbbdc752a29d8dd280d95b3d15335516575e4d2157f8cb98340ebb36606c",
+    "models_loaded": false,
+    "Runtime_or_GPU_symbols_linked": false,
+    "note": "Verbatim shipped SHA/parser/prompt/Case/store/score functions, in-memory read_source adapter. Only source chronology, format, deterministic metadata and recorded audit assertions are checked, not hardware execution or embedding/assembly recomputation."
+  },
+  "not_recomputed": [
+    "LLM generation",
+    "tokenization/chat-template formatting from original GGUFs",
+    "neural embeddings, ranking scores or context assembly",
+    "GPU kernels or CUDA graph placement on user hardware"
+  ],
+  "limitations": [
+    "One greedy seed, 16 manual scenarios, 14 operational groups; descriptive uncorrected bootstrap, not population or human utility evidence.",
+    "Qwen schema-valid means JSON object/array/string field shape, not allow-listed relation, copied source or semantic truth.",
+    "Gold facts used only offline after extraction; all 40 recorded extractor message lists exactly match one wrapped user input plus the fixed system prompt.",
+    "Source-copy validation is not entailment verification; wrong relations with a verbatim copied value can pass.",
+    "Logical per-history extraction reuses the same cache outputs, not extra executions; answer-stage walls are not controlled speed comparisons."
+  ]
+}

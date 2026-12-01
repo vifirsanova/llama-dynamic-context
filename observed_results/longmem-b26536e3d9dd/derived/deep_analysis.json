@@ -1,0 +1,4842 @@
+{
+  "scope": "Exploratory offline second pass. All 276 answers read; gold and evidence checked against SHA-verified pinned public S. No GPU/inference/codebase/deck edits. Original run payload prompts/stores not received; public S is not a replacement for them. Source coverage remains source-turn identity only, not span correctness.",
+  "provenance": {
+    "S": {
+      "revision": "98d7416c24c778c2fee6e6f3006e7a073259d48f",
+      "bytes": 277383467,
+      "sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442"
+    },
+    "oracle": {
+      "bytes": 15388478,
+      "sha256": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c"
+    },
+    "public_S_cases": 500,
+    "oracle_vs_S_question_date_differences": 69,
+    "all_69_questions_golds_types_and_evidence_sessions_match_oracle": true,
+    "all_276_EM_F1_recomputed_match": true
+  },
+  "metrics": {
+    "all": {
+      "cases": 69,
+      "transitions": {
+        "both": 8,
+        "gain": 17,
+        "neither": 37,
+        "loss": 2,
+        "unanswerable": 5
+      },
+      "long_mean_baseline_tokens": 15968.971014492754,
+      "long_mean_anchors_tokens": 13032.434782608696,
+      "long_relative_prompt_reduction": 0.1838901347631593,
+      "long_prompt_reduction_n": 68,
+      "long_prompt_increase_n": 1,
+      "long_prompt_delta_min": -3555,
+      "long_prompt_delta_max": 880,
+      "long_prompt_delta_median": -3024,
+      "short_mean_baseline_tokens": 3688.9565217391305,
+      "short_mean_anchors_tokens": 4192.144927536232,
+      "short_relative_prompt_increase": 0.1364039946884159,
+      "gain_n": 17,
+      "loss_n": 2,
+      "answerable_n": 64,
+      "restored_fraction_of_baseline_missed": 0.3148148148148148,
+      "long_coverage_rate_delta": 0.234375,
+      "gain_source_turns_after": [
+        [
+          "118b2229",
+          [
+            396
+          ]
+        ],
+        [
+          "51a45a95",
+          [
+            84
+          ]
+        ],
+        [
+          "66f24dbb",
+          [
+            339
+          ]
+        ],
+        [
+          "ad7109d1",
+          [
+            290
+          ]
+        ],
+        [
+          "6b168ec8",
+          [
+            155
+          ]
+        ],
+        [
+          "21436231",
+          [
+            439
+          ]
+        ],
+        [
+          "0862e8bf",
+          [
+            232
+          ]
+        ],
+        [
+          "a06e4cfe",
+          [
+            442
+          ]
+        ],
+        [
+          "37d43f65",
+          [
+            98
+          ]
+        ],
+        [
+          "60d45044",
+          [
+            186
+          ]
+        ],
+        [
+          "86b68151",
+          [
+            127
+          ]
+        ],
+        [
+          "e01b8e2f",
+          [
+            349
+          ]
+        ],
+        [
+          "4fd1909e",
+          [
+            321
+          ]
+        ],
+        [
+          "311778f1",
+          [
+            194
+          ]
+        ],
+        [
+          "29f2956b",
+          [
+            377
+          ]
+        ],
+        [
+          "36580ce8",
+          [
+            79
+          ]
+        ],
+        [
+          "3d86fd0a",
+          [
+            447
+          ]
+        ]
+      ],
+      "loss_source_turns_after": [
+        [
+          "d52b4f67",
+          [
+            47
+          ]
+        ],
+        [
+          "577d4d32",
+          [
+            51
+          ]
+        ]
+      ],
+      "gain_all_prompts_shorter": true,
+      "mean_full_S_tokens": 123448.88405797101
+    },
+    "dev": {
+      "cases": 6,
+      "transitions": {
+        "neither": 2,
+        "both": 2,
+        "unanswerable": 2
+      },
+      "long_mean_baseline_tokens": 16041.666666666666,
+      "long_mean_anchors_tokens": 13076.666666666666,
+      "long_relative_prompt_reduction": 0.1848311688311688,
+      "long_prompt_reduction_n": 6,
+      "long_prompt_increase_n": 0,
+      "long_prompt_delta_min": -3399,
+      "long_prompt_delta_max": -2474,
+      "long_prompt_delta_median": -2992.5,
+      "short_mean_baseline_tokens": 3905.3333333333335,
+      "short_mean_anchors_tokens": 4386.5,
+      "short_relative_prompt_increase": 0.12320757937862759,
+      "gain_n": 0,
+      "loss_n": 0,
+      "answerable_n": 4,
+      "restored_fraction_of_baseline_missed": 0.0,
+      "long_coverage_rate_delta": 0.0,
+      "gain_source_turns_after": [],
+      "loss_source_turns_after": [],
+      "gain_all_prompts_shorter": true,
+      "mean_full_S_tokens": 123430.16666666667
+    },
+    "test": {
+      "cases": 63,
+      "transitions": {
+        "both": 6,
+        "gain": 17,
+        "neither": 35,
+        "loss": 2,
+        "unanswerable": 3
+      },
+      "long_mean_baseline_tokens": 15962.047619047618,
+      "long_mean_anchors_tokens": 13028.222222222223,
+      "long_relative_prompt_reduction": 0.18380006543298633,
+      "long_prompt_reduction_n": 62,
+      "long_prompt_increase_n": 1,
+      "long_prompt_delta_min": -3555,
+      "long_prompt_delta_max": 880,
+      "long_prompt_delta_median": -3032,
+      "short_mean_baseline_tokens": 3668.3492063492063,
+      "short_mean_anchors_tokens": 4173.6349206349205,
+      "short_relative_prompt_increase": 0.13774198852474617,
+      "gain_n": 17,
+      "loss_n": 2,
+      "answerable_n": 60,
+      "restored_fraction_of_baseline_missed": 0.3269230769230769,
+      "long_coverage_rate_delta": 0.25,
+      "gain_source_turns_after": [
+        [
+          "118b2229",
+          [
+            396
+          ]
+        ],
+        [
+          "51a45a95",
+          [
+            84
+          ]
+        ],
+        [
+          "66f24dbb",
+          [
+            339
+          ]
+        ],
+        [
+          "ad7109d1",
+          [
+            290
+          ]
+        ],
+        [
+          "6b168ec8",
+          [
+            155
+          ]
+        ],
+        [
+          "21436231",
+          [
+            439
+          ]
+        ],
+        [
+          "0862e8bf",
+          [
+            232
+          ]
+        ],
+        [
+          "a06e4cfe",
+          [
+            442
+          ]
+        ],
+        [
+          "37d43f65",
+          [
+            98
+          ]
+        ],
+        [
+          "60d45044",
+          [
+            186
+          ]
+        ],
+        [
+          "86b68151",
+          [
+            127
+          ]
+        ],
+        [
+          "e01b8e2f",
+          [
+            349
+          ]
+        ],
+        [
+          "4fd1909e",
+          [
+            321
+          ]
+        ],
+        [
+          "311778f1",
+          [
+            194
+          ]
+        ],
+        [
+          "29f2956b",
+          [
+            377
+          ]
+        ],
+        [
+          "36580ce8",
+          [
+            79
+          ]
+        ],
+        [
+          "3d86fd0a",
+          [
+            447
+          ]
+        ]
+      ],
+      "loss_source_turns_after": [
+        [
+          "d52b4f67",
+          [
+            47
+          ]
+        ],
+        [
+          "577d4d32",
+          [
+            51
+          ]
+        ]
+      ],
+      "gain_all_prompts_shorter": true,
+      "mean_full_S_tokens": 123450.66666666667
+    }
+  },
+  "cases": [
+    {
+      "question_id": "e47becba",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What degree did I graduate with?",
+      "gold": "Business Administration",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16049,
+      "long_anchors_tokens": 12909,
+      "delta_long_tokens": -3140,
+      "short_baseline_tokens": 4337,
+      "short_anchors_tokens": 4852,
+      "full_S_tokens": 124093,
+      "full_turns": 550,
+      "evidence": [
+        {
+          "source_id": "51:530",
+          "session_index": 51,
+          "session_id": "answer_280352e9",
+          "date": "2023/05/30 (Tue) 17:27",
+          "turn_index": 530,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I graduated with a degree in Business Administration, which has definitely helped me in my new role. Do you have any advice on how to stay organized when it comes to paperwork and documentation, especially when it comes to tracking expenses and reimbursements?",
+          "has_answer": true,
+          "turns_after": 19,
+          "position_fraction": 0.9653916211293261
+        },
+        {
+          "source_id": "51:531",
+          "session_index": 51,
+          "session_id": "answer_280352e9",
+          "date": "2023/05/30 (Tue) 17:27",
+          "turn_index": 531,
+          "local_turn": 5,
+          "role": "assistant",
+          "content": "Congratulations on your degree in Business Administration! That's a great foundation for your new role.\n\nStaying organized with paperwork and documentation is crucial, especially when it comes to tracking expenses and reimbursements. Here are some tips to help you stay on top of it:\n\n1. **Create a filing system**: Develop a consistent filing system, both physical and digital, to store and categorize your documents. This could include folders, binders, or digital files labeled by category (e.g., expenses, invoices, receipts, etc.).\n2. **Digitize your documents**: Scan or digitize paper documents to reduce clutter and make them easily searchable. Consider using cloud storage services like Google Drive, Dropbox, or OneDrive to access your files from anywhere.\n3. **Expense tracking tools**: Utilize expense tracking tools like Expensify, Concur, or Zoho Expense to streamline your expense reporting and reimbursement process. These tools often have mobile apps, making it easy to track expenses on-the-go.\n4. **Receipt organization**: Designate a specific place to store receipts, such as a receipt binder or a digital folder. Consider using a receipt scanning app like Shoeboxed or Neat to digitize your receipts.\n5. **Categorize and tag documents**: Use clear categories and tags to label your documents, making it easy to search and find specific files. For example, you could use tags like \"Q1 Expenses,\" \"Travel Reimbursements,\" or \"Project XYZ Invoices.\"\n6. **Set reminders**: Schedule regular reminders to review and submit expense reports, ensuring you don't miss deadlines or forget to file important documents.\n7. **Centralize your documentation**: Designate a central location, like a shared drive or intranet, to store company-wide documents, policies, and procedures. This ensures everyone has access to the same information.\n8. **Use templates**: Create templates for frequently used documents, such as expense reports or invoices, to save time and ensure consistency.\n9. **Verify and review**: Regularly verify the accuracy of your documents and review them for completeness. This helps prevent errors and ensures you're staying organized.\n10. **Stay up-to-date with company policies**: Familiarize yourself with your company's policies and procedures regarding documentation, expenses, and reimbursements. This will help you stay compliant and avoid any potential issues.\n\nBy implementing these strategies, you'll be well on your way to staying organized and efficient when it comes to paperwork and documentation, especially with tracking expenses and reimbursements.\n\nRemember to always follow your company's specific guidelines and policies, and don't hesitate to ask for help if you need it. Good luck!",
+          "has_answer": true,
+          "turns_after": 18,
+          "position_fraction": 0.9672131147540983
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "118b2229",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long is my daily commute to work?",
+      "gold": "45 minutes each way",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16072,
+      "long_anchors_tokens": 12876,
+      "delta_long_tokens": -3196,
+      "short_baseline_tokens": 3405,
+      "short_anchors_tokens": 4198,
+      "full_S_tokens": 121102,
+      "full_turns": 485,
+      "evidence": [
+        {
+          "source_id": "7:88",
+          "session_index": 7,
+          "session_id": "answer_40a90d51",
+          "date": "2023/05/22 (Mon) 21:18",
+          "turn_index": 88,
+          "local_turn": 8,
+          "role": "user",
+          "content": "I've been listening to audiobooks during my daily commute, which takes 45 minutes each way.",
+          "has_answer": true,
+          "turns_after": 396,
+          "position_fraction": 0.18181818181818182
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "51a45a95",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I redeem a $5 coupon on coffee creamer?",
+      "gold": "Target",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16176,
+      "long_anchors_tokens": 13022,
+      "delta_long_tokens": -3154,
+      "short_baseline_tokens": 2839,
+      "short_anchors_tokens": 3361,
+      "full_S_tokens": 124458,
+      "full_turns": 529,
+      "evidence": [
+        {
+          "source_id": "42:444",
+          "session_index": 42,
+          "session_id": "answer_d61669c7",
+          "date": "2023/05/29 (Mon) 13:28",
+          "turn_index": 444,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I actually redeemed a $5 coupon on coffee creamer last Sunday, which was a nice surprise since I didn't know I had it in my email inbox.",
+          "has_answer": true,
+          "turns_after": 84,
+          "position_fraction": 0.8409090909090909
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "58bf7951",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What play did I attend at the local community theater?",
+      "gold": "The Glass Menagerie",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16191,
+      "long_anchors_tokens": 12929,
+      "delta_long_tokens": -3262,
+      "short_baseline_tokens": 2581,
+      "short_anchors_tokens": 2834,
+      "full_S_tokens": 126739,
+      "full_turns": 616,
+      "evidence": [
+        {
+          "source_id": "29:323",
+          "session_index": 29,
+          "session_id": "answer_355c48bb",
+          "date": "2023/05/26 (Fri) 07:31",
+          "turn_index": 323,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I was thinking of getting Emily to audition for a role, I'll definitely encourage her to give it a shot. The play I attended was actually a production of The Glass Menagerie, have you heard of it?",
+          "has_answer": true,
+          "turns_after": 292,
+          "position_fraction": 0.5252032520325203
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "1e043500",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What is the name of the playlist I created on Spotify?",
+      "gold": "Summer Vibes",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15558,
+      "long_anchors_tokens": 12723,
+      "delta_long_tokens": -2835,
+      "short_baseline_tokens": 3404,
+      "short_anchors_tokens": 4422,
+      "full_S_tokens": 123904,
+      "full_turns": 510,
+      "evidence": [
+        {
+          "source_id": "13:129",
+          "session_index": 13,
+          "session_id": "answer_3e012175",
+          "date": "2023/05/21 (Sun) 13:13",
+          "turn_index": 129,
+          "local_turn": 2,
+          "role": "user",
+          "content": "What's a good music streaming service that can help me discover new music and artists, especially in the ambient and lo-fi genres? Also, by the way, I've been listening to this one playlist on Spotify that I created, called Summer Vibes, and it's got all these chill tracks that are perfect for relaxing or working out.",
+          "has_answer": true,
+          "turns_after": 380,
+          "position_fraction": 0.25343811394891946
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "c5e8278d",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What was my last name before I changed it?",
+      "gold": "Johnson",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15691,
+      "long_anchors_tokens": 13245,
+      "delta_long_tokens": -2446,
+      "short_baseline_tokens": 3952,
+      "short_anchors_tokens": 4421,
+      "full_S_tokens": 123943,
+      "full_turns": 469,
+      "evidence": [
+        {
+          "source_id": "36:381",
+          "session_index": 36,
+          "session_id": "answer_f6168136",
+          "date": "2023/05/28 (Sun) 20:27",
+          "turn_index": 381,
+          "local_turn": 0,
+          "role": "user",
+          "content": "I need to update my address with my health insurance provider. Can you walk me through the process or give me a phone number to call? By the way, I just recently changed my last name, and I'm still getting used to it - it's funny, my old name was Johnson, but now it's Winters.",
+          "has_answer": true,
+          "turns_after": 87,
+          "position_fraction": 0.8141025641025641
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "6ade9755",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where do I take yoga classes?",
+      "gold": "Serenity Yoga",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16028,
+      "long_anchors_tokens": 12996,
+      "delta_long_tokens": -3032,
+      "short_baseline_tokens": 2469,
+      "short_anchors_tokens": 2852,
+      "full_S_tokens": 122917,
+      "full_turns": 513,
+      "evidence": [
+        {
+          "source_id": "50:505",
+          "session_index": 50,
+          "session_id": "answer_9398da02",
+          "date": "2023/05/30 (Tue) 15:30",
+          "turn_index": 505,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've actually been using Down Dog for my home practice and I really like it. It's been super helpful for me, especially on days when I can't make it to Serenity Yoga.",
+          "has_answer": true,
+          "turns_after": 7,
+          "position_fraction": 0.986328125
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "6f9b354f",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What color did I repaint my bedroom walls?",
+      "gold": "a lighter shade of gray",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16191,
+      "long_anchors_tokens": 13386,
+      "delta_long_tokens": -2805,
+      "short_baseline_tokens": 3684,
+      "short_anchors_tokens": 4261,
+      "full_S_tokens": 125815,
+      "full_turns": 500,
+      "evidence": [
+        {
+          "source_id": "37:405",
+          "session_index": 37,
+          "session_id": "answer_feb5200f",
+          "date": "2023/05/27 (Sat) 19:51",
+          "turn_index": 405,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I've heard great things about Snake Plants, but I'm also curious about the ZZ Plant. Can you tell me more about its watering schedule and how often it needs to be fertilized? By the way, I've been doing some redecorating and recently repainted my bedroom walls a lighter shade of gray - it's made the room feel so much brighter!",
+          "has_answer": true,
+          "turns_after": 94,
+          "position_fraction": 0.811623246492986
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "58ef2f1c",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "When did I volunteer at the local animal shelter's fundraising dinner?",
+      "gold": "February 14th",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 15705,
+      "long_anchors_tokens": 13144,
+      "delta_long_tokens": -2561,
+      "short_baseline_tokens": 3250,
+      "short_anchors_tokens": 3508,
+      "full_S_tokens": 122500,
+      "full_turns": 518,
+      "evidence": [
+        {
+          "source_id": "49:514",
+          "session_index": 49,
+          "session_id": "answer_59547700",
+          "date": "2023/04/02 (Sun) 22:15",
+          "turn_index": 514,
+          "local_turn": 8,
+          "role": "user",
+          "content": "I'm really looking forward to the silent auction and raffles at \"Strut Your Mutt\". I've had a great experience with similar events in the past, like the \"Love is in the Air\" fundraising dinner I volunteered at back on Valentine's Day. The energy and excitement of bidding on amazing prizes while supporting a good cause is just fantastic!",
+          "has_answer": true,
+          "turns_after": 3,
+          "position_fraction": 0.9941972920696325
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "f8c5f88b",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I buy my new tennis racket from?",
+      "gold": "the sports store downtown",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15807,
+      "long_anchors_tokens": 13139,
+      "delta_long_tokens": -2668,
+      "short_baseline_tokens": 3510,
+      "short_anchors_tokens": 3995,
+      "full_S_tokens": 122731,
+      "full_turns": 487,
+      "evidence": [
+        {
+          "source_id": "27:270",
+          "session_index": 27,
+          "session_id": "answer_c3567066",
+          "date": "2023/05/25 (Thu) 21:29",
+          "turn_index": 270,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I'll definitely do those exercises before playing tennis. By the way, I'm really happy with my new tennis racket, which I got from a sports store downtown. It's been performing really well, and I feel like it's improved my game. Do you have any tips on how to maintain and clean my racket?",
+          "has_answer": true,
+          "turns_after": 216,
+          "position_fraction": 0.5555555555555556
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "5d3d2817",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What was my previous occupation?",
+      "gold": "Marketing specialist at a small startup",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16272,
+      "long_anchors_tokens": 12983,
+      "delta_long_tokens": -3289,
+      "short_baseline_tokens": 4013,
+      "short_anchors_tokens": 4529,
+      "full_S_tokens": 123742,
+      "full_turns": 510,
+      "evidence": [
+        {
+          "source_id": "26:245",
+          "session_index": 26,
+          "session_id": "answer_235eb6fb",
+          "date": "2023/05/24 (Wed) 23:58",
+          "turn_index": 245,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've used Trello in my previous role as a marketing specialist at a small startup and I'm familiar with its features. But I'm interested in exploring other options as well. Could you tell me more about ClickUp? How does it differ from Trello, and what are its strengths and weaknesses?",
+          "has_answer": true,
+          "turns_after": 264,
+          "position_fraction": 0.481335952848723
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "7527f7e2",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How much did I spend on a designer handbag?",
+      "gold": "$800",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15955,
+      "long_anchors_tokens": 13060,
+      "delta_long_tokens": -2895,
+      "short_baseline_tokens": 4166,
+      "short_anchors_tokens": 5027,
+      "full_S_tokens": 123173,
+      "full_turns": 490,
+      "evidence": [
+        {
+          "source_id": "15:167",
+          "session_index": 15,
+          "session_id": "answer_7cb94507",
+          "date": "2023/05/23 (Tue) 08:15",
+          "turn_index": 167,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I think I'd like to start tracking my expenses. Can you recommend any good budgeting apps? I've been using my credit card a lot lately, and I'm pretty sure I spent a lot on luxury items last month. I remember buying a designer handbag for a pretty penny - $800, to be exact.",
+          "has_answer": true,
+          "turns_after": 322,
+          "position_fraction": 0.34151329243353784
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "c960da58",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many playlists do I have on Spotify?",
+      "gold": "20",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16152,
+      "long_anchors_tokens": 13171,
+      "delta_long_tokens": -2981,
+      "short_baseline_tokens": 4082,
+      "short_anchors_tokens": 4653,
+      "full_S_tokens": 124232,
+      "full_turns": 504,
+      "evidence": [
+        {
+          "source_id": "4:38",
+          "session_index": 4,
+          "session_id": "answer_e05e4612",
+          "date": "2023/05/20 (Sat) 09:02",
+          "turn_index": 38,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I've been listening to a mix of Lo-Fi hip hop beats and Tameca Jones' album on repeat lately, and I realized I want to create a new playlist for relaxing music. Can you suggest some mellow artists or songs that might fit the vibe? Also, by the way, I have 20 playlists on Spotify already, and I'm looking to organize them better - do you have any tips on how to categorize them?",
+          "has_answer": true,
+          "turns_after": 465,
+          "position_fraction": 0.07554671968190854
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "3b6f954b",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I attend for my study abroad program?",
+      "gold": "University of Melbourne in Australia",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16201,
+      "long_anchors_tokens": 12785,
+      "delta_long_tokens": -3416,
+      "short_baseline_tokens": 3366,
+      "short_anchors_tokens": 3581,
+      "full_S_tokens": 121093,
+      "full_turns": 470,
+      "evidence": [
+        {
+          "source_id": "21:230",
+          "session_index": 21,
+          "session_id": "answer_94030872",
+          "date": "2023/05/23 (Tue) 10:24",
+          "turn_index": 230,
+          "local_turn": 8,
+          "role": "user",
+          "content": "That sounds amazing! I've been to the Great Ocean Road before, and it's definitely a must-see in Australia. I actually went there with some friends during my study abroad program at the University of Melbourne. We had a blast exploring the coast, hiking, and taking in the stunning views. If you have time, I'd recommend stopping by the Kennett River Koala Walk to spot some koalas in their natural habitat.",
+          "has_answer": true,
+          "turns_after": 239,
+          "position_fraction": 0.4904051172707889
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "726462e0",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What was the discount I got on my first purchase from the new clothing brand?",
+      "gold": "10%",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16033,
+      "long_anchors_tokens": 12933,
+      "delta_long_tokens": -3100,
+      "short_baseline_tokens": 3893,
+      "short_anchors_tokens": 4049,
+      "full_S_tokens": 123953,
+      "full_turns": 501,
+      "evidence": [
+        {
+          "source_id": "11:115",
+          "session_index": 11,
+          "session_id": "answer_f38f679b",
+          "date": "2023/05/23 (Tue) 05:40",
+          "turn_index": 115,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I'm also thinking of exploring other platforms like Instagram and Twitter to promote my writing services. Do you have any tips on how to get started with those platforms, especially since I don't have much experience with them? By the way, speaking of first purchases, I remember getting a 10% discount on my first purchase from that new clothing brand last month, which was nice.",
+          "has_answer": true,
+          "turns_after": 385,
+          "position_fraction": 0.23
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "94f70d80",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long did it take me to assemble the IKEA bookshelf?",
+      "gold": "4 hours",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 15853,
+      "long_anchors_tokens": 13511,
+      "delta_long_tokens": -2342,
+      "short_baseline_tokens": 3645,
+      "short_anchors_tokens": 4167,
+      "full_S_tokens": 123269,
+      "full_turns": 510,
+      "evidence": [
+        {
+          "source_id": "46:476",
+          "session_index": 46,
+          "session_id": "answer_c63c0458",
+          "date": "2023/05/30 (Tue) 09:54",
+          "turn_index": 476,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I've been leaning towards a wooden top, but now I'm considering the glass top option too. Do you think a glass top would be more prone to scratches or fingerprints compared to wood? Also, by the way, I just assembled an IKEA bookshelf recently and it took me 4 hours, which wasn't too bad.",
+          "has_answer": true,
+          "turns_after": 33,
+          "position_fraction": 0.9351669941060904
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "66f24dbb",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What did I buy for my sister's birthday gift?",
+      "gold": "a yellow dress",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16227,
+      "long_anchors_tokens": 13207,
+      "delta_long_tokens": -3020,
+      "short_baseline_tokens": 1924,
+      "short_anchors_tokens": 2625,
+      "full_S_tokens": 122610,
+      "full_turns": 507,
+      "evidence": [
+        {
+          "source_id": "19:167",
+          "session_index": 19,
+          "session_id": "answer_fea2e4d3",
+          "date": "2023/05/24 (Wed) 04:49",
+          "turn_index": 167,
+          "local_turn": 4,
+          "role": "user",
+          "content": "For my sister's birthday, I got her a yellow dress and a pair of earrings to match.",
+          "has_answer": true,
+          "turns_after": 339,
+          "position_fraction": 0.3300395256916996
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I would be happy to help you find out what you bought for your sister's birthday gift. Please share the details of the gift you received, and I'll assist you in organizing it into a list."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I would love to visit the clock tower someday! Do you know if it's possible to go inside and see the clock up close?"
+        }
+      ]
+    },
+    {
+      "question_id": "ad7109d1",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What speed is my new internet plan?",
+      "gold": "500 Mbps",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 15943,
+      "long_anchors_tokens": 13070,
+      "delta_long_tokens": -2873,
+      "short_baseline_tokens": 3852,
+      "short_anchors_tokens": 4335,
+      "full_S_tokens": 119361,
+      "full_turns": 466,
+      "evidence": [
+        {
+          "source_id": "16:175",
+          "session_index": 16,
+          "session_id": "answer_679840f8",
+          "date": "2023/05/24 (Wed) 03:21",
+          "turn_index": 175,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I did notice that my internet speed has been really good lately, especially when I'm streaming movies on Netflix. I upgraded to 500 Mbps about three weeks ago, and it's made a huge difference. Anyway, back to my battery issue... do you think it's possible that my laptop's battery is just old and needs to be replaced?",
+          "has_answer": true,
+          "turns_after": 290,
+          "position_fraction": 0.3763440860215054
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "af8d2e46",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many shirts did I pack for my 5-day trip to Costa Rica?",
+      "gold": "7",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16088,
+      "long_anchors_tokens": 13197,
+      "delta_long_tokens": -2891,
+      "short_baseline_tokens": 3294,
+      "short_anchors_tokens": 3614,
+      "full_S_tokens": 121325,
+      "full_turns": 495,
+      "evidence": [
+        {
+          "source_id": "44:445",
+          "session_index": 44,
+          "session_id": "answer_82a04f59",
+          "date": "2023/05/29 (Mon) 11:53",
+          "turn_index": 445,
+          "local_turn": 6,
+          "role": "user",
+          "content": "That's really helpful! I've been trying to get better at packing, but I still tend to overpack. Like, on my last trip to Costa Rica, I brought 7 shirts and 5 pairs of shorts, but I only ended up wearing 3 of the shirts and 2 of the shorts. I guess I need to work on packing more essentials and fewer \"just in case\" items.",
+          "has_answer": true,
+          "turns_after": 49,
+          "position_fraction": 0.9008097165991903
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "dccbc061",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What was my previous stance on spirituality?",
+      "gold": "A staunch atheist",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16062,
+      "long_anchors_tokens": 12646,
+      "delta_long_tokens": -3416,
+      "short_baseline_tokens": 5141,
+      "short_anchors_tokens": 5776,
+      "full_S_tokens": 122121,
+      "full_turns": 505,
+      "evidence": [
+        {
+          "source_id": "17:182",
+          "session_index": 17,
+          "session_id": "answer_8f276838",
+          "date": "2023/05/24 (Wed) 19:21",
+          "turn_index": 182,
+          "local_turn": 0,
+          "role": "user",
+          "content": "I'm trying to find some books on synchronicity and its connection to spirituality. Can you recommend some titles or authors? By the way, I've been reading a lot about Buddhism lately, which is a big shift from my previous stance on spirituality - I used to be a staunch atheist, but I've been exploring other possibilities.",
+          "has_answer": true,
+          "turns_after": 322,
+          "position_fraction": 0.3611111111111111
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "c8c3f81d",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What brand are my favorite running shoes?",
+      "gold": "Nike",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15887,
+      "long_anchors_tokens": 12774,
+      "delta_long_tokens": -3113,
+      "short_baseline_tokens": 3171,
+      "short_anchors_tokens": 3481,
+      "full_S_tokens": 124490,
+      "full_turns": 487,
+      "evidence": [
+        {
+          "source_id": "46:423",
+          "session_index": 46,
+          "session_id": "answer_761acef8",
+          "date": "2023/05/29 (Mon) 19:47",
+          "turn_index": 423,
+          "local_turn": 6,
+          "role": "user",
+          "content": "Nike has been my favourite brand so far for running shoes. I'm looking for a new pair running shoes, specifically the same model as my current ones. Do you know where I can find them or if they have any similar models that might be a good fit?",
+          "has_answer": true,
+          "turns_after": 63,
+          "position_fraction": 0.8703703703703703
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "8ebdbe50",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What certification did I complete last month?",
+      "gold": "Data Science",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16259,
+      "long_anchors_tokens": 13055,
+      "delta_long_tokens": -3204,
+      "short_baseline_tokens": 4520,
+      "short_anchors_tokens": 4643,
+      "full_S_tokens": 124620,
+      "full_turns": 487,
+      "evidence": [
+        {
+          "source_id": "40:404",
+          "session_index": 40,
+          "session_id": "answer_8ad8a34f",
+          "date": "2023/05/28 (Sun) 03:42",
+          "turn_index": 404,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I need to add my latest certification in Data Science, which I completed last month, to my profile. Do you have any specific tips on how to showcase certifications?",
+          "has_answer": true,
+          "turns_after": 82,
+          "position_fraction": 0.831275720164609
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "6b168ec8",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many bikes do I own?",
+      "gold": "three",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16080,
+      "long_anchors_tokens": 13094,
+      "delta_long_tokens": -2986,
+      "short_baseline_tokens": 4155,
+      "short_anchors_tokens": 4306,
+      "full_S_tokens": 124329,
+      "full_turns": 482,
+      "evidence": [
+        {
+          "source_id": "34:326",
+          "session_index": 34,
+          "session_id": "answer_e623ae87",
+          "date": "2023/05/27 (Sat) 07:08",
+          "turn_index": 326,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've been doing some research on carbon fiber wheels and I think I'll make the purchase in the next few months. By the way, speaking of my bikes, I've got three of them - a road bike, a mountain bike, and a commuter bike - and I've been using them for different types of rides. Do you have any tips on how to keep them organized and maintained properly?",
+          "has_answer": true,
+          "turns_after": 155,
+          "position_fraction": 0.6777546777546778
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "75499fd8",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What breed is my dog?",
+      "gold": "Golden Retriever",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16185,
+      "long_anchors_tokens": 12971,
+      "delta_long_tokens": -3214,
+      "short_baseline_tokens": 3549,
+      "short_anchors_tokens": 4391,
+      "full_S_tokens": 122789,
+      "full_turns": 491,
+      "evidence": [
+        {
+          "source_id": "26:244",
+          "session_index": 26,
+          "session_id": "answer_723bf11f",
+          "date": "2023/05/25 (Thu) 23:07",
+          "turn_index": 244,
+          "local_turn": 8,
+          "role": "user",
+          "content": "I'm thinking of getting Max a new collar with a nice name tag. Do you have any recommendations for a good collar brand or type that would suit a Golden Retriever like Max?",
+          "has_answer": true,
+          "turns_after": 246,
+          "position_fraction": 0.49795918367346936
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "21436231",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many largemouth bass did I catch on my fishing trip to Lake Michigan?",
+      "gold": "12",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16237,
+      "long_anchors_tokens": 13019,
+      "delta_long_tokens": -3218,
+      "short_baseline_tokens": 4311,
+      "short_anchors_tokens": 4936,
+      "full_S_tokens": 122952,
+      "full_turns": 512,
+      "evidence": [
+        {
+          "source_id": "6:72",
+          "session_index": 6,
+          "session_id": "answer_1e6d4567",
+          "date": "2023/05/21 (Sun) 06:28",
+          "turn_index": 72,
+          "local_turn": 2,
+          "role": "user",
+          "content": "By the way, I've had some experience with fishing in Lake Michigan, and I've found that spinner lures worked better for trout than live bait. Also, I caught 12 largemouth bass on my last trip there, so you might want to consider targeting those as well. What's the best type of spinner lure to use for trout in Lake Michigan?",
+          "has_answer": true,
+          "turns_after": 439,
+          "position_fraction": 0.14090019569471623
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "95bcc1c8",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many amateur comedians did I watch perform at the open mic night?",
+      "gold": "10",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16245,
+      "long_anchors_tokens": 13162,
+      "delta_long_tokens": -3083,
+      "short_baseline_tokens": 4174,
+      "short_anchors_tokens": 4296,
+      "full_S_tokens": 124277,
+      "full_turns": 487,
+      "evidence": [
+        {
+          "source_id": "8:92",
+          "session_index": 8,
+          "session_id": "answer_cb742a61",
+          "date": "2023/05/22 (Mon) 14:59",
+          "turn_index": 92,
+          "local_turn": 0,
+          "role": "user",
+          "content": "I'm looking for some comedy writing tips. I've been taking a stand-up comedy class and I'm trying to come up with some new material. Do you have any advice on how to write a good joke? Oh, and by the way, I recently went to an open mic night and saw 10 amateur comedians perform - it was really inspiring to see people trying out new stuff!",
+          "has_answer": true,
+          "turns_after": 394,
+          "position_fraction": 0.18930041152263374
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "0862e8bf",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What is the name of my cat?",
+      "gold": "Luna",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16067,
+      "long_anchors_tokens": 12662,
+      "delta_long_tokens": -3405,
+      "short_baseline_tokens": 3445,
+      "short_anchors_tokens": 4091,
+      "full_S_tokens": 119150,
+      "full_turns": 490,
+      "evidence": [
+        {
+          "source_id": "27:257",
+          "session_index": 27,
+          "session_id": "answer_c6fd8ebd",
+          "date": "2023/05/24 (Wed) 17:25",
+          "turn_index": 257,
+          "local_turn": 10,
+          "role": "user",
+          "content": "By the way, my cat's name is Luna, and she's been such a sweetie throughout all the changes we've been making to her environment. I'm just glad I can provide her with a happy and healthy home.",
+          "has_answer": true,
+          "turns_after": 232,
+          "position_fraction": 0.5255623721881391
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "853b0a1d",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How old was I when my grandma gave me the silver necklace?",
+      "gold": "18",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16226,
+      "long_anchors_tokens": 13375,
+      "delta_long_tokens": -2851,
+      "short_baseline_tokens": 3079,
+      "short_anchors_tokens": 3143,
+      "full_S_tokens": 122684,
+      "full_turns": 512,
+      "evidence": [
+        {
+          "source_id": "16:157",
+          "session_index": 16,
+          "session_id": "answer_69811d4a",
+          "date": "2023/05/22 (Mon) 16:18",
+          "turn_index": 157,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I like the idea of a \"Provenance/Story\" column. It'll be nice to have a record of the stories behind each piece. I think I'll start by adding the pieces that are most sentimental to me, like the silver necklace my grandma gave me on my 18th birthday. I remember I lost it a couple of months ago, but that's a story for another time.",
+          "has_answer": true,
+          "turns_after": 354,
+          "position_fraction": 0.30724070450097846
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "a06e4cfe",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What is my preferred gin-to-vermouth ratio for a classic gin martini?",
+      "gold": "3:1",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16124,
+      "long_anchors_tokens": 12781,
+      "delta_long_tokens": -3343,
+      "short_baseline_tokens": 3902,
+      "short_anchors_tokens": 4869,
+      "full_S_tokens": 125212,
+      "full_turns": 534,
+      "evidence": [
+        {
+          "source_id": "9:91",
+          "session_index": 9,
+          "session_id": "answer_6fe9fb49",
+          "date": "2023/05/22 (Mon) 03:39",
+          "turn_index": 91,
+          "local_turn": 4,
+          "role": "user",
+          "content": "That's really helpful, thanks. I've actually been experimenting with different gin-to-vermouth ratios in my classic martini recipe, and I've settled on a 3:1 ratio with a dash of citrus bitters. I've found that it really brings out the flavors of the gin. Do you have any recommendations for a good vermouth brand to pair with my gin?",
+          "has_answer": true,
+          "turns_after": 442,
+          "position_fraction": 0.17073170731707318
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.034482758620689655",
+          "refusal": "false",
+          "answer_text": "I do not have personal beliefs or knowledge about current events. However, in general, the classic gin martini is a well-known cocktail that typically uses a ratio of 1:1.5. This means that one part gin is mixed with one and a half parts vermouth. The ratio is often adjusted based on personal taste and the desired level of sweetness."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "37d43f65",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How much RAM did I upgrade my laptop to?",
+      "gold": "16GB",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16182,
+      "long_anchors_tokens": 13363,
+      "delta_long_tokens": -2819,
+      "short_baseline_tokens": 3917,
+      "short_anchors_tokens": 4613,
+      "full_S_tokens": 124255,
+      "full_turns": 533,
+      "evidence": [
+        {
+          "source_id": "39:434",
+          "session_index": 39,
+          "session_id": "answer_55161935",
+          "date": "2023/05/28 (Sun) 17:03",
+          "turn_index": 434,
+          "local_turn": 2,
+          "role": "user",
+          "content": "My laptop is a Dell Inspiron 15 5000 series from 2018, and I've been using it as my primary work laptop. Before the RAM upgrade to 16GB, I was getting around 6-7 hours of battery life, but now I'm getting around 4-5 hours. I haven't made any other recent changes to the hardware or software aside from the RAM upgrade.",
+          "has_answer": true,
+          "turns_after": 98,
+          "position_fraction": 0.8157894736842105
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "b86304ba",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How much is the painting of a sunset worth in terms of the amount I paid for it?",
+      "gold": "The painting is worth triple what I paid for it.",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 15711,
+      "long_anchors_tokens": 12922,
+      "delta_long_tokens": -2789,
+      "short_baseline_tokens": 2894,
+      "short_anchors_tokens": 3257,
+      "full_S_tokens": 121135,
+      "full_turns": 456,
+      "evidence": [
+        {
+          "source_id": "39:440",
+          "session_index": 39,
+          "session_id": "answer_645b0329",
+          "date": "2023/05/30 (Tue) 19:43",
+          "turn_index": 440,
+          "local_turn": 6,
+          "role": "user",
+          "content": "That's really helpful. I was thinking about my flea market find, and I realized that it's actually worth triple what I paid for it, which is amazing!",
+          "has_answer": true,
+          "turns_after": 15,
+          "position_fraction": 0.967032967032967
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.15384615384615385",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.15384615384615385",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.15384615384615385",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.09090909090909091",
+          "refusal": "true",
+          "answer_text": "I do not know. I do not know how to answer that question."
+        }
+      ]
+    },
+    {
+      "question_id": "d52b4f67",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I attend my cousin's wedding?",
+      "gold": "The Grand Ballroom",
+      "transition_long": "loss",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16147,
+      "long_anchors_tokens": 13102,
+      "delta_long_tokens": -3045,
+      "short_baseline_tokens": 2688,
+      "short_anchors_tokens": 3371,
+      "full_S_tokens": 123888,
+      "full_turns": 479,
+      "evidence": [
+        {
+          "source_id": "47:431",
+          "session_index": 47,
+          "session_id": "answer_0df6aa4b",
+          "date": "2023/05/28 (Sun) 19:17",
+          "turn_index": 431,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I think the Lavender Dreams Skincare Set sounds like a great idea. I was just at my cousin's wedding at the Grand Ballroom last weekend, and my mom looked absolutely stunning, I want to get her something that will help her maintain that glow.",
+          "has_answer": true,
+          "turns_after": 47,
+          "position_fraction": 0.9016736401673641
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "25e5aa4f",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I complete my Bachelor's degree in Computer Science?",
+      "gold": "University of California, Los Angeles (UCLA)",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16105,
+      "long_anchors_tokens": 13001,
+      "delta_long_tokens": -3104,
+      "short_baseline_tokens": 4613,
+      "short_anchors_tokens": 4759,
+      "full_S_tokens": 124120,
+      "full_turns": 506,
+      "evidence": [
+        {
+          "source_id": "35:389",
+          "session_index": 35,
+          "session_id": "answer_986de8c3",
+          "date": "2023/05/29 (Mon) 04:50",
+          "turn_index": 389,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I'm still leaning towards Stanford, but I'm concerned about the cost. I've been working in the tech industry for a while and I'm pretty confident I can get a good job after graduating. Do you think it's worth taking out loans to finance my education? Also, by the way, I completed my undergrad in CS from UCLA, which has a great reputation in the industry.",
+          "has_answer": true,
+          "turns_after": 116,
+          "position_fraction": 0.7702970297029703
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "caf9ead2",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long did it take to move to the new apartment?",
+      "gold": "5 hours",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15670,
+      "long_anchors_tokens": 13173,
+      "delta_long_tokens": -2497,
+      "short_baseline_tokens": 2152,
+      "short_anchors_tokens": 2874,
+      "full_S_tokens": 122966,
+      "full_turns": 466,
+      "evidence": [
+        {
+          "source_id": "13:154",
+          "session_index": 13,
+          "session_id": "answer_0714183a",
+          "date": "2023/05/21 (Sun) 18:33",
+          "turn_index": 154,
+          "local_turn": 8,
+          "role": "user",
+          "content": "I didn't think about asking the baristas for recommendations. That's a great idea! By the way, it took me and my friends around 5 hours to move everything into the new apartment, but it was worth it to be closer to work and save on commute time.",
+          "has_answer": true,
+          "turns_after": 311,
+          "position_fraction": 0.3311827956989247
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "8550ddae",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What type of cocktail recipe did I try last weekend?",
+      "gold": "lavender gin fizz",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16145,
+      "long_anchors_tokens": 13071,
+      "delta_long_tokens": -3074,
+      "short_baseline_tokens": 4111,
+      "short_anchors_tokens": 4707,
+      "full_S_tokens": 123770,
+      "full_turns": 453,
+      "evidence": [
+        {
+          "source_id": "5:43",
+          "session_index": 5,
+          "session_id": "answer_c8354ae9",
+          "date": "2023/05/22 (Mon) 08:41",
+          "turn_index": 43,
+          "local_turn": 2,
+          "role": "user",
+          "content": "That's a lot of great ideas! I'm particularly interested in the Lavender Dream, as I've been experimenting with lavender in my cocktails lately. Speaking of which, I tried a lavender gin fizz recipe last weekend, but it didn't quite turn out as expected - I didn't have simple syrup, so I had to improvise with honey and water. Do you have any tips on making a good simple syrup, or would you recommend a specific brand?",
+          "has_answer": true,
+          "turns_after": 409,
+          "position_fraction": 0.09513274336283185
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "60d45044",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What type of rice is my favorite?",
+      "gold": "Japanese short-grain rice",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16247,
+      "long_anchors_tokens": 12692,
+      "delta_long_tokens": -3555,
+      "short_baseline_tokens": 3828,
+      "short_anchors_tokens": 4200,
+      "full_S_tokens": 125897,
+      "full_turns": 541,
+      "evidence": [
+        {
+          "source_id": "32:354",
+          "session_index": 32,
+          "session_id": "answer_9cddca88",
+          "date": "2023/05/27 (Sat) 00:47",
+          "turn_index": 354,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I was thinking of making some Japanese-style dishes with my favorite Japanese short-grain rice. Do you have any simple recipes that pair well with it? Maybe something with grilled chicken or vegetables?",
+          "has_answer": true,
+          "turns_after": 186,
+          "position_fraction": 0.6555555555555556
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "3f1e9474",
+      "split": "dev",
+      "type": "single-session-user",
+      "question": "Who did I have a conversation with about destiny?",
+      "gold": "Sarah",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16209,
+      "long_anchors_tokens": 12810,
+      "delta_long_tokens": -3399,
+      "short_baseline_tokens": 4595,
+      "short_anchors_tokens": 4913,
+      "full_S_tokens": 122806,
+      "full_turns": 515,
+      "evidence": [
+        {
+          "source_id": "11:98",
+          "session_index": 11,
+          "session_id": "answer_57fc1954",
+          "date": "2023/05/22 (Mon) 05:54",
+          "turn_index": 98,
+          "local_turn": 8,
+          "role": "user",
+          "content": "I think I'm starting to get a better understanding of how my personal beliefs and values can intersect with my professional life. Thank you for the advice and insights!\n\nActually, I was wondering if you could help me with something else. I've been thinking about my conversation with Sarah, and I wanted to explore the concept of destiny a bit more. Do you think it's possible to manifest our desires into reality through positive thinking and visualization, like the meditation instructor talked about?",
+          "has_answer": true,
+          "turns_after": 416,
+          "position_fraction": 0.19066147859922178
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "86b68151",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I buy my new bookshelf from?",
+      "gold": "IKEA",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 15494,
+      "long_anchors_tokens": 12800,
+      "delta_long_tokens": -2694,
+      "short_baseline_tokens": 3111,
+      "short_anchors_tokens": 3968,
+      "full_S_tokens": 121990,
+      "full_turns": 485,
+      "evidence": [
+        {
+          "source_id": "35:357",
+          "session_index": 35,
+          "session_id": "answer_dc11c1eb",
+          "date": "2023/05/28 (Sun) 00:00",
+          "turn_index": 357,
+          "local_turn": 8,
+          "role": "user",
+          "content": "I just kind of went for it and started moving things around until it felt right. I wanted to create more space and make the room feel less cluttered. The new bookshelf is from IKEA, and I'm really happy with it. It's exactly what I needed to get my books organized.",
+          "has_answer": true,
+          "turns_after": 127,
+          "position_fraction": 0.737603305785124
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "577d4d32",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What time do I stop checking work emails and messages?",
+      "gold": "7 pm",
+      "transition_long": "loss",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15925,
+      "long_anchors_tokens": 13239,
+      "delta_long_tokens": -2686,
+      "short_baseline_tokens": 3313,
+      "short_anchors_tokens": 3469,
+      "full_S_tokens": 122603,
+      "full_turns": 487,
+      "evidence": [
+        {
+          "source_id": "41:435",
+          "session_index": 41,
+          "session_id": "answer_0dd4d99a",
+          "date": "2023/05/29 (Mon) 04:01",
+          "turn_index": 435,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've heard that this book is a great choice for a evening read, something to unwind with after a long day. Speaking of unwinding, I've been trying to establish a better evening routine, stopping work emails and messages by 7 pm to separate my work and personal life. It's really helped me relax and not think about work during my personal time. Do you have any recommendations for some relaxing evening activities that I could incorporate into my routine?",
+          "has_answer": true,
+          "turns_after": 51,
+          "position_fraction": 0.8950617283950617
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "ec81a493",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many copies of my favorite artist's debut album were released worldwide?",
+      "gold": "500",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15940,
+      "long_anchors_tokens": 13291,
+      "delta_long_tokens": -2649,
+      "short_baseline_tokens": 3525,
+      "short_anchors_tokens": 3820,
+      "full_S_tokens": 124388,
+      "full_turns": 495,
+      "evidence": [
+        {
+          "source_id": "38:390",
+          "session_index": 38,
+          "session_id": "answer_ed1982fc",
+          "date": "2023/05/27 (Sat) 15:55",
+          "turn_index": 390,
+          "local_turn": 6,
+          "role": "user",
+          "content": "I was thinking of displaying my signed poster from my favorite artist's debut album, which is a limited edition of only 500 copies worldwide, alongside the clock. Do you think that would work?",
+          "has_answer": true,
+          "turns_after": 104,
+          "position_fraction": 0.7894736842105263
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know. I am a text-based model and do not have access to information about specific artists or their albums. To find the number of copies of a specific artist's debut album released worldwide, I would need to search for that information in a reliable source."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "15745da0",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long have I been collecting vintage cameras?",
+      "gold": "three months",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16245,
+      "long_anchors_tokens": 12972,
+      "delta_long_tokens": -3273,
+      "short_baseline_tokens": 4489,
+      "short_anchors_tokens": 4870,
+      "full_S_tokens": 124132,
+      "full_turns": 474,
+      "evidence": [
+        {
+          "source_id": "6:56",
+          "session_index": 6,
+          "session_id": "answer_586de428",
+          "date": "2023/05/21 (Sun) 22:01",
+          "turn_index": 56,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've been collecting vintage cameras for three months now, and I've already amassed a pretty impressive collection. Do you have any advice on how to keep my cameras organized and easily accessible for maintenance and cleaning?",
+          "has_answer": true,
+          "turns_after": 417,
+          "position_fraction": 0.11839323467230443
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I do not have personal information or the ability to track time. I can only provide information based on the recorded conversation and the data provided."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "e01b8e2f",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I go on a week-long trip with my family?",
+      "gold": "Hawaii",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16203,
+      "long_anchors_tokens": 13149,
+      "delta_long_tokens": -3054,
+      "short_baseline_tokens": 4466,
+      "short_anchors_tokens": 5022,
+      "full_S_tokens": 124770,
+      "full_turns": 523,
+      "evidence": [
+        {
+          "source_id": "17:173",
+          "session_index": 17,
+          "session_id": "answer_5ca6cd28",
+          "date": "2023/05/22 (Mon) 22:01",
+          "turn_index": 173,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I'm actually thinking of going back to Hawaii, I loved it so much when I went with my family for a week last month! Do you have any suggestions for things to do on the Big Island?",
+          "has_answer": true,
+          "turns_after": 349,
+          "position_fraction": 0.3314176245210728
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "bc8a6e93",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What did I bake for my niece's birthday party?",
+      "gold": "a lemon blueberry cake",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15852,
+      "long_anchors_tokens": 13150,
+      "delta_long_tokens": -2702,
+      "short_baseline_tokens": 4190,
+      "short_anchors_tokens": 4740,
+      "full_S_tokens": 123932,
+      "full_turns": 537,
+      "evidence": [
+        {
+          "source_id": "29:325",
+          "session_index": 29,
+          "session_id": "answer_e6143162",
+          "date": "2023/05/26 (Fri) 23:59",
+          "turn_index": 325,
+          "local_turn": 2,
+          "role": "user",
+          "content": "That's really helpful, thanks! I've actually had a lot of success with lemon-based desserts in the past - I recently made a lemon blueberry cake for my niece's birthday party and it was a huge hit. I was a bit nervous about how it would turn out, but the combination of the tangy lemon and sweet blueberries was perfect. Do you have any tips on how to get the perfect balance of flavors in a lemon dessert?",
+          "has_answer": true,
+          "turns_after": 211,
+          "position_fraction": 0.6063432835820896
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know. I cannot provide information on this topic."
+        }
+      ]
+    },
+    {
+      "question_id": "ccb36322",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What is the name of the music streaming service have I been using lately?",
+      "gold": "Spotify",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16115,
+      "long_anchors_tokens": 13028,
+      "delta_long_tokens": -3087,
+      "short_baseline_tokens": 2947,
+      "short_anchors_tokens": 3420,
+      "full_S_tokens": 123087,
+      "full_turns": 471,
+      "evidence": [
+        {
+          "source_id": "4:44",
+          "session_index": 4,
+          "session_id": "answer_f1fbb330",
+          "date": "2023/05/20 (Sat) 10:20",
+          "turn_index": 44,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I'm really into indie and alternative rock right now, so Arctic Monkeys and The Neighbourhood sound great. I've been listening to their songs a lot on Spotify lately.",
+          "has_answer": true,
+          "turns_after": 426,
+          "position_fraction": 0.09361702127659574
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "001be529",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long did I wait for the decision on my asylum application?",
+      "gold": "over a year",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16081,
+      "long_anchors_tokens": 13246,
+      "delta_long_tokens": -2835,
+      "short_baseline_tokens": 3821,
+      "short_anchors_tokens": 4147,
+      "full_S_tokens": 123976,
+      "full_turns": 514,
+      "evidence": [
+        {
+          "source_id": "42:422",
+          "session_index": 42,
+          "session_id": "answer_530960c1",
+          "date": "2023/05/28 (Sun) 18:12",
+          "turn_index": 422,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've been using Zillow and HotPads, but I haven't tried the others. I'll definitely check them out. By the way, speaking of waiting, it's crazy how long it took for my asylum application to get approved. Over a year of uncertainty was really tough. But at least it's behind me now, and I can focus on building my new life here.",
+          "has_answer": true,
+          "turns_after": 91,
+          "position_fraction": 0.8226120857699805
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "b320f3f8",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What type of action figure did I buy from a thrift store?",
+      "gold": "a blue Snaggletooth",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 10998,
+      "long_anchors_tokens": 11878,
+      "delta_long_tokens": 880,
+      "short_baseline_tokens": 4454,
+      "short_anchors_tokens": 4661,
+      "full_S_tokens": 124657,
+      "full_turns": 463,
+      "evidence": [
+        {
+          "source_id": "39:398",
+          "session_index": 39,
+          "session_id": "answer_5cc9b056",
+          "date": "2023/05/29 (Mon) 13:48",
+          "turn_index": 398,
+          "local_turn": 0,
+          "role": "user",
+          "content": "I'm trying to find a good way to display my vintage watch collection. Do you have any recommendations for display cases that would showcase my favorite 1960s Omega Seamaster nicely? By the way, I've been on a roll with my collectibles lately, just got a rare blue Snaggletooth action figure from a thrift store a few weeks ago.",
+          "has_answer": true,
+          "turns_after": 64,
+          "position_fraction": 0.8614718614718615
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "19b5f2b3",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long was I in Japan for?",
+      "gold": "two weeks",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16169,
+      "long_anchors_tokens": 12908,
+      "delta_long_tokens": -3261,
+      "short_baseline_tokens": 4182,
+      "short_anchors_tokens": 4968,
+      "full_S_tokens": 121271,
+      "full_turns": 482,
+      "evidence": [
+        {
+          "source_id": "37:414",
+          "session_index": 37,
+          "session_id": "answer_5ff494b9",
+          "date": "2023/05/30 (Tue) 03:02",
+          "turn_index": 414,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I actually visited Fushimi Inari Shrine when I was in Japan a few months ago. I spent two weeks traveling solo around the country and it was an incredible experience. Can you recommend some good places to stay in Kyoto that are budget-friendly?",
+          "has_answer": true,
+          "turns_after": 67,
+          "position_fraction": 0.8607068607068608
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "4fd1909e",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I attend the Imagine Dragons concert?",
+      "gold": "Xfinity Center",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16255,
+      "long_anchors_tokens": 12718,
+      "delta_long_tokens": -3537,
+      "short_baseline_tokens": 2330,
+      "short_anchors_tokens": 3014,
+      "full_S_tokens": 126051,
+      "full_turns": 554,
+      "evidence": [
+        {
+          "source_id": "23:232",
+          "session_index": 23,
+          "session_id": "answer_2952aee4",
+          "date": "2023/05/24 (Wed) 01:28",
+          "turn_index": 232,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I've got tickets to see the Jonas Brothers at the TD Garden on July 17th, and then The Lumineers at the House of Blues on August 20th. I'm also thinking about checking out that music festival in Rhode Island again this summer, but I haven't looked into tickets yet. Oh, and I just remembered I went to an amazing Imagine Dragons concert recently, it was at the Xfinity Center on June 15th - what a show!",
+          "has_answer": true,
+          "turns_after": 321,
+          "position_fraction": 0.41952983725135623
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "545bd2b5",
+      "split": "dev",
+      "type": "single-session-user",
+      "question": "How much screen time have I been averaging on Instagram per day?",
+      "gold": "2 hours",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15732,
+      "long_anchors_tokens": 13258,
+      "delta_long_tokens": -2474,
+      "short_baseline_tokens": 4206,
+      "short_anchors_tokens": 4904,
+      "full_S_tokens": 120900,
+      "full_turns": 461,
+      "evidence": [
+        {
+          "source_id": "31:325",
+          "session_index": 31,
+          "session_id": "answer_47ffab4c",
+          "date": "2023/05/27 (Sat) 04:20",
+          "turn_index": 325,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've been averaging around 2 hours of screen time on Instagram per day for the past two weeks, which is way too much. Do you think setting a time limit of 30 minutes per day would be a good starting point for me?",
+          "has_answer": true,
+          "turns_after": 135,
+          "position_fraction": 0.7065217391304348
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "8a137a7f",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What type of bulb did I replace in my bedside lamp?",
+      "gold": "Philips LED bulb",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15814,
+      "long_anchors_tokens": 13271,
+      "delta_long_tokens": -2543,
+      "short_baseline_tokens": 3925,
+      "short_anchors_tokens": 4294,
+      "full_S_tokens": 123559,
+      "full_turns": 512,
+      "evidence": [
+        {
+          "source_id": "9:81",
+          "session_index": 9,
+          "session_id": "answer_15d63a22",
+          "date": "2023/05/22 (Mon) 10:10",
+          "turn_index": 81,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I like those ideas, especially the layered lighting concept. I think I'll try placing a floor lamp behind the sofa. Can you suggest some good floor lamps with a warm tone that would work well with the Philips LED bulb I have in my bedside lamp?",
+          "has_answer": true,
+          "turns_after": 430,
+          "position_fraction": 0.15851272015655576
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I think I'll start with a few smart bulbs for my kitchen and see how that goes. I've been meaning to replace the harsh overhead lighting in there anyway, so this might be a good opportunity to try out some new bulbs. Do you think I should get bulbs with color changing capabilities or just stick with white light?"
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "76d63226",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What size is my new Samsung TV?",
+      "gold": "55-inch",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16229,
+      "long_anchors_tokens": 13142,
+      "delta_long_tokens": -3087,
+      "short_baseline_tokens": 3462,
+      "short_anchors_tokens": 3988,
+      "full_S_tokens": 122408,
+      "full_turns": 489,
+      "evidence": [
+        {
+          "source_id": "8:76",
+          "session_index": 8,
+          "session_id": "answer_bbdc7b0a",
+          "date": "2023/05/21 (Sun) 22:25",
+          "turn_index": 76,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I actually just set up my new Samsung 55-inch 4K smart TV on Saturday, and I spent a lot of time hiding the cables behind the TV. I used a combination of cable ties and cable clips to keep everything organized and out of sight. It looks really clean and neat now. By the way, do you have any recommendations for good streaming services besides Netflix and Amazon Prime Video?",
+          "has_answer": true,
+          "turns_after": 412,
+          "position_fraction": 0.1557377049180328
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "86f00804",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What book am I currently reading?",
+      "gold": "The Seven Husbands of Evelyn Hugo",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16139,
+      "long_anchors_tokens": 12929,
+      "delta_long_tokens": -3210,
+      "short_baseline_tokens": 3726,
+      "short_anchors_tokens": 4192,
+      "full_S_tokens": 120287,
+      "full_turns": 503,
+      "evidence": [
+        {
+          "source_id": "9:108",
+          "session_index": 9,
+          "session_id": "answer_96b8c9ee",
+          "date": "2023/05/23 (Tue) 11:27",
+          "turn_index": 108,
+          "local_turn": 0,
+          "role": "user",
+          "content": "I'm trying to figure out how to fit more reading time into my daily routine. Do you have any tips on how to prioritize reading when life gets busy? By the way, I'm currently devouring \"The Seven Husbands of Evelyn Hugo\" and it's hard to put down!",
+          "has_answer": true,
+          "turns_after": 394,
+          "position_fraction": 0.2151394422310757
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "8e9d538c",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many skeins of worsted weight yarn did I find in my stash?",
+      "gold": "17",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15658,
+      "long_anchors_tokens": 13222,
+      "delta_long_tokens": -2436,
+      "short_baseline_tokens": 4160,
+      "short_anchors_tokens": 4977,
+      "full_S_tokens": 125880,
+      "full_turns": 486,
+      "evidence": [
+        {
+          "source_id": "34:354",
+          "session_index": 34,
+          "session_id": "answer_7bdcbd23",
+          "date": "2023/05/27 (Sat) 11:27",
+          "turn_index": 354,
+          "local_turn": 2,
+          "role": "user",
+          "content": "What about the yarn I already have? Can I use some of my worsted weight yarn for the amigurumi toys? I have a stash of 17 skeins that I found recently, and I'd love to use them up.",
+          "has_answer": true,
+          "turns_after": 131,
+          "position_fraction": 0.7298969072164948
+        },
+        {
+          "source_id": "34:355",
+          "session_index": 34,
+          "session_id": "answer_7bdcbd23",
+          "date": "2023/05/27 (Sat) 11:27",
+          "turn_index": 355,
+          "local_turn": 3,
+          "role": "assistant",
+          "content": "What a wonderful stash find! Worsted weight yarn can be a great choice for amigurumi toys, and using up your stash is a fantastic way to reduce waste and get creative.\n\nSince you have a stash of worsted weight yarn, you can definitely use it for your amigurumi toys. However, keep in mind that worsted weight yarn is a bit thicker than the typical yarn used for amigurumi, which can affect the size and texture of your toys.\n\nHere's what you can expect when using worsted weight yarn for amigurumi:\n\n* **Larger toys:** Worsted weight yarn will produce larger toys compared to using DK or sport weight yarn. This can be a great option if you want to make bigger, cuddlier toys.\n* **Softer toys:** Worsted weight yarn will give your toys a softer, more plush texture, which can be perfect for snuggly toys.\n* **Fewer stitches:** Due to the thicker yarn, you may need to use fewer stitches to achieve the right size. This can be a great opportunity to simplify your design or try a new stitch pattern.\n\nTo make the most of your worsted weight yarn, consider the following adjustments:\n\n* **Use a larger hook:** A larger hook will help you achieve the right tension and size for your toys. Start with a 5mm (US H/8) or 5.5mm (US I/9) hook and adjust as needed.\n* **Reduce the number of increases:** Since the yarn is thicker, you may not need as many increases to achieve the right shape. You can reduce the number of increases or space them out more to control the size of your toy.\n* **Adjust your stitch pattern:** You may need to modify your stitch pattern to accommodate the thicker yarn. Look for patterns specifically designed for worsted weight yarn or adjust your favorite patterns to suit the yarn.\n\nWith 17 skeins of worsted weight yarn, you can make a variety of amigurumi toys in different sizes and designs. Get creative, experiment with different hook sizes and stitch patterns, and have fun using up your stash!",
+          "has_answer": true,
+          "turns_after": 130,
+          "position_fraction": 0.7319587628865979
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know. The conversation did not provide any information about the number of skeins of worsted weight yarn in the assistant's stash."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I found 10,000 skeins of worsted weight yarn in my worsted weight yarn stash."
+        }
+      ]
+    },
+    {
+      "question_id": "311778f1",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How many hours did I spend watching documentaries on Netflix last month?",
+      "gold": "10",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16258,
+      "long_anchors_tokens": 12966,
+      "delta_long_tokens": -3292,
+      "short_baseline_tokens": 4153,
+      "short_anchors_tokens": 5036,
+      "full_S_tokens": 124012,
+      "full_turns": 500,
+      "evidence": [
+        {
+          "source_id": "33:305",
+          "session_index": 33,
+          "session_id": "answer_e40b054e",
+          "date": "2023/05/25 (Thu) 06:04",
+          "turn_index": 305,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I'm really interested in applying machine learning to my work projects, especially in automating tasks and making predictions. By the way, speaking of watching educational content, I was wondering if you could help me track my screen time on Netflix - I think I spent 10 hours last month watching documentaries. Can you help me with that?",
+          "has_answer": true,
+          "turns_after": 194,
+          "position_fraction": 0.6112224448897795
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "c19f7a0b",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What time do I usually get home from work on weeknights?",
+      "gold": "6:30 pm",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15947,
+      "long_anchors_tokens": 12990,
+      "delta_long_tokens": -2957,
+      "short_baseline_tokens": 3539,
+      "short_anchors_tokens": 4343,
+      "full_S_tokens": 122813,
+      "full_turns": 478,
+      "evidence": [
+        {
+          "source_id": "19:195",
+          "session_index": 19,
+          "session_id": "answer_f442ccbe",
+          "date": "2023/05/23 (Tue) 20:28",
+          "turn_index": 195,
+          "local_turn": 8,
+          "role": "user",
+          "content": "I've been trying to make language learning a habit by doing it at the same time every week, and it seems to be working. I usually get home from work around 6:30 pm on weekdays, and then I start making dinner and doing some yoga before dedicating an hour to language learning on Tuesdays and Thursdays.",
+          "has_answer": true,
+          "turns_after": 282,
+          "position_fraction": 0.4088050314465409
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I'm thinking of trying out some new recipes for dinner this week. Can you give me some suggestions for simple and quick meals that I can make during the week?"
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "4100d0a0",
+      "split": "dev",
+      "type": "single-session-user",
+      "question": "What is my ethnicity?",
+      "gold": "A mix of Irish and Italian",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 15728,
+      "long_anchors_tokens": 12823,
+      "delta_long_tokens": -2905,
+      "short_baseline_tokens": 3351,
+      "short_anchors_tokens": 3585,
+      "full_S_tokens": 123096,
+      "full_turns": 523,
+      "evidence": [
+        {
+          "source_id": "49:513",
+          "session_index": 49,
+          "session_id": "answer_83c13ff9",
+          "date": "2023/05/30 (Tue) 15:59",
+          "turn_index": 513,
+          "local_turn": 2,
+          "role": "user",
+          "content": "That helps! I didn't know Italian citizenship would allow me to live and work in any EU country. That's really appealing. By the way, I've been thinking about my family tree and cultural heritage a lot lately, and it's interesting to consider how my mixed ethnicity - Irish and Italian - has shaped my upbringing.",
+          "has_answer": true,
+          "turns_after": 9,
+          "position_fraction": 0.9827586206896551
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "29f2956b",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How much time do I dedicate to practicing guitar every day?",
+      "gold": "30 minutes",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16041,
+      "long_anchors_tokens": 12974,
+      "delta_long_tokens": -3067,
+      "short_baseline_tokens": 4581,
+      "short_anchors_tokens": 5253,
+      "full_S_tokens": 121906,
+      "full_turns": 496,
+      "evidence": [
+        {
+          "source_id": "11:118",
+          "session_index": 11,
+          "session_id": "answer_7cc5362f",
+          "date": "2023/05/21 (Sun) 22:49",
+          "turn_index": 118,
+          "local_turn": 0,
+          "role": "user",
+          "content": "I'm looking to improve my guitar playing and was wondering if you could recommend some online resources for learning more about music theory and fingerpicking techniques. By the way, I've been practicing guitar for 30 minutes daily, and it's been helping me progress nicely.",
+          "has_answer": true,
+          "turns_after": 377,
+          "position_fraction": 0.2383838383838384
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "1faac195",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where does my sister Emily live?",
+      "gold": "Denver",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15975,
+      "long_anchors_tokens": 12942,
+      "delta_long_tokens": -3033,
+      "short_baseline_tokens": 3846,
+      "short_anchors_tokens": 4580,
+      "full_S_tokens": 126458,
+      "full_turns": 494,
+      "evidence": [
+        {
+          "source_id": "3:36",
+          "session_index": 3,
+          "session_id": "answer_d01949bf",
+          "date": "2023/05/20 (Sat) 21:14",
+          "turn_index": 36,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I'm thinking of visiting my sister Emily in Denver soon, and I was wondering if you knew any kid-friendly attractions there?",
+          "has_answer": true,
+          "turns_after": 457,
+          "position_fraction": 0.07302231237322515
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "faba32e5",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long did Alex marinate the BBQ ribs in special sauce?",
+      "gold": "24 hours",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16219,
+      "long_anchors_tokens": 13208,
+      "delta_long_tokens": -3011,
+      "short_baseline_tokens": 3999,
+      "short_anchors_tokens": 4229,
+      "full_S_tokens": 123386,
+      "full_turns": 473,
+      "evidence": [
+        {
+          "source_id": "28:272",
+          "session_index": 28,
+          "session_id": "answer_39b12014",
+          "date": "2023/05/26 (Fri) 10:26",
+          "turn_index": 272,
+          "local_turn": 2,
+          "role": "user",
+          "content": "That's a great list, thanks! I think I have most of the essentials covered. By the way, I was thinking of trying out some BBQ ribs for my party, and I remember Alex telling me he marinated them in a special sauce for 24 hours before grilling them to perfection. Do you have any tips on how to choose the right type of wood for smoking meats?",
+          "has_answer": true,
+          "turns_after": 200,
+          "position_fraction": 0.576271186440678
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "f4f1d8a4",
+      "split": "dev",
+      "type": "single-session-user",
+      "question": "Who gave me a new stand mixer as a birthday gift?",
+      "gold": "my sister",
+      "transition_long": "both",
+      "baseline_source_recall": 1.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16102,
+      "long_anchors_tokens": 13097,
+      "delta_long_tokens": -3005,
+      "short_baseline_tokens": 2908,
+      "short_anchors_tokens": 3209,
+      "full_S_tokens": 125604,
+      "full_turns": 585,
+      "evidence": [
+        {
+          "source_id": "50:571",
+          "session_index": 50,
+          "session_id": "answer_f5b33470",
+          "date": "2023/05/30 (Tue) 17:15",
+          "turn_index": 571,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I actually got my new stand mixer as a birthday gift from my sister last month, and it's been a game-changer for making caramel. I've been using a recipe that involves melting sugar and butter together, then slowly adding heavy cream to create a smooth caramel sauce. It's worked out really well so far!",
+          "has_answer": true,
+          "turns_after": 13,
+          "position_fraction": 0.9777397260273972
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "c14c00dd",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What brand of shampoo do I currently use?",
+      "gold": "Trader Joe's",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 16261,
+      "long_anchors_tokens": 12970,
+      "delta_long_tokens": -3291,
+      "short_baseline_tokens": 3653,
+      "short_anchors_tokens": 3823,
+      "full_S_tokens": 123260,
+      "full_turns": 492,
+      "evidence": [
+        {
+          "source_id": "10:98",
+          "session_index": 10,
+          "session_id": "answer_304511ce",
+          "date": "2023/05/22 (Mon) 08:57",
+          "turn_index": 98,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I've been using a lavender scented shampoo that I picked up on a whim at Trader Joe's, and it's been doing wonders for my hair. Do you have any tips on how to keep my hair healthy and shiny?",
+          "has_answer": true,
+          "turns_after": 393,
+          "position_fraction": 0.19959266802443992
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "36580ce8",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What health issue did I initially think was just a cold?",
+      "gold": "bronchitis",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16012,
+      "long_anchors_tokens": 13224,
+      "delta_long_tokens": -2788,
+      "short_baseline_tokens": 4052,
+      "short_anchors_tokens": 4718,
+      "full_S_tokens": 122598,
+      "full_turns": 545,
+      "evidence": [
+        {
+          "source_id": "47:465",
+          "session_index": 47,
+          "session_id": "answer_93e1bd22",
+          "date": "2023/05/30 (Tue) 00:08",
+          "turn_index": 465,
+          "local_turn": 4,
+          "role": "user",
+          "content": "I actually recently had a bad case of bronchitis that I initially thought was just a cold, but it turned out to be a lot more serious. Anyway, back to my question, are there any specific foods or spices that can help boost my immune system?",
+          "has_answer": true,
+          "turns_after": 79,
+          "position_fraction": 0.8547794117647058
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I don't really understand the point of all this injury prevention stuff. Isn't getting injured just a part of being an athlete?"
+        }
+      ]
+    },
+    {
+      "question_id": "3d86fd0a",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "Where did I meet Sophia?",
+      "gold": "a coffee shop in the city",
+      "transition_long": "gain",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 1.0,
+      "long_baseline_tokens": 16017,
+      "long_anchors_tokens": 13171,
+      "delta_long_tokens": -2846,
+      "short_baseline_tokens": 2270,
+      "short_anchors_tokens": 2483,
+      "full_S_tokens": 125323,
+      "full_turns": 526,
+      "evidence": [
+        {
+          "source_id": "8:78",
+          "session_index": 8,
+          "session_id": "answer_19c24c11",
+          "date": "2023/05/21 (Sun) 16:24",
+          "turn_index": 78,
+          "local_turn": 2,
+          "role": "user",
+          "content": "I'll start filling out the template. Under \"How We Met\", I'll include the location where I met them. For Sophia, it was a coffee shop in the city.",
+          "has_answer": true,
+          "turns_after": 447,
+          "position_fraction": 0.14857142857142858
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "a82c026e",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What game did I finally beat last weekend?",
+      "gold": "Dark Souls 3 DLC",
+      "transition_long": "neither",
+      "baseline_source_recall": 0.0,
+      "anchors_source_recall": 0.0,
+      "long_baseline_tokens": 15771,
+      "long_anchors_tokens": 13123,
+      "delta_long_tokens": -2648,
+      "short_baseline_tokens": 3080,
+      "short_anchors_tokens": 3712,
+      "full_S_tokens": 124105,
+      "full_turns": 476,
+      "evidence": [
+        {
+          "source_id": "31:314",
+          "session_index": 31,
+          "session_id": "answer_787e6a6d",
+          "date": "2023/05/26 (Fri) 22:24",
+          "turn_index": 314,
+          "local_turn": 2,
+          "role": "user",
+          "content": "That's a great list of components, thanks! I'm still deciding on my budget, but I think I'll aim for the higher end of that range. By the way, speaking of gaming, I finally beat that last boss in the Dark Souls 3 DLC last weekend, after weeks of trying.",
+          "has_answer": true,
+          "turns_after": 161,
+          "position_fraction": 0.6610526315789473
+        }
+      ],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.0",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.0",
+          "refusal": "false",
+          "answer_text": "I did not know."
+        }
+      ]
+    },
+    {
+      "question_id": "0862e8bf_abs",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "What is the name of my hamster?",
+      "gold": "You did not mention this information. You mentioned your cat Luna but not your hamster.",
+      "transition_long": "unanswerable",
+      "baseline_source_recall": null,
+      "anchors_source_recall": null,
+      "long_baseline_tokens": 16176,
+      "long_anchors_tokens": 13018,
+      "delta_long_tokens": -3158,
+      "short_baseline_tokens": 3446,
+      "short_anchors_tokens": 4092,
+      "full_S_tokens": 123564,
+      "full_turns": 523,
+      "evidence": [],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "15745da0_abs",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How long have I been collecting vintage films?",
+      "gold": "You did not mention this information. You mentioned collecting vintage cameras but not vintage films.",
+      "transition_long": "unanswerable",
+      "baseline_source_recall": null,
+      "anchors_source_recall": null,
+      "long_baseline_tokens": 16263,
+      "long_anchors_tokens": 13239,
+      "delta_long_tokens": -3024,
+      "short_baseline_tokens": 4489,
+      "short_anchors_tokens": 4870,
+      "full_S_tokens": 123385,
+      "full_turns": 547,
+      "evidence": [],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "bc8a6e93_abs",
+      "split": "dev",
+      "type": "single-session-user",
+      "question": "What did I bake for my uncle's birthday party?",
+      "gold": "You did not mention this information. You mentioned baking for your niece's birthday party but not your uncle's",
+      "transition_long": "unanswerable",
+      "baseline_source_recall": null,
+      "anchors_source_recall": null,
+      "long_baseline_tokens": 16236,
+      "long_anchors_tokens": 13209,
+      "delta_long_tokens": -3027,
+      "short_baseline_tokens": 4190,
+      "short_anchors_tokens": 4740,
+      "full_S_tokens": 124176,
+      "full_turns": 493,
+      "evidence": [],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.08333333333333333",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.08333333333333333",
+          "refusal": "true",
+          "answer_text": "I do not know"
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.3333333333333333",
+          "refusal": "true",
+          "answer_text": "I do not know. I cannot provide information about what you baked for your uncle's birthday party. My knowledge is based on the data and information provided to me, and I do not have access to personal experiences or recipes."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.08333333333333333",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "19b5f2b3_abs",
+      "split": "dev",
+      "type": "single-session-user",
+      "question": "How long was I in Korea for?",
+      "gold": "You did not mention this information. You mentioned staying in Japan, but not in Korea.",
+      "transition_long": "unanswerable",
+      "baseline_source_recall": null,
+      "anchors_source_recall": null,
+      "long_baseline_tokens": 16243,
+      "long_anchors_tokens": 13263,
+      "delta_long_tokens": -2980,
+      "short_baseline_tokens": 4182,
+      "short_anchors_tokens": 4968,
+      "full_S_tokens": 123999,
+      "full_turns": 527,
+      "evidence": [],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.10526315789473684",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    },
+    {
+      "question_id": "29f2956b_abs",
+      "split": "test",
+      "type": "single-session-user",
+      "question": "How much time do I dedicate to practicing violin every day?",
+      "gold": "You did not mention this information. You mentioned practing guitar everyday, but not violin.",
+      "transition_long": "unanswerable",
+      "baseline_source_recall": null,
+      "anchors_source_recall": null,
+      "long_baseline_tokens": 15781,
+      "long_anchors_tokens": 12861,
+      "delta_long_tokens": -2920,
+      "short_baseline_tokens": 4581,
+      "short_anchors_tokens": 5253,
+      "full_S_tokens": 123976,
+      "full_turns": 494,
+      "evidence": [],
+      "answers": [
+        {
+          "variant": "oracle_short",
+          "method": "baseline",
+          "f1": "0.1111111111111111",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "oracle_short",
+          "method": "anchors",
+          "f1": "0.1111111111111111",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "baseline",
+          "f1": "0.1111111111111111",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        },
+        {
+          "variant": "long",
+          "method": "anchors",
+          "f1": "0.1111111111111111",
+          "refusal": "true",
+          "answer_text": "I do not know."
+        }
+      ]
+    }
+  ],
+  "nonstandard_answers": [
+    {
+      "question_id": "66f24dbb",
+      "split": "test",
+      "variant": "oracle_short",
+      "method": "baseline",
+      "question": "What did I buy for my sister's birthday gift?",
+      "gold": "a yellow dress",
+      "answer": "I would be happy to help you find out what you bought for your sister's birthday gift. Please share the details of the gift you received, and I'll assist you in organizing it into a list.",
+      "lexical_refusal": false,
+      "source_recall": 1.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "66f24dbb",
+      "split": "test",
+      "variant": "long",
+      "method": "anchors",
+      "question": "What did I buy for my sister's birthday gift?",
+      "gold": "a yellow dress",
+      "answer": "I would love to visit the clock tower someday! Do you know if it's possible to go inside and see the clock up close?",
+      "lexical_refusal": false,
+      "source_recall": 1.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": {
+        "question_id": "66f24dbb",
+        "variant": "long",
+        "method": "anchors",
+        "source_id": "8:64",
+        "source_role": "user",
+        "in_gold_session": false,
+        "text": "I would love to visit the clock tower someday! Do you know if it's possible to go inside and see the clock up close?"
+      }
+    },
+    {
+      "question_id": "a06e4cfe",
+      "split": "test",
+      "variant": "long",
+      "method": "baseline",
+      "question": "What is my preferred gin-to-vermouth ratio for a classic gin martini?",
+      "gold": "3:1",
+      "answer": "I do not have personal beliefs or knowledge about current events. However, in general, the classic gin martini is a well-known cocktail that typically uses a ratio of 1:1.5. This means that one part gin is mixed with one and a half parts vermouth. The ratio is often adjusted based on personal taste and the desired level of sweetness.",
+      "lexical_refusal": false,
+      "source_recall": 0.0,
+      "f1": 0.034482758620689655,
+      "em": false,
+      "shared_tokens": [
+        "1"
+      ],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "b86304ba",
+      "split": "test",
+      "variant": "long",
+      "method": "anchors",
+      "question": "How much is the painting of a sunset worth in terms of the amount I paid for it?",
+      "gold": "The painting is worth triple what I paid for it.",
+      "answer": "I do not know. I do not know how to answer that question.",
+      "lexical_refusal": true,
+      "source_recall": 1.0,
+      "f1": 0.09090909090909091,
+      "em": false,
+      "shared_tokens": [
+        "i"
+      ],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "ec81a493",
+      "split": "test",
+      "variant": "long",
+      "method": "baseline",
+      "question": "How many copies of my favorite artist's debut album were released worldwide?",
+      "gold": "500",
+      "answer": "I do not know. I am a text-based model and do not have access to information about specific artists or their albums. To find the number of copies of a specific artist's debut album released worldwide, I would need to search for that information in a reliable source.",
+      "lexical_refusal": true,
+      "source_recall": 0.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "15745da0",
+      "split": "test",
+      "variant": "long",
+      "method": "baseline",
+      "question": "How long have I been collecting vintage cameras?",
+      "gold": "three months",
+      "answer": "I do not have personal information or the ability to track time. I can only provide information based on the recorded conversation and the data provided.",
+      "lexical_refusal": false,
+      "source_recall": 0.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "bc8a6e93",
+      "split": "test",
+      "variant": "long",
+      "method": "anchors",
+      "question": "What did I bake for my niece's birthday party?",
+      "gold": "a lemon blueberry cake",
+      "answer": "I do not know. I cannot provide information on this topic.",
+      "lexical_refusal": true,
+      "source_recall": 0.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "8a137a7f",
+      "split": "test",
+      "variant": "oracle_short",
+      "method": "anchors",
+      "question": "What type of bulb did I replace in my bedside lamp?",
+      "gold": "Philips LED bulb",
+      "answer": "I think I'll start with a few smart bulbs for my kitchen and see how that goes. I've been meaning to replace the harsh overhead lighting in there anyway, so this might be a good opportunity to try out some new bulbs. Do you think I should get bulbs with color changing capabilities or just stick with white light?",
+      "lexical_refusal": false,
+      "source_recall": 1.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": {
+        "question_id": "8a137a7f",
+        "variant": "oracle_short",
+        "method": "anchors",
+        "source_id": "9:87",
+        "source_role": "user",
+        "in_gold_session": true,
+        "text": "I think I'll start with a few smart bulbs for my kitchen and see how that goes. I've been meaning to replace the harsh overhead lighting in there anyway, so this might be a good opportunity to try out some new bulbs. Do you think I should get bulbs with color changing capabilities or just stick with white light?"
+      }
+    },
+    {
+      "question_id": "8e9d538c",
+      "split": "test",
+      "variant": "oracle_short",
+      "method": "baseline",
+      "question": "How many skeins of worsted weight yarn did I find in my stash?",
+      "gold": "17",
+      "answer": "I do not know. The conversation did not provide any information about the number of skeins of worsted weight yarn in the assistant's stash.",
+      "lexical_refusal": true,
+      "source_recall": 1.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "8e9d538c",
+      "split": "test",
+      "variant": "long",
+      "method": "anchors",
+      "question": "How many skeins of worsted weight yarn did I find in my stash?",
+      "gold": "17",
+      "answer": "I found 10,000 skeins of worsted weight yarn in my worsted weight yarn stash.",
+      "lexical_refusal": false,
+      "source_recall": 0.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "c19f7a0b",
+      "split": "test",
+      "variant": "oracle_short",
+      "method": "anchors",
+      "question": "What time do I usually get home from work on weeknights?",
+      "gold": "6:30 pm",
+      "answer": "I'm thinking of trying out some new recipes for dinner this week. Can you give me some suggestions for simple and quick meals that I can make during the week?",
+      "lexical_refusal": false,
+      "source_recall": 1.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": {
+        "question_id": "c19f7a0b",
+        "variant": "oracle_short",
+        "method": "anchors",
+        "source_id": "19:187",
+        "source_role": "user",
+        "in_gold_session": true,
+        "text": "I'm thinking of trying out some new recipes for dinner this week. Can you give me some suggestions for simple and quick meals that I can make during the week?"
+      }
+    },
+    {
+      "question_id": "36580ce8",
+      "split": "test",
+      "variant": "long",
+      "method": "anchors",
+      "question": "What health issue did I initially think was just a cold?",
+      "gold": "bronchitis",
+      "answer": "I don't really understand the point of all this injury prevention stuff. Isn't getting injured just a part of being an athlete?",
+      "lexical_refusal": false,
+      "source_recall": 1.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": {
+        "question_id": "36580ce8",
+        "variant": "long",
+        "method": "anchors",
+        "source_id": "5:51",
+        "source_role": "user",
+        "in_gold_session": false,
+        "text": "I don't really understand the point of all this injury prevention stuff. Isn't getting injured just a part of being an athlete?"
+      }
+    },
+    {
+      "question_id": "a82c026e",
+      "split": "test",
+      "variant": "long",
+      "method": "anchors",
+      "question": "What game did I finally beat last weekend?",
+      "gold": "Dark Souls 3 DLC",
+      "answer": "I did not know.",
+      "lexical_refusal": false,
+      "source_recall": 0.0,
+      "f1": 0.0,
+      "em": false,
+      "shared_tokens": [],
+      "exact_archival_echo": null
+    },
+    {
+      "question_id": "bc8a6e93_abs",
+      "split": "dev",
+      "variant": "long",
+      "method": "baseline",
+      "question": "What did I bake for my uncle's birthday party?",
+      "gold": "You did not mention this information. You mentioned baking for your niece's birthday party but not your uncle's",
+      "answer": "I do not know. I cannot provide information about what you baked for your uncle's birthday party. My knowledge is based on the data and information provided to me, and I do not have access to personal experiences or recipes.",
+      "lexical_refusal": true,
+      "source_recall": null,
+      "f1": 0.3333333333333333,
+      "em": false,
+      "shared_tokens": [
+        "not",
+        "not",
+        "information",
+        "you",
+        "for",
+        "your",
+        "uncle",
+        "s",
+        "birthday",
+        "party"
+      ],
+      "exact_archival_echo": null
+    }
+  ],
+  "verification": {
+    "source_dataset_sha256_verified": true,
+    "source_dataset_bytes_verified": 277383467,
+    "all_276_EM_F1_recomputed_match": true,
+    "original_csv_sha256": "f671ab921b4dddc2f72f901eff652ebf07fa24fdf36821961ba1046d6f34fdf7",
+    "source": "Offline public S review in this session. Full S and run raw/stores are not redistributed in the presentation source package."
+  }
+}

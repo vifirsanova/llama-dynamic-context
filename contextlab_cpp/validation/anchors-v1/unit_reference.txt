@@ -1,0 +1,194 @@
+MODEL/GPU INFERENCE NOT EXECUTED: mathematical, string, provenance, statistics and synthetic-fixture units only.
+
+$ contextlab_tests
+PASS SHA256 empty
+PASS SHA256 abc
+PASS SHA256 streaming million
+PASS file hash
+PASS atomic JSON
+PASS repair truncated JSONL
+PASS repair exact durable bytes
+PASS append repaired JSONL
+PASS interior corruption is not ignored
+PASS single writer lock
+PASS lock released by RAII
+PASS ASCII and Cyrillic case fold
+PASS partial generated UTF-8 sanitized
+PASS trim
+PASS HTML escaping
+PASS CSV escaping
+PASS stable sigmoid
+PASS stable softplus
+PASS bootstrap constant
+PASS empty metrics null
+PASS metric mean
+PASS counter RNG reproducible
+PASS seed mixing
+PASS Adam descent
+PASS Adam deterministic resume
+PASS real GateNet forward
+PASS GateNet backward shape
+PASS GateNet analytic gradient vs finite differences (all parameters)
+PASS GateNet serialization
+PASS GateNet input shape check
+PASS invalid GateNet dimensions
+PASS BT preference head learns
+PASS tiny validation cannot validate judge
+PASS explicit reward diagnostic guard
+PASS reward checkpoint round trip
+PASS embedding L2 normalization
+PASS checkpoint current
+PASS checkpoint fallback previous
+PASS fingerprint mismatch refused
+PASS assistant guesses never become anchors
+PASS dog/cat relationships separate
+PASS source byte spans exact
+PASS latest correction replaces only same relation
+PASS superseded source retained
+PASS anchor store persistence
+PASS explicit logical retraction
+PASS hypotheticals negations and questions not facts
+PASS programming preference update
+PASS Russian explicit pet relations
+PASS Russian source value preserved
+PASS bounded anchor store
+PASS same source idempotent
+PASS unsafe mode path rejected
+PASS source fingerprint independent of filesystem entry order
+PASS CUDA .cu participates in source fingerprint
+PASS CUDA .cuh participates in source fingerprint
+PASS execution identity records explicit policy and numerical build
+PASS execution identity rejects automatic policy
+PASS direct Runtime rejects unknown policy before loading a model
+PASS matching checkpoint execution metadata accepted
+PASS interactive CPU and CUDA checkpoints cannot mix
+PASS legacy checkpoints without execution identity refused
+PASS interactive checkpoint runtime mismatch refused
+PASS all 21 native experiment modes
+PASS five requested alpha budgets
+PASS mode round trip full_history
+PASS mode round trip recent_window
+PASS mode round trip random_kv_015
+PASS mode round trip raw_attention_kv
+PASS mode round trip probability_kv
+PASS mode round trip sinks_recent_kv
+PASS mode round trip random_gate_a050
+PASS mode round trip semantic_anchors
+PASS mode round trip oracle_anchors
+PASS mode round trip gate_proposed_a0.10
+PASS mode round trip gate_selfdistill_a0.10
+PASS mode round trip gate_proposed_a0.25
+PASS mode round trip gate_selfdistill_a0.25
+PASS mode round trip gate_proposed_a0.50
+PASS mode round trip gate_selfdistill_a0.50
+PASS mode round trip gate_proposed_a0.75
+PASS mode round trip gate_selfdistill_a0.75
+PASS mode round trip gate_proposed_a0.90
+PASS mode round trip gate_selfdistill_a0.90
+PASS mode round trip gate_proposed_a0.50_hard_additive
+PASS mode round trip gate_proposed_a0.50_soft_multiply
+PASS unsupported ST rejected, never silently substituted
+PASS unsupported training KL rejected
+PASS unsupported learned pooling rejected
+PASS shipped experiment profile requires strict CUDA full offload
+PASS strict CUDA rejects CPU or partial offload
+PASS automatic backend fallback rejected
+PASS strict CUDA requires GPU monitoring
+PASS zero gate block refused
+PASS zero gate every_n refused
+PASS unsupported CUDA hidden size refused
+PASS zero reward checkpoint interval refused
+PASS report does not relabel CPU diagnostic as CUDA evidence
+PASS CPU graph is refused before executing its first arithmetic op
+PASS CPU build cannot impersonate strict CUDA
+PASS 16 annotated memory diagnostics
+PASS required fact success
+PASS wrong relationship rejected
+PASS mixed pet names rejected
+PASS lexical word boundary
+PASS empty response never success
+PASS irrelevant personal data absent
+PASS false personalization measured
+PASS real HH dialogue parser
+PASS HH mismatched pair prompt rejected
+PASS zeroing a negative score can increase its attention
+RESULT 111 passed, 0 failed
+
+$ contextlab_anchor_tests
+PASS strict empty extraction is valid
+PASS empty extractor output logged as format error
+PASS no silent markdown repair
+PASS trailing prose rejected
+PASS duplicate root JSON key rejected
+PASS duplicate nested JSON key rejected
+PASS wrong extraction envelope rejected
+PASS memory-agent action field forbidden
+PASS unbounded output list rejected
+PASS output byte cap enforced
+PASS malformed item preserved for visible per-item rejection
+PASS extractor sees exactly one quoted user source
+PASS few-shot examples do not copy benchmark gold literals
+PASS assistant text never sent to extractor
+PASS empty LLM extraction NEVER falls back to relation regex
+PASS externally proposed dog and cat facts stay separate
+PASS commit order follows source, not JSON order
+PASS external provenance byte spans are exact
+PASS exact source replay idempotent
+PASS conflicting same-turn replay refused
+PASS deterministic latest-key update preserves other relations and superseded source
+PASS retraction applies even when LLM returned no valid anchors
+PASS out-of-order ingestion refused including empty-turn state
+PASS rule ingestion cannot contaminate external store
+PASS external schema persistence and chronology round-trip
+PASS external ingestion cannot contaminate populated rule store
+PASS assistant-source provenance refused at ingestion boundary
+PASS unknown keys hallucinated quotes invented turns and normalized values rejected visibly
+PASS ambiguous repeated quote rejected
+PASS ambiguous repeated value rejected
+PASS Russian UTF-8 values and byte offsets preserved
+PASS same-turn updates sorted chronologically
+PASS same-turn retraction follows earlier source fact
+PASS retraction text cannot be reinserted by an LLM proposal
+PASS source copying is not mislabeled semantic truth verification: hypothetical errors remain measurable
+PASS external capacity policy bounded
+PASS full manual memory suite retained
+PASS four pairs plus shared recent/rule controls yield 128 answers, not eight model pairs
+PASS phased extraction deduplicates 51 source occurrences to 20 messages per model
+PASS smoke explicitly includes RU update and retraction cases
+PASS anchor experiment rejects CPU policy
+PASS anchor experiment rejects partial CUDA offload
+PASS anchor experiment requires NVML
+PASS training config cannot silently enter anchors series
+PASS missing one of four pairs refused
+PASS unsafe pair path refused
+PASS unknown answering model refused
+PASS duplicate deterministic seed runs refused
+PASS explicit stochastic repeats supported with group-level aggregation
+PASS duplicate seed IDs refused
+PASS extraction prompt and generation budgets cannot overflow context
+PASS unknown case ID refused rather than silently skipped
+PASS fractional token budget refused
+PASS oversized integer cannot wrap runtime context
+PASS unbounded deadline overflow refused
+PASS pair cannot overwrite a shared control identity
+PASS zero-source LLM store retains external provenance type
+PASS zero-node audit cannot certify a completed generation
+PASS mixed compute backend audit refused
+PASS reports never pair across answering models
+PASS paired delta averages counterfactual cases within group before bootstrap
+PASS paired bootstrap uses matched group deltas
+PASS duplicate answer rows cannot inflate sample size
+PASS partial paired reports identify unmatched rows
+PASS false personalization denominator restricted to irrelevant cases
+PASS atomic checksum artifact round-trip
+PASS artifact fingerprint mismatch refused
+PASS artifact payload tampering refused
+PASS snapshot replay is deterministic and provenance-checked
+PASS snapshot replay is deterministic and provenance-checked
+PASS synthetic report never presents itself as real GPU evidence
+PASS report escapes generated HTML and source text
+PASS partial report counts unique durable answers
+PASS unexpected foreign artifacts refused
+PASS reporting never rewrites scientific outputs
+RESULT 75 passed, 0 failed; string/metadata/statistics/fixtures ONLY, no model or GPU execution
+

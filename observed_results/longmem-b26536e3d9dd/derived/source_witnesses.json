@@ -1,0 +1,62 @@
+{
+  "dataset_sha256": "d6f21ea9d60a0d56f34a05b609c79c88a451d2ae03597821ea3d5a9678c3a442",
+  "scope": "Curated exact original source turns for four nontrivial output echoes; full S verified separately in session.",
+  "echoes": [
+    {
+      "question_id": "66f24dbb",
+      "variant": "long",
+      "method": "anchors",
+      "source_id": "8:64",
+      "session_id": "ultrachat_202740",
+      "date": "2023/05/22 (Mon) 11:55",
+      "turn_index": 64,
+      "local_turn": 4,
+      "role": "user",
+      "content": "I would love to visit the clock tower someday! Do you know if it's possible to go inside and see the clock up close?",
+      "in_gold_session": false,
+      "content_sha256": "d8dd28aa6ce5140311a05923735b513de9dd625c1cd40fb46fe6604a1473803d"
+    },
+    {
+      "question_id": "8a137a7f",
+      "variant": "oracle_short",
+      "method": "anchors",
+      "source_id": "9:87",
+      "session_id": "answer_15d63a22",
+      "date": "2023/05/22 (Mon) 10:10",
+      "turn_index": 87,
+      "local_turn": 8,
+      "role": "user",
+      "content": "I think I'll start with a few smart bulbs for my kitchen and see how that goes. I've been meaning to replace the harsh overhead lighting in there anyway, so this might be a good opportunity to try out some new bulbs. Do you think I should get bulbs with color changing capabilities or just stick with white light?",
+      "in_gold_session": true,
+      "content_sha256": "23a1ab3e445e24390d6bfacac7c56f605cafd0cf55729de21a0995237e0b1b61"
+    },
+    {
+      "question_id": "c19f7a0b",
+      "variant": "oracle_short",
+      "method": "anchors",
+      "source_id": "19:187",
+      "session_id": "answer_f442ccbe",
+      "date": "2023/05/23 (Tue) 20:28",
+      "turn_index": 187,
+      "local_turn": 0,
+      "role": "user",
+      "content": "I'm thinking of trying out some new recipes for dinner this week. Can you give me some suggestions for simple and quick meals that I can make during the week?",
+      "in_gold_session": true,
+      "content_sha256": "9ba5c11081358d28027cfd255a0bbe998745aec159c9d93c6529b68e0864288f"
+    },
+    {
+      "question_id": "36580ce8",
+      "variant": "long",
+      "method": "anchors",
+      "source_id": "5:51",
+      "session_id": "ultrachat_318891",
+      "date": "2023/05/20 (Sat) 20:21",
+      "turn_index": 51,
+      "local_turn": 6,
+      "role": "user",
+      "content": "I don't really understand the point of all this injury prevention stuff. Isn't getting injured just a part of being an athlete?",
+      "in_gold_session": false,
+      "content_sha256": "e5523794706dca663363dded3b31b46aacc1baa8deebbc56087421b757319b98"
+    }
+  ]
+}

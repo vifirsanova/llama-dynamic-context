@@ -1,0 +1,34 @@
+{
+  "ggml/src/ggml-backend.cpp": {
+    "before": "79ade6b83b3d042e43e035fa81d2c672211a552af9af38e410a047e4ba2723a0",
+    "after": "85ad27f83513e287681ac817de8c42337daa99843875d97c3674ae97e075fc22",
+    "replacements": [
+      [
+        "#include \"ggml-backend.h\"",
+        "#include \"ggml-backend.h\"\n#include \"contextlab-sched.h\" // contextlab_sched_audit_v2"
+      ],
+      [
+        "    return ggml_backend_sched_compute_splits(sched);",
+        "    if (!ggml_contextlab_audit_graph(sched, graph)) {\n        return GGML_STATUS_FAILED; // STRICT CUDA: refuse CPU fallback BEFORE computation\n    }\n    return ggml_backend_sched_compute_splits(sched);"
+      ]
+    ]
+  },
+  "ggml/src/ggml-cuda/ggml-cuda.cu": {
+    "before": "1c7e196859619c556fe2e83d5d62a296bb659696276febfcaffa116112519134",
+    "after": "f61897d7d5a384188a66c1e5a575a26091d856611bbe1ffa21ee5ca9c1f74406",
+    "replacements": [
+      [
+        "static bool ggml_cuda_compute_forward(ggml_backend_cuda_context & ctx, struct ggml_tensor * dst) {",
+        "#include \"contextlab-cuda-dispatch.cuh\" // contextlab_cuda_dispatch_v2\n\nstatic bool ggml_cuda_compute_forward(ggml_backend_cuda_context & ctx, struct ggml_tensor * dst) {"
+      ],
+      [
+        "    switch (dst->op) {\n",
+        "    switch (dst->op) {\n        case GGML_OP_CUSTOM:\n            if (!contextlab_cuda_supports(dst)) return false;\n            contextlab_cuda_compute(ctx, dst);\n            break;\n"
+      ],
+      [
+        "    switch (op->op) {\n        case GGML_OP_UNARY:",
+        "    switch (op->op) {\n        case GGML_OP_CUSTOM:\n            return contextlab_cuda_supports(op);\n        case GGML_OP_UNARY:"
+      ]
+    ]
+  }
+}

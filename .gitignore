@@ -152,3 +152,16 @@ poetry.toml
 # IDE
 *.code-workspace
 .windsurf/
+
+# ContextLab native research runner: keep generated assets out of commits.
+/contextlab_cpp/vendor/llama.cpp-*.tar.gz
+/contextlab_cpp/vendor/*.part
+/contextlab_cpp/results/
+/contextlab_cpp/models/
+/contextlab_cpp/.cache/
+/contextlab_cpp/.work-build/
+/contextlab_cpp/build*/
+/contextlab_cpp/data/downloaded/
+
+# Keep the historical offline audit source despite the inherited build* rule.
+!/observed_results/anchors-ce93ce38d947/analysis/build_metadata_check.py

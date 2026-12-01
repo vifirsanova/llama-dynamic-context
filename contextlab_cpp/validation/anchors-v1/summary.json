@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "recipe": "anchors-llm-extraction-only-v1",
+  "status": "implementation_validated_WITHOUT_new_GPU_model_inference",
+  "new_scientific_results": null,
+  "build": {
+    "strict_CUDA": "PASS: CMake incremental build and link against pinned llama.cpp, CUDA 13.0.88, GNU 14.2.0, arch 89",
+    "CUDA_hardware_available": false,
+    "fresh_reference_launcher": "PASS: explicit CTX_CPU_REFERENCE=1 CTX_OFFLINE=1 ./run.sh anchors-test; independent build-cpu-ref-anchors-v1",
+    "reference_LLM_inference_executed": false
+  },
+  "units": {
+    "reference": {
+      "base_passed": 111,
+      "anchors_passed": 75,
+      "failed": 0
+    },
+    "CUDA_compiled_binary_without_device": {
+      "base_passed": 110,
+      "anchors_passed": 75,
+      "failed": 0
+    },
+    "explanation": "One legacy negative check is CPU-build-only. All are reference math/string/metadata/statistics/synthetic fixtures, NOT GPU hardware acceptance."
+  },
+  "negative_cli_checks": {
+    "passed": 9,
+    "failed": 0,
+    "output_directory_created_on_no_GPU_refusal": false,
+    "source": "no_device.json",
+    "reference_binary_also_refuses_production_anchors": true
+  },
+  "legacy_plan": {
+    "unchanged_modes": 21,
+    "unchanged_nominal_rows_full_night": 2016
+  },
+  "rule_control_parity": {
+    "passed": true,
+    "cases": 16,
+    "details": "rule_parity.json"
+  },
+  "tokenizer_only_sizing": {
+    "passed": true,
+    "max_extractor_prompt_tokens": {
+      "smollm2-135m-q4": 343,
+      "qwen25-05b-q4": 301
+    },
+    "cap": 960,
+    "scope": "Vocabulary-only GGUF load and CPU tokenization/template formatting; no forward pass."
+  },
+  "browser_frontend": {
+    "passed": 15,
+    "failed": 0,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1100
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ],
+    "scope": "Intercepted SYNTHETIC HTTP responses; no native HTTP-server model execution, no CUDA evidence. JS stages/resume/stop/error/log/token header and overflow checked.",
+    "details": "ui_mock.json"
+  },
+  "expected_full": {
+    "cases": 16,
+    "operational_groups": 14,
+    "seeds": [
+      17
+    ],
+    "unique_extractor_generations": 40,
+    "store_snapshots": 32,
+    "answer_rows": 128
+  },
+  "expected_smoke": {
+    "cases": 4,
+    "unique_extractor_generations": 16,
+    "store_snapshots": 8,
+    "answer_rows": 32
+  },
+  "not_executed_for_this_new_series": [
+    "GPU model forward/embedding/sampling preflight",
+    "LLM extraction output/format/semantic quality",
+    "128 real answer generations and their CUDA per-row audits",
+    "Native HTTP server start/stop/run against GPU models",
+    "Actual GPU interruption/resume and idempotence checks",
+    "Thermal soak, peak VRAM or controlled timing comparisons"
+  ],
+  "preservation": {
+    "protected_project_files_checked": 210,
+    "protected_project_unchanged": true,
+    "old_archives_and_delivered_deck_unchanged": true,
+    "previous_scientific_outputs_reused_or_rewritten": false,
+    "slides_edited": false
+  },
+  "reproduce": "See START_ANCHORS_RU.md. Unit results cannot substitute for anchors-smoke on the user GPU.",
+  "installer": {
+    "passed": 8,
+    "failed": 0,
+    "scope": "New clean source-tree clone, all payload hashes, unchanged old source/sentinel results, no copied scientific outputs; existing/nested/modified-base refusal. No model execution.",
+    "details": "installer_qa.json"
+  }
+}

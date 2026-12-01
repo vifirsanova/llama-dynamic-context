@@ -1,0 +1,9 @@
+{
+  "repository": "https://github.com/ggml-org/llama.cpp",
+  "commit": "63412d8737b3efa30748dd79ceb2c93487e19f2b",
+  "archive": "llama.cpp-63412d8.tar.gz",
+  "sha256": "2face22c0b5a3cacd1950c27f68d43506031b3ff1e4a09846dedd6eca54ed603",
+  "url": "https://codeload.github.com/ggml-org/llama.cpp/tar.gz/63412d8737b3efa30748dd79ceb2c93487e19f2b",
+  "license": "MIT",
+  "patched_graph_sha256": "6113274e42550982a8dd6116d3e9a2bd0237c6269257c54f1b8c92a6c2b32305"
+}

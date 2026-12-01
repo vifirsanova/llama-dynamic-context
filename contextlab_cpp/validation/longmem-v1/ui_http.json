@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": {
+    "self-contained UI has per-process token": true,
+    "no GPU => UI control only, explicit no CPU fallback": true,
+    "four-condition plan": true,
+    "CSRF rejects foreign token": true,
+    "stage injection rejected": true,
+    "CLI output lock excludes UI worker": true,
+    "start metadata-only prepare/resume": true,
+    "worker completes and UI reaps child": true,
+    "readable report endpoint": true,
+    "download sends exact automatic one-file bundle": true,
+    "stop does not signal arbitrary CLI processes": true,
+    "full inference launch accepted only as worker request": true,
+    "actual reference worker refuses strict inference": true,
+    "refusal created no neural outputs": true,
+    "worker error is visible in log": true
+  },
+  "scope": "Live native UI + real metadata preparation and download, not CUDA/model-forward acceptance"
+}
